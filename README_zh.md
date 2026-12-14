@@ -11,6 +11,8 @@
 
 [![同样 96 道题，CalcTrace 的整份 JSON 正确数从 10 增至 49，最终整数正确数从 84 降至 49。](assets/comparison_zh.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
+**[StructTrace Replay · 完整复算完成](studies/replay/README.md)** 101 条表格补充正例全部通过，已提供 Token、标签和损失掩码。另 117 条错误与待处理记录完成参考比对。
+
 **[TableChoice · 选对一个词元，能写对整张表吗？](studies/tablechoice/README.md)** 用 5,633 对偏好训练 LoRA，比较 765 次局部选择和 96 道完整生成。另见 [数据用途地图](studies/coverage/README.md) 与 [工具参数检查](studies/contracts/README.md)。
 
 **[270 条结构失败里，哪些可以直接修复？](studies/schema/README.md)** 在 1,472 条指定 JSON Schema 的回答中，1,202 条原样通过。仅处理引号转义和代码围栏后，另有 142 条符合结构要求。字段值仍需单独核对。

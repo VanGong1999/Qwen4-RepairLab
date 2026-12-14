@@ -11,6 +11,8 @@ An independent, bilingual lab for testing **structured output, reasoning and too
 
 [![CalcTrace got more complete JSON objects right and fewer final integers right on the same 96 problems.](assets/comparison.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
+**[StructTrace Replay · Complete table recalculation](studies/replay/README.md)** All 101 reserve table answers passed. Download tokenized targets and masks, plus 117 historical error and pending-record diagnostics.
+
 **[TableChoice · Can a better token choice fix a whole table?](studies/tablechoice/README.md)** Follow a LoRA trained on 5,633 pairs from 765 local decisions to 96 free-generation tests. Explore the [data map](studies/coverage/README.md) and [tool contracts](studies/contracts/README.md).
 
 **[Which of 270 structural failures can a parser recover?](studies/schema/README.md)** Of 1,472 responses with explicit JSON schemas, 1,202 passed unchanged. Escaping quotes or removing a code fence recovered 142 more. Field values still need checking.

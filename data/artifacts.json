@@ -766,5 +766,21 @@
         "bytes": 38513
       }
     }
+  },
+  "replay": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-Replay-218",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-Replay-218",
+    "revision": "f87a7f4defd6212d0721cacb428bf772572f65e0",
+    "type": "dataset",
+    "files": {
+      "train.parquet": {
+        "sha256": "efe57d4a28acb850d5bcd11bcefe31e2d1c68d36c5fca8515c8e110f1aa0d736",
+        "bytes": 64332
+      },
+      "review.parquet": {
+        "sha256": "226c1b9e89ac586676b31781f0250cbae52af4c852d9fdf1c291f4418c12f736",
+        "bytes": 20632
+      }
+    }
   }
 }
