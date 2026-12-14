@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="324" viewBox="0 0 1160 324" role="img">
+<title>Qwen4 RepairLab — 96 paired test cases</title>
+<rect width="1160" height="324" rx="22" fill="#102f36"/>
+<g font-family="Inter, Segoe UI, Arial, PingFang SC, Microsoft YaHei, sans-serif" fill="#f5faf8"><text x="40" y="51" font-size="17" font-weight="700" fill="#73dec9">REPAIRLAB     /     01     +     QWEN4-35B-A3B</text>
+<text x="40" y="122" font-size="40" font-weight="700" fill="#f5faf8">格式更稳，</text>
+<text x="40" y="172" font-size="40" font-weight="700" fill="#f5faf8">算错的题却更多。</text>
+<text x="40" y="234" font-size="20" font-weight="500" fill="#cbddd9">同题对照 96 道    /    输出上限 512 Token</text>
+<text x="40" y="274" font-size="16" font-weight="500" fill="#8fbbb4">原版 BF16     ·     沐曦曦云 C550     ·     64 GB</text>
+<path d="M555 40 V284" stroke="#36545b"/><text x="600" y="53" font-size="20" font-weight="700" fill="#f5faf8">整份 JSON 正确</text>
+<text x="600" y="93" font-size="17" font-weight="500" fill="#f5faf8">Base</text>
+<rect x="710" y="79" width="300" height="14" fill="#29474e" rx="4"/><rect x="710" y="79" width="31.25" height="14" fill="#ffbc84" rx="4"/><text x="1032" y="93" font-size="18" font-weight="700" fill="#f5faf8">10 / 96</text>
+<text x="600" y="128" font-size="17" font-weight="500" fill="#f5faf8">CalcTrace</text>
+<rect x="710" y="114" width="300" height="14" fill="#29474e" rx="4"/><rect x="710" y="114" width="153.125" height="14" fill="#ffbc84" rx="4"/><text x="1032" y="128" font-size="18" font-weight="700" fill="#f5faf8">49 / 96</text>
+<text x="600" y="187" font-size="20" font-weight="700" fill="#f5faf8">最终整数正确</text>
+<text x="600" y="227" font-size="17" font-weight="500" fill="#f5faf8">Base</text>
+<rect x="710" y="213" width="300" height="14" fill="#29474e" rx="4"/><rect x="710" y="213" width="262.5" height="14" fill="#68dec3" rx="4"/><text x="1032" y="227" font-size="18" font-weight="700" fill="#f5faf8">84 / 96</text>
+<text x="600" y="262" font-size="17" font-weight="500" fill="#f5faf8">CalcTrace</text>
+<rect x="710" y="248" width="300" height="14" fill="#29474e" rx="4"/><rect x="710" y="248" width="153.125" height="14" fill="#68dec3" rx="4"/><text x="1032" y="262" font-size="18" font-weight="700" fill="#f5faf8">49 / 96</text>
+</g></svg>

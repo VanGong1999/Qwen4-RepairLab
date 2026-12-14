@@ -1,0 +1,170 @@
+{
+  "base": {
+    "n": 96,
+    "strict_valid": 94,
+    "valid": 94,
+    "exact_plan": 49,
+    "strict_full": 79,
+    "full": 79,
+    "correct": 79,
+    "truncated": 1,
+    "tokens": 1968,
+    "domains": {
+      "batches": {
+        "n": 16,
+        "strict_valid": 16,
+        "valid": 16,
+        "exact_plan": 2,
+        "strict_full": 16,
+        "full": 16,
+        "correct": 16,
+        "truncated": 0,
+        "tokens": 232
+      },
+      "billing": {
+        "n": 16,
+        "strict_valid": 15,
+        "valid": 15,
+        "exact_plan": 15,
+        "strict_full": 15,
+        "full": 15,
+        "correct": 15,
+        "truncated": 1,
+        "tokens": 296
+      },
+      "change": {
+        "n": 16,
+        "strict_valid": 16,
+        "valid": 16,
+        "exact_plan": 0,
+        "strict_full": 16,
+        "full": 16,
+        "correct": 16,
+        "truncated": 0,
+        "tokens": 286
+      },
+      "priority": {
+        "n": 16,
+        "strict_valid": 16,
+        "valid": 16,
+        "exact_plan": 15,
+        "strict_full": 15,
+        "full": 15,
+        "correct": 15,
+        "truncated": 0,
+        "tokens": 543
+      },
+      "stock": {
+        "n": 16,
+        "strict_valid": 15,
+        "valid": 15,
+        "exact_plan": 1,
+        "strict_full": 1,
+        "full": 1,
+        "correct": 1,
+        "truncated": 0,
+        "tokens": 246
+      },
+      "tally": {
+        "n": 16,
+        "strict_valid": 16,
+        "valid": 16,
+        "exact_plan": 16,
+        "strict_full": 16,
+        "full": 16,
+        "correct": 16,
+        "truncated": 0,
+        "tokens": 365
+      }
+    }
+  },
+  "router": {
+    "n": 96,
+    "strict_valid": 96,
+    "valid": 96,
+    "exact_plan": 51,
+    "strict_full": 79,
+    "full": 79,
+    "correct": 79,
+    "truncated": 0,
+    "tokens": 1846,
+    "domains": {
+      "batches": {
+        "n": 16,
+        "strict_valid": 16,
+        "valid": 16,
+        "exact_plan": 2,
+        "strict_full": 14,
+        "full": 14,
+        "correct": 14,
+        "truncated": 0,
+        "tokens": 230
+      },
+      "billing": {
+        "n": 16,
+        "strict_valid": 16,
+        "valid": 16,
+        "exact_plan": 16,
+        "strict_full": 16,
+        "full": 16,
+        "correct": 16,
+        "truncated": 0,
+        "tokens": 180
+      },
+      "change": {
+        "n": 16,
+        "strict_valid": 16,
+        "valid": 16,
+        "exact_plan": 0,
+        "strict_full": 16,
+        "full": 16,
+        "correct": 16,
+        "truncated": 0,
+        "tokens": 286
+      },
+      "priority": {
+        "n": 16,
+        "strict_valid": 16,
+        "valid": 16,
+        "exact_plan": 16,
+        "strict_full": 16,
+        "full": 16,
+        "correct": 16,
+        "truncated": 0,
+        "tokens": 537
+      },
+      "stock": {
+        "n": 16,
+        "strict_valid": 16,
+        "valid": 16,
+        "exact_plan": 2,
+        "strict_full": 2,
+        "full": 2,
+        "correct": 2,
+        "truncated": 0,
+        "tokens": 248
+      },
+      "tally": {
+        "n": 16,
+        "strict_valid": 16,
+        "valid": 16,
+        "exact_plan": 15,
+        "strict_full": 15,
+        "full": 15,
+        "correct": 15,
+        "truncated": 0,
+        "tokens": 365
+      }
+    }
+  },
+  "gains": [
+    "calc-0e9499bcc1b6763fe20f4368",
+    "calc-d04690d1c3bc6a2f3c0ecca6",
+    "calc-ec00beb5c40af7c68588fb66"
+  ],
+  "losses": [
+    "calc-028e92a83c14a148c4adaf25",
+    "calc-0e31a1af7baee61e4619a0d4",
+    "calc-ffa336cba24b281811c17cc3"
+  ]
+}

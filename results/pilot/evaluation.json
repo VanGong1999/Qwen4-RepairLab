@@ -1,0 +1,220 @@
+{
+  "challenge": {
+    "adapter": {
+      "by_family": {
+        "decimal": {
+          "n": 24,
+          "success": 0
+        },
+        "dispatch": {
+          "n": 96,
+          "success": 82
+        },
+        "positive_median": {
+          "n": 24,
+          "success": 10
+        },
+        "rollover": {
+          "n": 24,
+          "success": 17
+        },
+        "zh_preserve": {
+          "n": 48,
+          "success": 39
+        }
+      },
+      "missing": 0,
+      "n": 216,
+      "parse": 160,
+      "success": 148,
+      "truncated": 2
+    },
+    "base": {
+      "by_family": {
+        "decimal": {
+          "n": 24,
+          "success": 0
+        },
+        "dispatch": {
+          "n": 96,
+          "success": 34
+        },
+        "positive_median": {
+          "n": 24,
+          "success": 6
+        },
+        "rollover": {
+          "n": 24,
+          "success": 0
+        },
+        "zh_preserve": {
+          "n": 48,
+          "success": 19
+        }
+      },
+      "missing": 0,
+      "n": 216,
+      "parse": 65,
+      "success": 59,
+      "truncated": 13
+    },
+    "paired": {
+      "improved": 91,
+      "regressed": 2,
+      "unchanged": 123
+    }
+  },
+  "dev": {
+    "adapter": {
+      "by_family": {
+        "typed-ir:0170c0bbc2959454c533a2d1a129eebebabc8a311a470bd7dc7bc7cb3dbe3db7": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:149ec95c2e59d7b6b25f13eab18004d1b1ae22c171b0bdbda1f3189afc71022b": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:1e2fd07405cedd6f3b880083d92793a5f3385a63092d68a10666466975cfc286": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:23c977aced41be8d1a9ef527c90883f3dd7e05136db6fad00c4ab623bb91d86d": {
+          "n": 4,
+          "success": 2
+        },
+        "typed-ir:246f17b07219ed4062c0295838e57acbd09f53753037b1f0225c5c755a5c45a5": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:43a68676672f647eb1cc28d0dfc390d3615687d49853b5d8f0c01f0f88a97c59": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:66d2d5d5cdb67a289078cb3b192a233113ec75daf878b5021f56e8762c5a60d3": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:68ae04119226a2a8ff8235dc0d8afb573bd2085070dc0d49a63124688fea7fe2": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:785a3d47a3f3db248a5282df160901ccc0b895e2263aac2868b33f2975bed8bc": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:839f8b00047852e3d3145ed1a7df626b481eb9792f70f69b09ecbe9cbd885438": {
+          "n": 4,
+          "success": 2
+        },
+        "typed-ir:86a2b7404b9644054ac85c899f7fd9a8a8ba2d03e8c5e93512b85877ec996b4b": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:9165c3a470b8f84ecc0f0ca7c679b2b7764dcf90a2bf3daf48dbcd9ab6a9bf80": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:bf703801c4b6a59ba2fda9ae841ddd6422c9847190dbaa21b6a67850492775a4": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:da50b36773c0cc912fea4a6274607a3e9c03a27504616c30c46c6574eabcdc65": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:e114cac20b9a612b8c1fc30c6121b68e1717fb766b2205feb75cbef6dd32e067": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:fc91dc21dbbab76b3847f4eb073769a8ecff09414e2668f7249b02b3813d99b3": {
+          "n": 4,
+          "success": 1
+        }
+      },
+      "missing": 0,
+      "n": 64,
+      "parse": 64,
+      "success": 14,
+      "truncated": 0
+    },
+    "base": {
+      "by_family": {
+        "typed-ir:0170c0bbc2959454c533a2d1a129eebebabc8a311a470bd7dc7bc7cb3dbe3db7": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:149ec95c2e59d7b6b25f13eab18004d1b1ae22c171b0bdbda1f3189afc71022b": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:1e2fd07405cedd6f3b880083d92793a5f3385a63092d68a10666466975cfc286": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:23c977aced41be8d1a9ef527c90883f3dd7e05136db6fad00c4ab623bb91d86d": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:246f17b07219ed4062c0295838e57acbd09f53753037b1f0225c5c755a5c45a5": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:43a68676672f647eb1cc28d0dfc390d3615687d49853b5d8f0c01f0f88a97c59": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:66d2d5d5cdb67a289078cb3b192a233113ec75daf878b5021f56e8762c5a60d3": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:68ae04119226a2a8ff8235dc0d8afb573bd2085070dc0d49a63124688fea7fe2": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:785a3d47a3f3db248a5282df160901ccc0b895e2263aac2868b33f2975bed8bc": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:839f8b00047852e3d3145ed1a7df626b481eb9792f70f69b09ecbe9cbd885438": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:86a2b7404b9644054ac85c899f7fd9a8a8ba2d03e8c5e93512b85877ec996b4b": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:9165c3a470b8f84ecc0f0ca7c679b2b7764dcf90a2bf3daf48dbcd9ab6a9bf80": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:bf703801c4b6a59ba2fda9ae841ddd6422c9847190dbaa21b6a67850492775a4": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:da50b36773c0cc912fea4a6274607a3e9c03a27504616c30c46c6574eabcdc65": {
+          "n": 4,
+          "success": 0
+        },
+        "typed-ir:e114cac20b9a612b8c1fc30c6121b68e1717fb766b2205feb75cbef6dd32e067": {
+          "n": 4,
+          "success": 1
+        },
+        "typed-ir:fc91dc21dbbab76b3847f4eb073769a8ecff09414e2668f7249b02b3813d99b3": {
+          "n": 4,
+          "success": 0
+        }
+      },
+      "missing": 0,
+      "n": 64,
+      "parse": 52,
+      "success": 4,
+      "truncated": 1
+    },
+    "paired": {
+      "improved": 11,
+      "regressed": 1,
+      "unchanged": 52
+    }
+  }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Qwen4 RepairLab · Replay</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5ef;color:#102f36;font:16px/1.55 system-ui,"PingFang SC",sans-serif}main{max-width:1160px;width:94%;margin:auto}a{color:inherit}header,.line,.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{padding:19px 0;font-size:14px}header strong{font-size:20px;letter-spacing:-.6px;margin-right:auto}header strong:before{content:"◫";color:#007964;margin-right:8px}section{padding:clamp(14px,3vw,30px);border-radius:18px;background:#fff;margin-bottom:16px}h1{font-size:clamp(24px,3.4vw,40px);letter-spacing:-1px;line-height:1.16;margin:0 0 14px}h2{font-size:18px;margin:0 0 15px}p{margin:8px 0}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #cedbd5;border-radius:8px;padding:9px 12px;max-width:100%;min-width:0}button,select{cursor:pointer}button:hover,button.on{color:white;background:#006f60;border-color:#006f60}button.on{font-weight:650}small,.meta{font-size:13px}.hero{background:#102f36;color:#fff;display:grid;grid-template-columns:1fr 1.12fr;gap:6%;align-items:center}.hero p,.hero small{color:#bcd3cf}.bar{display:flex;align-items:center;gap:9px;font-size:13px;line-height:2.1}.bar label{width:80px}.bar b{font-variant-numeric:tabular-nums;width:44px;text-align:right}.track{flex:1;background:#2e4950;border-radius:4px;overflow:hidden}.track i{display:block;height:12px}.meta{color:#41666d}.line{justify-content:space-between}.controls{margin:14px 0}.controls input{flex:1;min-width:140px}article{background:white;border:1px solid #dee5df;border-radius:12px;padding:18px;margin:12px 0;min-width:0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,monospace;margin-bottom:0;max-height:350px;overflow-y:auto}code{font-size:13px;overflow-wrap:anywhere}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.tag{display:inline-block;padding:3px 7px;background:#def3e9;color:#005e4b;font-size:12px;border-radius:5px;margin:3px 3px 0 0}.bad{color:#973e1d;background:#ffebe0}#question{font-weight:550;white-space:pre-wrap;overflow-wrap:anywhere}footer{padding:8px 0 26px;color:#4d686b;font-size:14px}#list article{margin:9px 0}#list b{color:#00735f}#list p{overflow-wrap:anywhere} [hidden]{display:none!important}@media(max-width:800px){.hero,.grid{grid-template-columns:1fr;gap:10px}article{margin:0}header{gap:8px}.controls{gap:7px}section{border-radius:12px}header strong{font-size:17px}.bar{font-size:12px}select{max-width:100%}}
+</style></head><body><main>
+<header><strong>Qwen4 RepairLab</strong><a href="https://github.com/VanGong1999/Qwen4-RepairLab" target="_blank" rel="noopener">GitHub ↗</a><button id="lang">中文</button></header>
+<section class="hero"><div><h1 id="title"></h1><p id="intro"></p><small>Qwen4-35B-A3B · BF16 · MetaX C550 · 64 GB</small></div><div id="chart"></div></section>
+<div class="controls"><button id="tab" class="on"></button><button id="atlas"></button></div>
+<div id="replay"><section>
+<div class="line"><b id="heading"></b><select id="budget" aria-label="Budget"><option value="512">512 tokens</option><option value="64">64 tokens</option><option value="tool">Calculator · 128</option></select></div>
+<div class="controls"><select id="domain" aria-label="Task"></select><select id="filter" aria-label="Outcome"></select><input id="query" type="search" aria-label="Search cases"></div>
+<div class="line"><span id="count" class="meta" aria-live="polite"></span><div><button id="prev" aria-label="Previous">←</button> <button id="next" aria-label="Next">→</button></div></div>
+<div id="case"><code id="cid"></code><p id="question" lang="zh"></p><div id="gold"></div></div></section>
+<div id="runs" class="grid"></div><footer id="note"></footer></div>
+<section id="issues" hidden><div class="controls"><input id="search" type="search" aria-label="Search atlas"><output id="total"></output></div><p id="limit" class="meta"></p><div id="list"></div></section>
+</main><script type="application/json" id="payload">__PAYLOAD__</script><script>
+const {cases,findings}=JSON.parse(document.getElementById("payload").textContent);
+const $=id=>document.getElementById(id),txt=(id,s)=>$(id).textContent=s;
+const node=(el,t,cls="")=>{let x=document.createElement(el);x.className=cls;x.textContent=t;return x};
+let zh=(location.hash==="#zh"||navigator.language.startsWith("zh"))&&location.hash!=="#en",i=0;
+const lang=(en,cn)=>zh?cn:en;
+const titles={base:"Base",pilot:"Pilot",calctrace:"CalcTrace",router:"CalcRouter"};
+const groups={stock:"库存",change:"找零",priority:"更新覆盖",batches:"分装",tally:"阈值筛选",billing:"金额取整"};
+function options(id,items){let v=$(id).value;$(id).replaceChildren(...items.map(([k,s])=>new Option(s,k)));if(items.some(a=>a[0]===v))$(id).value=v}
+function draw(){
+ const b=$("budget").value,tool=b==="tool",arms=tool?["base","router"]:["base","pilot","calctrace"];
+ const keys=arms.map(a=>a+"_"+b),metric=tool?"full":"strict";
+ $("chart").replaceChildren();
+ for(const [key,title,color] of [[metric,tool?lang("Complete result","完整执行结果"):lang("Strict JSON match","严格 JSON 整题正确"),"#ffbd83"],["integer",lang("Correct final integer","最终整数正确"),"#68dec3"]]){
+ $("chart").append(node("small",title+" · "+b+(tool?" 128":"")));
+ keys.forEach((k,j)=>{let n=cases.filter(r=>r.scores[k][key]).length,x=node("div","","bar"),track=node("div","","track"),bar=node("i","");bar.style.width=n/96*100+"%";bar.style.background=color;track.append(bar);x.append(node("label",titles[arms[j]]),track,node("b",n+"/96"));$("chart").append(x)})
+ }
+ let q=$("query").value.toLowerCase().trim(),f=$("filter").value;
+ const found=cases.filter(r=>{
+ const a=r.scores[keys[0]].integer,c=r.scores[keys.at(-1)].integer;
+ return (!$("domain").value||r.domain===$("domain").value)&&(r.id+" "+r.question+" "+r.domain).toLowerCase().includes(q)&&(!f||(f==="loss"&&a&&!c)||(f==="gain"&&!a&&c)||(f==="cut"&&keys.some(k=>r.scores[k].truncated)))});
+ i=found.length?(i+found.length)%found.length:0;
+ $("case").hidden=!found.length;$("next").disabled=$("prev").disabled=found.length<2;
+ txt("count",found.length?(i+1)+" / "+found.length+" · "+lang("matching cases","匹配题目"):lang("No matches. Change the filters.","无匹配，请调整筛选条件。"));
+ $("runs").replaceChildren();if(!found.length)return;
+ const r=found[i];txt("cid",r.id+" · "+r.domain);txt("question",tool?r.tool_question:r.question);
+ txt("gold",lang("Reference","参考结果")+"   "+JSON.stringify(r.reference));
+ $("runs").style.gridTemplateColumns=window.innerWidth>800?"repeat("+keys.length+",minmax(0,1fr))":"";
+ keys.forEach((k,j)=>{const s=r.scores[k],a=r.runs[k],card=node("article","");card.append(node("h2",titles[arms[j]]),node("div",a.n_tokens+" tokens · "+a.finish_reason,"meta"));
+ for(const [key,name] of [[metric,tool?lang("Result","完整结果"):lang("Strict","严格")],["integer",lang("Integer","整数")]]){
+ card.append(node("span",(s[key]?"✓ ":"× ")+name,"tag"+(s[key]?"":" bad")))}
+ if(tool)card.append(node("p",lang("Executed integer","执行后整数")+" · "+(s.value??"—"),"meta"));
+ card.append(node("pre",a.answer));$("runs").append(card)})
+}
+function atlas(){
+ let q=$("search").value.trim().toLowerCase(),found=findings.filter(x=>JSON.stringify(x).toLowerCase().includes(q));
+ txt("total",found.length+" / 103");$("list").replaceChildren(...found.map(x=>{let a=node("article","");a.append(node("b",x.id+"   /   "+lang(x.area,x.area_zh+" · "+x.status_zh)),node("p",lang(x.observation,x.title_zh+"。"+x.observation_zh)));return a}))
+}
+function labels(){
+ document.documentElement.lang=zh?"zh-CN":"en";txt("lang",lang("中文","English"));txt("title",lang("Can valid JSON hide a wrong answer?","JSON 合法，答案就对吗？"));txt("intro",lang("Compare 768 saved outputs on 96 Chinese problems. The chart uses all 96, even when you filter below.","在 96 道中文题上逐条对比 768 次生成。下方筛选不改变图表分母。"));
+ txt("heading",lang("Inspect a prediction","逐题对比"));txt("tab",lang("96 cases","96 道题"));txt("atlas",lang("103 findings","103 条观察"));
+ txt("limit",lang("43 synthesis entries and 60 historical notes overlap. They include scoring and infrastructure issues. Private evidence is excluded.","43 条综合记录和 60 条历史记录存在交集，包含评分和工程问题。未附私人证据。"));
+ $("search").placeholder=lang("Search by ID, symptom or metric","搜索编号、症状或指标");$("query").placeholder=lang("Question or ID","题目或编号");
+ options("domain",[["",lang("All domains","全部题型")],...Object.entries(groups).map(([k,v])=>[k,lang(k,v)])]);
+ options("filter",[["",lang("All outcomes","全部结果")],["loss",lang("Lost vs base","对比原版退步")],["gain",lang("Gained vs base","对比原版改进")],["cut",lang("Any truncation","存在截断")]]);
+ txt("note",lang("The gain and loss filters compare final integers for the last arm against the base. Strict requires a matching whole object. Integer accepts the last flat answer object after prose. Truncated responses fail. Tool mode executes a fixed calculator. No live inference or network calls.","进退按末列与原版最终整数对比。严格匹配要求整个 JSON 对象正确，整数指标取最后一个携带 answer 的扁平对象。截断不给分。工具组使用固定计算器，展示预先计算结果。页面无需联网或实时推理。"));
+ draw();atlas()
+}
+$("lang").onclick=()=>{zh=!zh;labels()};
+for(const id of ["budget","filter","domain","query"])$(id).oninput=()=>{i=0;draw()};
+$("prev").onclick=()=>{i--;draw()};$("next").onclick=()=>{i++;draw()};
+$("search").oninput=atlas;window.onresize=draw;
+for(const id of ["tab","atlas"])$(id).onclick=()=>{let show=id==="atlas";$("tab").classList.toggle("on",!show);$("atlas").classList.toggle("on",show);$("replay").hidden=show;$("issues").hidden=!show};
+labels()
+</script></body></html>

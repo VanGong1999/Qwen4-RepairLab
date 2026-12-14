@@ -1,0 +1,1744 @@
+{
+  "base": {
+    "full": 86,
+    "correct": 86,
+    "fallback": 16,
+    "examples": {
+      "calc-2124e655a4e75509532a6367": {
+        "method": "direct",
+        "result": {
+          "incoming": 21,
+          "answer": 23
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-eed3611b0b5e67a8d6f8a25d": {
+        "method": "direct",
+        "result": {
+          "incoming": 198,
+          "answer": 255
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-41fee2faf3a9fb47379decac": {
+        "method": "direct",
+        "result": {
+          "incoming": 99,
+          "answer": 120
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-85ffd1554e7f6fa3dccb11c0": {
+        "method": "direct",
+        "result": {
+          "incoming": 21,
+          "answer": 25
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-e98b2e73d325cc2e8a76ebc4": {
+        "method": "direct",
+        "result": {
+          "incoming": 34,
+          "answer": 43
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-63d06b0dd5b029ba0d4ab7ff": {
+        "method": "direct",
+        "result": {
+          "incoming": 24,
+          "answer": 61
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-f580b568e1a686c8abd1c901": {
+        "method": "direct",
+        "result": {
+          "incoming": 80,
+          "answer": 99
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-a483a25ccdc6dbffb5657a7f": {
+        "method": "direct",
+        "result": {
+          "incoming": 110,
+          "answer": 129
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-ee02dfec5584683fdbbc8659": {
+        "method": "direct",
+        "result": {
+          "incoming": 154,
+          "answer": 180
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-ce3d380f1a6228214123ce19": {
+        "method": "direct",
+        "result": {
+          "incoming": 98,
+          "answer": 149
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-804bec60dd1e1cf5418b0d20": {
+        "method": "direct",
+        "result": {
+          "incoming": 16,
+          "answer": 64
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-6fb2441582f590d604a72dfe": {
+        "method": "direct",
+        "result": {
+          "incoming": 30,
+          "answer": 48
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-00cd41442da05623b28c513c": {
+        "method": "direct",
+        "result": {
+          "incoming": 108,
+          "answer": 137
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-44dea47a086541e6044b429a": {
+        "method": "direct",
+        "result": {
+          "incoming": 80,
+          "answer": 64
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-ec00beb5c40af7c68588fb66": {
+        "method": "direct",
+        "result": {
+          "incoming": 80,
+          "answer": 128
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-38fb51a213fbc8dae774e4c8": {
+        "method": "calculator",
+        "result": {
+          "incoming": 119,
+          "answer": 35
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-9f7564067072307a85c1cb08": {
+        "method": "calculator",
+        "result": {
+          "cost": 340,
+          "answer": 10
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-26f32674d16ed8ce9079c1fd": {
+        "method": "calculator",
+        "result": {
+          "cost": 404,
+          "answer": 46
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-8e135c220ea6933c471503ea": {
+        "method": "calculator",
+        "result": {
+          "cost": 515,
+          "answer": 35
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-c8decb0751a7b4227cc1675d": {
+        "method": "calculator",
+        "result": {
+          "cost": 96,
+          "answer": 4
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-21e7a2ef8cc171df897ab54d": {
+        "method": "calculator",
+        "result": {
+          "cost": 769,
+          "answer": 31
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-661f9cd07c37fea13ae22248": {
+        "method": "calculator",
+        "result": {
+          "cost": 510,
+          "answer": 40
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-ac14454f93247de61cc6bc76": {
+        "method": "calculator",
+        "result": {
+          "cost": 60,
+          "answer": 40
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-d66f9ba5eb81597fac5ef3fc": {
+        "method": "calculator",
+        "result": {
+          "cost": 549,
+          "answer": 1
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-b679ad6d9e11ee9610a380da": {
+        "method": "calculator",
+        "result": {
+          "cost": 136,
+          "answer": 14
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-921b834e317c393c6133cd01": {
+        "method": "calculator",
+        "result": {
+          "cost": 203,
+          "answer": 47
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-75af705811186356de52c4eb": {
+        "method": "calculator",
+        "result": {
+          "cost": 147,
+          "answer": 3
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-50bd8bf9a9de171ea1fc48a0": {
+        "method": "calculator",
+        "result": {
+          "cost": 785,
+          "answer": 15
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-b5af95b6a925a4e1018d660a": {
+        "method": "calculator",
+        "result": {
+          "cost": 225,
+          "answer": 25
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-4fb803ba7e7afbcb4109da45": {
+        "method": "calculator",
+        "result": {
+          "cost": 560,
+          "answer": 40
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-2ef8a1fea828d56b73d77603": {
+        "method": "calculator",
+        "result": {
+          "cost": 623,
+          "answer": 27
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-c677fb14087ebb532df60a8c": {
+        "method": "calculator",
+        "result": {
+          "cost": 271,
+          "answer": 29
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-fd4b6c719fcd15745fc26ead": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 30
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-028e92a83c14a148c4adaf25": {
+        "method": "calculator",
+        "result": {
+          "count": 8,
+          "answer": 56
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-613c3fc12ccdec19ab97519f": {
+        "method": "calculator",
+        "result": {
+          "count": 2,
+          "answer": 21
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-dc3a7ee14f01fdae19a5eb0f": {
+        "method": "calculator",
+        "result": {
+          "count": 2,
+          "answer": 12
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-a9c32b9a06102d2829cd5f79": {
+        "method": "calculator",
+        "result": {
+          "count": 7,
+          "answer": 77
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-6862957496075027cb308a14": {
+        "method": "calculator",
+        "result": {
+          "count": 5,
+          "answer": 66
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-240313d40ec768d8762583b6": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 25
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-2e16588f2df23be457906a14": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 32
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-e5566e4fc5b24342aacd62fc": {
+        "method": "calculator",
+        "result": {
+          "count": 2,
+          "answer": 26
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-600e8a9e380bd46a566448b1": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 64
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-1994811949313d353de34ed5": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 43
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-9d735505c76d08d0bbf84b81": {
+        "method": "calculator",
+        "result": {
+          "count": 1,
+          "answer": 12
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-603974af5b5556290a37905a": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 21
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-7ddf58a2408144c5098e16af": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 36
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-476a39ce57a5117a3964e4f4": {
+        "method": "calculator",
+        "result": {
+          "count": 6,
+          "answer": 62
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-e518c8ecbb86934fe6479545": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 38
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-4e2eeffd74388ab4ce3c135b": {
+        "method": "calculator",
+        "result": {
+          "total": 127,
+          "answer": 32
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-ffa336cba24b281811c17cc3": {
+        "method": "calculator",
+        "result": {
+          "total": 126,
+          "answer": 16
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-a3fa2a5765618f3d73584e63": {
+        "method": "calculator",
+        "result": {
+          "total": 147,
+          "answer": 30
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-21e0018b7011978b283ac795": {
+        "method": "calculator",
+        "result": {
+          "total": 97,
+          "answer": 17
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-9886fd12b0cec636e73f75eb": {
+        "method": "calculator",
+        "result": {
+          "total": 60,
+          "answer": 6
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-bfe76e3d1908786edbd1cf0e": {
+        "method": "calculator",
+        "result": {
+          "total": 62,
+          "answer": 11
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-e5c46e5066fa06e28a1b3342": {
+        "method": "calculator",
+        "result": {
+          "total": 88,
+          "answer": 13
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-0e31a1af7baee61e4619a0d4": {
+        "method": "calculator",
+        "result": {
+          "total": 130,
+          "answer": 19
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-cb83a323bccaee95f360bcaa": {
+        "method": "calculator",
+        "result": {
+          "total": 131,
+          "answer": 22
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-70a1cd0e2d30c8ce4590152e": {
+        "method": "calculator",
+        "result": {
+          "total": 85,
+          "answer": 22
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-d2f4646c98070db4393ae29e": {
+        "method": "calculator",
+        "result": {
+          "total": 61,
+          "answer": 21
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-d39ec92f9ce44e1b6a838e6a": {
+        "method": "calculator",
+        "result": {
+          "total": 41,
+          "answer": 5
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-1024730fb7bb88e25000777e": {
+        "method": "calculator",
+        "result": {
+          "total": 80,
+          "answer": 20
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-b0788c73b966c00261001e26": {
+        "method": "calculator",
+        "result": {
+          "total": 67,
+          "answer": 12
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-383bf7c9ad13e36a4e148ab7": {
+        "method": "calculator",
+        "result": {
+          "total": 49,
+          "answer": 13
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-fa9be853e98340198bc32a9c": {
+        "method": "calculator",
+        "result": {
+          "total": 119,
+          "answer": 20
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-de59ded50f42e2b06b710bee": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 226
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-a183d3ee7d1c5b7ac50b5dc8": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 150
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-a683383aa488874e48cf372a": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 176
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-8ea19251b86198dc51475f04": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 177
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-0e2fd3a3ed111bb4e117fe1a": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 194
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-e0a4841677e95feb66ceaf2d": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 246
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-847feea4d2a837fea61f45b6": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 229
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-ef68b563d1fe8f8c36bb1be3": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 168
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-d1edf80f9dcebf3072f7e193": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 124
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-0e9499bcc1b6763fe20f4368": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 302
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-9cad3eb88056007a0dcee042": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 140
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-fe5a31a299c537de2c91a2bb": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 143
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-e19b2a764e0966a023bbb422": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 203
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-0d033e7a7cecab9aeed2f89d": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 191
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-f6afe775e57ac5a0f926f985": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 169
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-1321c7f679d121accc836db0": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 191
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-1abf4c646d43d71159bbf594": {
+        "method": "calculator",
+        "result": {
+          "mills": 42570,
+          "answer": 4257
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-04020283626e5a1e731aee08": {
+        "method": "calculator",
+        "result": {
+          "mills": 38181,
+          "answer": 3818
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-3a31a3b16b990325784e542b": {
+        "method": "calculator",
+        "result": {
+          "mills": 48653,
+          "answer": 4865
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-26c36122d49390bd1afe00e8": {
+        "method": "calculator",
+        "result": {
+          "mills": 10704,
+          "answer": 1070
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-470fbf87e079e5eb9c09a5c7": {
+        "method": "calculator",
+        "result": {
+          "mills": 27488,
+          "answer": 2749
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-f1987e7d9cf81ac755102df4": {
+        "method": "calculator",
+        "result": {
+          "mills": 26244,
+          "answer": 2624
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-d04690d1c3bc6a2f3c0ecca6": {
+        "method": "direct",
+        "result": {
+          "mills": 67092,
+          "answer": 6709
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-22d1df51b62d263f9a91cdc0": {
+        "method": "calculator",
+        "result": {
+          "mills": 3712,
+          "answer": 371
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-261f3aa00b0c6f4d16ec923f": {
+        "method": "calculator",
+        "result": {
+          "mills": 26416,
+          "answer": 2642
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-51af7fa601eb6a44b5186528": {
+        "method": "calculator",
+        "result": {
+          "mills": 47416,
+          "answer": 4742
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-4a1ad2ccbdd4b203863afbb9": {
+        "method": "calculator",
+        "result": {
+          "mills": 73780,
+          "answer": 7378
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-d5cf4d8dc68f1749f682ee66": {
+        "method": "calculator",
+        "result": {
+          "mills": 35288,
+          "answer": 3529
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-de35707b9616ef4d0de133cb": {
+        "method": "calculator",
+        "result": {
+          "mills": 84195,
+          "answer": 8420
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-e4d090a44ae72a42f74db150": {
+        "method": "calculator",
+        "result": {
+          "mills": 12768,
+          "answer": 1277
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-fc14aa650bc1baa22c8513fd": {
+        "method": "calculator",
+        "result": {
+          "mills": 73980,
+          "answer": 7398
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-c249954a973014206d0f0e29": {
+        "method": "calculator",
+        "result": {
+          "mills": 17960,
+          "answer": 1796
+        },
+        "full": true,
+        "correct": true
+      }
+    }
+  },
+  "router": {
+    "full": 87,
+    "correct": 87,
+    "fallback": 16,
+    "examples": {
+      "calc-2124e655a4e75509532a6367": {
+        "method": "direct",
+        "result": {
+          "incoming": 21,
+          "answer": 23
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-eed3611b0b5e67a8d6f8a25d": {
+        "method": "direct",
+        "result": {
+          "incoming": 198,
+          "answer": 255
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-41fee2faf3a9fb47379decac": {
+        "method": "direct",
+        "result": {
+          "incoming": 99,
+          "answer": 120
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-85ffd1554e7f6fa3dccb11c0": {
+        "method": "direct",
+        "result": {
+          "incoming": 21,
+          "answer": 25
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-e98b2e73d325cc2e8a76ebc4": {
+        "method": "direct",
+        "result": {
+          "incoming": 34,
+          "answer": 43
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-63d06b0dd5b029ba0d4ab7ff": {
+        "method": "direct",
+        "result": {
+          "incoming": 24,
+          "answer": 61
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-f580b568e1a686c8abd1c901": {
+        "method": "direct",
+        "result": {
+          "incoming": 80,
+          "answer": 99
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-a483a25ccdc6dbffb5657a7f": {
+        "method": "direct",
+        "result": {
+          "incoming": 110,
+          "answer": 129
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-ee02dfec5584683fdbbc8659": {
+        "method": "direct",
+        "result": {
+          "incoming": 154,
+          "answer": 180
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-ce3d380f1a6228214123ce19": {
+        "method": "direct",
+        "result": {
+          "incoming": 98,
+          "answer": 149
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-804bec60dd1e1cf5418b0d20": {
+        "method": "direct",
+        "result": {
+          "incoming": 16,
+          "answer": 64
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-6fb2441582f590d604a72dfe": {
+        "method": "direct",
+        "result": {
+          "incoming": 30,
+          "answer": 48
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-00cd41442da05623b28c513c": {
+        "method": "direct",
+        "result": {
+          "incoming": 108,
+          "answer": 137
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-44dea47a086541e6044b429a": {
+        "method": "direct",
+        "result": {
+          "incoming": 80,
+          "answer": 64
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-ec00beb5c40af7c68588fb66": {
+        "method": "calculator",
+        "result": {
+          "incoming": 80,
+          "answer": 20
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-38fb51a213fbc8dae774e4c8": {
+        "method": "calculator",
+        "result": {
+          "incoming": 119,
+          "answer": 35
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-9f7564067072307a85c1cb08": {
+        "method": "calculator",
+        "result": {
+          "cost": 340,
+          "answer": 10
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-26f32674d16ed8ce9079c1fd": {
+        "method": "calculator",
+        "result": {
+          "cost": 404,
+          "answer": 46
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-8e135c220ea6933c471503ea": {
+        "method": "calculator",
+        "result": {
+          "cost": 515,
+          "answer": 35
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-c8decb0751a7b4227cc1675d": {
+        "method": "calculator",
+        "result": {
+          "cost": 96,
+          "answer": 4
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-21e7a2ef8cc171df897ab54d": {
+        "method": "calculator",
+        "result": {
+          "cost": 769,
+          "answer": 31
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-661f9cd07c37fea13ae22248": {
+        "method": "calculator",
+        "result": {
+          "cost": 510,
+          "answer": 40
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-ac14454f93247de61cc6bc76": {
+        "method": "calculator",
+        "result": {
+          "cost": 60,
+          "answer": 40
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-d66f9ba5eb81597fac5ef3fc": {
+        "method": "calculator",
+        "result": {
+          "cost": 549,
+          "answer": 1
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-b679ad6d9e11ee9610a380da": {
+        "method": "calculator",
+        "result": {
+          "cost": 136,
+          "answer": 14
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-921b834e317c393c6133cd01": {
+        "method": "calculator",
+        "result": {
+          "cost": 203,
+          "answer": 47
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-75af705811186356de52c4eb": {
+        "method": "calculator",
+        "result": {
+          "cost": 147,
+          "answer": 3
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-50bd8bf9a9de171ea1fc48a0": {
+        "method": "calculator",
+        "result": {
+          "cost": 785,
+          "answer": 15
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-b5af95b6a925a4e1018d660a": {
+        "method": "calculator",
+        "result": {
+          "cost": 225,
+          "answer": 25
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-4fb803ba7e7afbcb4109da45": {
+        "method": "calculator",
+        "result": {
+          "cost": 560,
+          "answer": 40
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-2ef8a1fea828d56b73d77603": {
+        "method": "calculator",
+        "result": {
+          "cost": 623,
+          "answer": 27
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-c677fb14087ebb532df60a8c": {
+        "method": "calculator",
+        "result": {
+          "cost": 271,
+          "answer": 29
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-fd4b6c719fcd15745fc26ead": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 30
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-028e92a83c14a148c4adaf25": {
+        "method": "calculator",
+        "result": {
+          "count": 6,
+          "answer": 52
+        },
+        "full": false,
+        "correct": false
+      },
+      "calc-613c3fc12ccdec19ab97519f": {
+        "method": "calculator",
+        "result": {
+          "count": 2,
+          "answer": 21
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-dc3a7ee14f01fdae19a5eb0f": {
+        "method": "calculator",
+        "result": {
+          "count": 2,
+          "answer": 12
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-a9c32b9a06102d2829cd5f79": {
+        "method": "calculator",
+        "result": {
+          "count": 7,
+          "answer": 77
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-6862957496075027cb308a14": {
+        "method": "calculator",
+        "result": {
+          "count": 5,
+          "answer": 66
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-240313d40ec768d8762583b6": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 25
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-2e16588f2df23be457906a14": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 32
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-e5566e4fc5b24342aacd62fc": {
+        "method": "calculator",
+        "result": {
+          "count": 2,
+          "answer": 26
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-600e8a9e380bd46a566448b1": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 64
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-1994811949313d353de34ed5": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 43
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-9d735505c76d08d0bbf84b81": {
+        "method": "calculator",
+        "result": {
+          "count": 1,
+          "answer": 12
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-603974af5b5556290a37905a": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 21
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-7ddf58a2408144c5098e16af": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 36
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-476a39ce57a5117a3964e4f4": {
+        "method": "calculator",
+        "result": {
+          "count": 6,
+          "answer": 62
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-e518c8ecbb86934fe6479545": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 38
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-4e2eeffd74388ab4ce3c135b": {
+        "method": "calculator",
+        "result": {
+          "total": 127,
+          "answer": 32
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-ffa336cba24b281811c17cc3": {
+        "method": "direct",
+        "result": {
+          "total": 126,
+          "answer": 16
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-a3fa2a5765618f3d73584e63": {
+        "method": "calculator",
+        "result": {
+          "total": 147,
+          "answer": 30
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-21e0018b7011978b283ac795": {
+        "method": "calculator",
+        "result": {
+          "total": 97,
+          "answer": 17
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-9886fd12b0cec636e73f75eb": {
+        "method": "calculator",
+        "result": {
+          "total": 60,
+          "answer": 6
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-bfe76e3d1908786edbd1cf0e": {
+        "method": "calculator",
+        "result": {
+          "total": 62,
+          "answer": 11
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-e5c46e5066fa06e28a1b3342": {
+        "method": "calculator",
+        "result": {
+          "total": 88,
+          "answer": 13
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-0e31a1af7baee61e4619a0d4": {
+        "method": "direct",
+        "result": {
+          "total": 130,
+          "answer": 19
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-cb83a323bccaee95f360bcaa": {
+        "method": "calculator",
+        "result": {
+          "total": 131,
+          "answer": 22
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-70a1cd0e2d30c8ce4590152e": {
+        "method": "calculator",
+        "result": {
+          "total": 85,
+          "answer": 22
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-d2f4646c98070db4393ae29e": {
+        "method": "calculator",
+        "result": {
+          "total": 61,
+          "answer": 21
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-d39ec92f9ce44e1b6a838e6a": {
+        "method": "calculator",
+        "result": {
+          "total": 41,
+          "answer": 5
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-1024730fb7bb88e25000777e": {
+        "method": "calculator",
+        "result": {
+          "total": 80,
+          "answer": 20
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-b0788c73b966c00261001e26": {
+        "method": "calculator",
+        "result": {
+          "total": 67,
+          "answer": 12
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-383bf7c9ad13e36a4e148ab7": {
+        "method": "calculator",
+        "result": {
+          "total": 49,
+          "answer": 13
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-fa9be853e98340198bc32a9c": {
+        "method": "calculator",
+        "result": {
+          "total": 119,
+          "answer": 20
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-de59ded50f42e2b06b710bee": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 226
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-a183d3ee7d1c5b7ac50b5dc8": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 150
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-a683383aa488874e48cf372a": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 176
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-8ea19251b86198dc51475f04": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 177
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-0e2fd3a3ed111bb4e117fe1a": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 194
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-e0a4841677e95feb66ceaf2d": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 246
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-847feea4d2a837fea61f45b6": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 229
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-ef68b563d1fe8f8c36bb1be3": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 168
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-d1edf80f9dcebf3072f7e193": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 124
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-0e9499bcc1b6763fe20f4368": {
+        "method": "calculator",
+        "result": {
+          "count": 2,
+          "answer": 73
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-9cad3eb88056007a0dcee042": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 140
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-fe5a31a299c537de2c91a2bb": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 143
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-e19b2a764e0966a023bbb422": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 203
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-0d033e7a7cecab9aeed2f89d": {
+        "method": "calculator",
+        "result": {
+          "count": 3,
+          "answer": 191
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-f6afe775e57ac5a0f926f985": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 169
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-1321c7f679d121accc836db0": {
+        "method": "calculator",
+        "result": {
+          "count": 4,
+          "answer": 191
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-1abf4c646d43d71159bbf594": {
+        "method": "calculator",
+        "result": {
+          "mills": 42570,
+          "answer": 4257
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-04020283626e5a1e731aee08": {
+        "method": "calculator",
+        "result": {
+          "mills": 38181,
+          "answer": 3818
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-3a31a3b16b990325784e542b": {
+        "method": "calculator",
+        "result": {
+          "mills": 48653,
+          "answer": 4865
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-26c36122d49390bd1afe00e8": {
+        "method": "calculator",
+        "result": {
+          "mills": 10704,
+          "answer": 1070
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-470fbf87e079e5eb9c09a5c7": {
+        "method": "calculator",
+        "result": {
+          "mills": 27488,
+          "answer": 2749
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-f1987e7d9cf81ac755102df4": {
+        "method": "calculator",
+        "result": {
+          "mills": 26244,
+          "answer": 2624
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-d04690d1c3bc6a2f3c0ecca6": {
+        "method": "calculator",
+        "result": {
+          "mills": 67092,
+          "answer": 6709
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-22d1df51b62d263f9a91cdc0": {
+        "method": "calculator",
+        "result": {
+          "mills": 3712,
+          "answer": 371
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-261f3aa00b0c6f4d16ec923f": {
+        "method": "calculator",
+        "result": {
+          "mills": 26416,
+          "answer": 2642
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-51af7fa601eb6a44b5186528": {
+        "method": "calculator",
+        "result": {
+          "mills": 47416,
+          "answer": 4742
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-4a1ad2ccbdd4b203863afbb9": {
+        "method": "calculator",
+        "result": {
+          "mills": 73780,
+          "answer": 7378
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-d5cf4d8dc68f1749f682ee66": {
+        "method": "calculator",
+        "result": {
+          "mills": 35288,
+          "answer": 3529
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-de35707b9616ef4d0de133cb": {
+        "method": "calculator",
+        "result": {
+          "mills": 84195,
+          "answer": 8420
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-e4d090a44ae72a42f74db150": {
+        "method": "calculator",
+        "result": {
+          "mills": 12768,
+          "answer": 1277
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-fc14aa650bc1baa22c8513fd": {
+        "method": "calculator",
+        "result": {
+          "mills": 73980,
+          "answer": 7398
+        },
+        "full": true,
+        "correct": true
+      },
+      "calc-c249954a973014206d0f0e29": {
+        "method": "calculator",
+        "result": {
+          "mills": 17960,
+          "answer": 1796
+        },
+        "full": true,
+        "correct": true
+      }
+    }
+  }
+}

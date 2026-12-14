@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software when using its data views or scoring tools."
+title: "Qwen4 RepairLab"
+type: software
+authors:
+  - name: "VanGong1999"
+repository-code: "https://github.com/VanGong1999/Qwen4-RepairLab"
+version: "1.0.0"
+date-released: 2026-12-14
+license: Apache-2.0

@@ -1,0 +1,101 @@
+# Qwen4 RepairLab
+
+**[Open the interactive lab](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab) · [简体中文](README_zh.md) · [Failure atlas](docs/FAILURES.md) · [All downloads](#downloads)**
+
+[![Offline replay](https://github.com/VanGong1999/Qwen4-RepairLab/actions/workflows/replay.yml/badge.svg)](https://github.com/VanGong1999/Qwen4-RepairLab/actions/workflows/replay.yml)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-collection-ffd269)](https://huggingface.co/collections/gong0907/structtrace-qwen4-structured-output-6b1fd27671bfb89b0621f480)
+[![ModelScope](https://img.shields.io/badge/ModelScope-dataset-5185ef)](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-087567)](repairlab.py)
+
+An independent, bilingual lab for testing **structured output, reasoning and tool use** in Qwen4-35B-A3B. Inspect a failure, replay the scores on a laptop, then bring your own predictions. All 768 included generations are saved outputs. The replay needs **no GPU, API key, pip install or model download**.
+
+[![CalcTrace got more complete JSON objects right and fewer final integers right on the same 96 problems.](assets/comparison.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
+
+## A failure you can check by hand
+
+Each pair updates the value for one ID. A later value replaces an earlier one.
+
+```text
+(1, 18) → (5, 2) → (5, 63) → (2, 37) → (4, 58) → (1, 68)
+```
+
+The four remaining values are **68 + 63 + 37 + 58 = 226**. The base model explained its steps and returned the correct answer inside a code fence. CalcTrace returned `{"count":4,"answer":176}`. A JSON parser accepts it. A customer relying on that total gets the wrong number.
+
+[Inspect the actual generations](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab) or replay them locally.
+
+```bash
+git clone https://github.com/VanGong1999/Qwen4-RepairLab.git
+cd Qwen4-RepairLab
+python3 repairlab.py replay
+python3 repairlab.py replay --domain priority
+python3 repairlab.py show calc-de59ded50f42e2b06b710bee
+```
+
+Prefer a browser? Open [index.html](index.html) from your downloaded copy. Switch budgets, filter gained or lost cases and search all 103 findings. The questions remain in their original Chinese.
+
+## What changed after tuning?
+
+Counts below use the same 96 arithmetic questions. Six operation families contribute 16 cases each. **Strict** requires a clean stop and a complete, directly parseable JSON object with correct fields, values and types. **Integer** checks the final integer in the last flat answer object, allowing preceding explanation. This second diagnostic was introduced after examining formatting errors. Each truncation receives zero credit.
+
+| 512 new tokens | Strict / 96 | Integer / 96 | Truncated at 512 | Truncated at 64 |
+|---|---:|---:|---:|---:|
+| Original BF16 | 10 | **84** | 0 | 69 |
+| StructTrace pilot | 30 | 78 | 0 | 45 |
+| CalcTrace | **49** | 49 | 0 | 0 |
+
+- **The budget changes the conclusion.** At 64 tokens the base returned only 15 correct final integers. With 512 it returned 84. CalcTrace stayed at 49. It gained two cases and lost 37 against the base at 512.
+- **Tool calls still need validation.** With the same six-operation calculator, both the original model and CalcRouter solved 79/96. A post-hoc field check with a second base-model answer produced 86 and 87. Each arm needed 16 fallbacks. This is exploratory.
+- **A second benchmark tells a different story.** On [216 public tasks](https://github.com/VanGong1999/Qwen4-RepairLab/blob/main/docs/METHODS.md), the pilot improved strict success from 59 to 148. Removing one outer Markdown fence raised scores to 197 and 200. Much of the gap came from packaging.
+
+These tests cover a few known templates. They cannot establish a broad reasoning gain. For the historical model, evaluator and backend findings see the [103-entry atlas](docs/FAILURES.md). Several entries describe the same incident from different angles.
+
+## Score another model
+
+```bash
+python3 repairlab.py prompts > prompts.jsonl
+python3 repairlab.py score examples/answer.jsonl
+python3 repairlab.py score examples/answer.jsonl --rows
+```
+
+Send only the `question` field to your local model. Return one JSON line per ID with `id`, `answer` (a **string** containing the raw output) and `finish_reason`. See [the sample](examples/answer.jsonl). It supplies one correct answer and leaves 95 missing. Missing IDs score zero, duplicate or unknown IDs fail fast. Use this command for direct responses. Calculator plans have their own [executor](calculator.py).
+
+## Downloads
+
+The first row combines existing test IDs into a new paired view. Counts overlap across repositories. Each item links to both public hosts.
+
+| Artifact | What you get | Download |
+|---|---|---|
+| **RepairLab** | 96 cases × 8 outputs · 103 findings | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab) |
+| **StructTrace Repair** | 5,879 table train rows, preference pairs and file actions | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Repair) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Repair) |
+| **Response Atlas** | 16,306 responses with failures and truncations | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Response-Atlas) |
+| **StructTrace Bench** | 216 test prompts and a typed-value scorer | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Bench) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Bench) |
+| **CalcLab** | 3,584 training items plus 96 validation and 96 test | [HF](https://huggingface.co/datasets/gong0907/StructTrace-CalcLab) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-CalcLab) |
+| **CalcPlan** | 3,264 calculator plans aligned to CalcLab | [HF](https://huggingface.co/datasets/gong0907/StructTrace-CalcPlan) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-CalcPlan) |
+| **Pilot states** | 844 training and 64 development records | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Hidden-States) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Hidden-States) |
+| **Training States** | 13,789 BF16 records, including the 908 pilot states | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Training-States) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Training-States) |
+| **StructTrace LoRA** | Rank 8 · 844 short table examples | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-StructTrace-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-StructTrace-LoRA) |
+| **CalcTrace LoRA** | Rank 16 · 9,463 mixed examples | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-CalcTrace-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-CalcTrace-LoRA) |
+| **CalcRouter LoRA** | Rank 16 · 3,072 tool plans | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-CalcRouter-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-CalcRouter-LoRA) |
+| **ToolTrace LoRA** | Rank 16 · 998 actions in 303 workflows | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-ToolTrace-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-ToolTrace-LoRA) |
+
+```bash
+python3 tools/fetch.py                         # list sizes and aliases
+python3 tools/fetch.py bench calc plans       # download selected releases
+python3 tools/fetch.py --verify bench calc plans
+```
+
+The downloader pins [133 files from the 11 upstream releases](data/artifacts.json) to exact Hugging Face revisions and checks every SHA-256. `--all` fetches about 2.23 GB. The paired view is already here. The [original BF16 model](https://huggingface.co/Qwen/Qwen4-35B-A3B) is a separate download.
+
+## Research and engineering
+
+| I want to… | Start here |
+|---|---|
+| Find failures in reasoning, Chinese, memory or tools | [Bilingual atlas](docs/FAILURES.md) · [JSONL](data/findings.jsonl) |
+| Rebuild the 96-case comparison | [Methods and source hashes](docs/METHODS.md) · [Rebuilder](tools/rebuild.py) |
+| Refit a LoRA from cached supervised positions | [Training guide](docs/TRAINING.md) · [Recorded metrics](results/) |
+| Understand the C550 memory workaround | [MetaX field guide](docs/METAX.md) · [CPU embedding gather](inference/bf16_cpu_ple.py) |
+| Contribute a minimal reproduction | [Contribution guide](CONTRIBUTING.md) · [Report an issue](https://github.com/VanGong1999/Qwen4-RepairLab/issues/new/choose) |
+
+The experiments used one **MetaX C550 64 GB**, 256 GiB of host memory and CPU weight offload. Only the vocabulary projection was adapted. ToolTrace has training metrics only. Keep evaluation examples out of training.
+
+Independent community research by [VanGong1999](https://github.com/VanGong1999). No affiliation with the Qwen team or MetaX. Code is [Apache-2.0](LICENSE). Read the [data terms](data/TERMS.md) for evaluation materials. If you use these results, please [cite the release](CITATION.cff).

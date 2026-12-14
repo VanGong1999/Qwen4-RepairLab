@@ -1,0 +1,18 @@
+{
+  "direct": {
+    "url": "https://huggingface.co/gong0907/Qwen4-35B-A3B-CalcTrace-LoRA/resolve/b8dbd102f9d2257e648d7ed9e9c10576d3d7f879/predictions.jsonl",
+    "sha256": "8e97ef9c37e528750b5ae0045388c22e63ed82d464d4da12736729a47084d0f1"
+  },
+  "tools": {
+    "url": "https://huggingface.co/gong0907/Qwen4-35B-A3B-CalcRouter-LoRA/resolve/e15e48b58f98046332183ec82fbf49943b11e6ab/predictions.jsonl",
+    "sha256": "32b8ca6c7bf3205c33b83180edfc49d734aecfec3977df67b540355d1287ebd6"
+  },
+  "questions": {
+    "url": "https://huggingface.co/datasets/gong0907/StructTrace-CalcLab/resolve/c2f8184cd46403d24896e1abcaeedaa3f3e4af43/test.parquet",
+    "sha256": "ac1e66d90277a73debb4d96a9512c45e6c7162654e8803cb2870c57a151ed60f"
+  },
+  "plans": {
+    "url": "https://huggingface.co/datasets/gong0907/StructTrace-CalcPlan/resolve/045a95eb58d6c524e968f451fa89094255552377/test.parquet",
+    "sha256": "e6d1a67ea2175af91eb93a50d1999503c356dc0054b14323241c1630d9eaffb1"
+  }
+}

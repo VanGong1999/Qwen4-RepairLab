@@ -1,0 +1,622 @@
+{
+  "repair": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Repair",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Repair",
+    "revision": "b54f7e242971c16d39f65a59935e64550f3aeacc",
+    "type": "dataset",
+    "files": {
+      "sft/train.parquet": {
+        "sha256": "72a8b7d68f190e76855b52bbd9c94821af9a67a4cbfb6c37ca4824fcd487a714",
+        "bytes": 1687626
+      },
+      "sft/validation.parquet": {
+        "sha256": "015612640b5722f04a516303e0bb46bc5de2736cf49bfc3c5725327274f4f979",
+        "bytes": 210651
+      },
+      "preferences/train.parquet": {
+        "sha256": "f7a90f3b223b5fb478c79f9c10ae51eadd0abfdb3ba48328f8a0b3135bf60b57",
+        "bytes": 846750
+      },
+      "preferences/validation.parquet": {
+        "sha256": "f89eb55720b499a5a95bd50498d7a11d00d558a343b69c79ac657fdcb0eede41",
+        "bytes": 93759
+      },
+      "tool_actions/train.parquet": {
+        "sha256": "43c9644b947af48b654c652adb561eafd79c28dc6c3c5b9a5af1f948c069f8b6",
+        "bytes": 476707
+      },
+      "LICENSE.md": {
+        "sha256": "d892f8b0ad4da2ead6ce8b0fa8c94984ce7790be139e082227b66ae203b75780",
+        "bytes": 622
+      },
+      "README.md": {
+        "sha256": "f2291c06280e531a4955b4549716201380285dc3f4fde897eb3b50ac46007be4",
+        "bytes": 6370
+      },
+      "SHA256SUMS": {
+        "sha256": "3d4a3a1002e5b0fc8961a3972d7fd9880f6a0b843413cc24341a09339db681e0",
+        "bytes": 608
+      }
+    }
+  },
+  "bench": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-Bench",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-Bench",
+    "revision": "4071fa7b9c1cbecfe61b0f4e46d58a28a63ff10c",
+    "type": "dataset",
+    "files": {
+      "questions.jsonl": {
+        "sha256": "082f05bcc747547bd8a8b054349f7c1ef450eab34485332bc1737c3b444a9ad6",
+        "bytes": 64171
+      },
+      "answers.jsonl": {
+        "sha256": "e6f0641abe6e3123f9349c44e9807b7a4ca9946b680e659d0d2a9b5a79999b41",
+        "bytes": 18841
+      },
+      "eval/test.parquet": {
+        "sha256": "7fe4905ae4366fde99a42b82f33798f9b861f4f3cf80d95b70163bfd00144ae5",
+        "bytes": 5347
+      },
+      "challenge.py": {
+        "sha256": "ccba279af7b6322f2fb8974aca35280676b888ee657feaa80a917cd73bcdbb4e",
+        "bytes": 4091
+      },
+      "LICENSE.md": {
+        "sha256": "dbfd61cbb4b1d9ffe296893788ad60c4a9bbcea43c963f9434ac47d41aef59a5",
+        "bytes": 261
+      },
+      "README.md": {
+        "sha256": "c04059c8b5d4b05ec30ff8142676a0eb4e49cba0f857a2d35e8cfd378339caa8",
+        "bytes": 4260
+      },
+      "SHA256SUMS": {
+        "sha256": "20237a4fecc5e0a7e7390772a0a3d6205fa5054134f7572ed38359b44111917e",
+        "bytes": 478
+      }
+    }
+  },
+  "pilot-states": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Hidden-States",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Hidden-States",
+    "revision": "0678981af4de4e1ac48d3eb121c899f63d574202",
+    "type": "dataset",
+    "files": {
+      "train.safetensors": {
+        "sha256": "a82fce9f7bfeb2ff0a986e650c4716e2855e13de685186f4b2bfdd04f1ab0240",
+        "bytes": 110639896
+      },
+      "validation.safetensors": {
+        "sha256": "7aaa561581bfd577b3981f05cabcf942a0639b20fdfeb4b1ff7c8219a7cb7af3",
+        "bytes": 12172616
+      },
+      "train.parquet": {
+        "sha256": "66f0a9eff3c10119b68d74343b7ec9f1795315d51aa46431d65d908d54e5cccf",
+        "bytes": 115971
+      },
+      "validation.parquet": {
+        "sha256": "65cfe2ab18f0eedcb1d40bc3210018e6880761ca5a558c7fed1bebb0a37f3d39",
+        "bytes": 16315
+      },
+      "fit.py": {
+        "sha256": "2e0745b3dab9644ceef0e7677c83908115f362f9d181ca06f3c2a62f6c014221",
+        "bytes": 3727
+      },
+      "LICENSE.md": {
+        "sha256": "d892f8b0ad4da2ead6ce8b0fa8c94984ce7790be139e082227b66ae203b75780",
+        "bytes": 622
+      },
+      "README.md": {
+        "sha256": "556d8b58839926f3413b6f7b140dab47f1141b8efb836daf68ff65d97963f1e0",
+        "bytes": 3815
+      },
+      "SHA256SUMS": {
+        "sha256": "556767908382bd7134e4b652fe5334bdb0ac7f24eac8c464001d116f80b975b8",
+        "bytes": 564
+      }
+    }
+  },
+  "pilot": {
+    "huggingface": "https://huggingface.co/gong0907/Qwen4-35B-A3B-StructTrace-LoRA",
+    "modelscope": "https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-StructTrace-LoRA",
+    "revision": "0acb621810b6207781b0555b7a412dc0e7dd5261",
+    "type": "model",
+    "files": {
+      "adapter_model.safetensors": {
+        "sha256": "a81142584fe594ac66d758ab6535b0e86141183cd71345ffdf21e98fafd16f8f",
+        "bytes": 8012024
+      },
+      "adapter_config.json": {
+        "sha256": "32c0f02a606d54655d71fd6ddfb6e261ad1bbf97e3054a2f9f316b72bce58bef",
+        "bytes": 355
+      },
+      "metrics.json": {
+        "sha256": "62caa5e74a5978868e4de4092e59a058c76b8891900e777a045db47b0f30e1a7",
+        "bytes": 1295
+      },
+      "evaluation.json": {
+        "sha256": "8b4bdf7f94ab3f108630a20892a395732c4002f628858f6b6b849a3cfdcc269e",
+        "bytes": 6034
+      },
+      "fit.py": {
+        "sha256": "2e0745b3dab9644ceef0e7677c83908115f362f9d181ca06f3c2a62f6c014221",
+        "bytes": 3727
+      },
+      "prepare.py": {
+        "sha256": "2312a7d51eab22b8788ed9f710dcbc57a0de401887acc9aaa47e166fa71e3dc7",
+        "bytes": 1831
+      },
+      "evaluate.py": {
+        "sha256": "ce3b269908a960c0aa9171a0dc71a705656c308ceda600589792908f9f20fe66",
+        "bytes": 3475
+      },
+      "LICENSE": {
+        "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "bytes": 11343
+      },
+      "results.jsonl": {
+        "sha256": "e16a226a2cce68225cf8918f1c7485143eaa23731a9b40f5b76682132bc7994d",
+        "bytes": 111127
+      },
+      "README.md": {
+        "sha256": "e368e257a48ae05962c4fd326dbace1da4332e2e95b2f01890d0d5433c01fa40",
+        "bytes": 11371
+      },
+      "SHA256SUMS": {
+        "sha256": "b22a8e71926b6e05cf1a4dcbafae48cc066d93d515dcfc250902ea7c4758e315",
+        "bytes": 881
+      },
+      "format_control.py": {
+        "sha256": "4b38dcecf195b2477548dfecf8877677c35bfc497ed3b9641cc1b7dd6de6797f",
+        "bytes": 1342
+      }
+    }
+  },
+  "atlas": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Response-Atlas",
+    "revision": "66223cf347d50c59bbb112294d89fd1e5e57ecd6",
+    "type": "dataset",
+    "files": {
+      "cover.png": {
+        "sha256": "5f4ebecb96a18aeed901ecc10c32e9bd4d53580aa6f01e2cad6181ca6ea99f78",
+        "bytes": 36066
+      },
+      "agents.parquet": {
+        "sha256": "f1767dc5ed97a736e18ef941c4b3e42dbf21dd84e349697704dd5bfae11e9224",
+        "bytes": 3263991
+      },
+      "instructions.parquet": {
+        "sha256": "098eacd51f5d31aa3bc99a7c8d3ceb1ab08c235d5bf21bb77bcf7622c96096d9",
+        "bytes": 4523423
+      },
+      "reasoning.parquet": {
+        "sha256": "8848fb8b32c0eb1d5ba2e2a507f5c7724dd5ee0489a8cdf903002a9d98acc3f0",
+        "bytes": 443861
+      },
+      "tables.parquet": {
+        "sha256": "75b9b1d833422ca4f47bd647408dae8dbfa4cafd3639cbf9788ae1033067ac93",
+        "bytes": 2086700
+      },
+      "inventory.json": {
+        "sha256": "68271f649b95c2dea6e48cb71b9f6e0226a008d509b75c993771d4a76a355871",
+        "bytes": 286
+      },
+      "LICENSE.md": {
+        "sha256": "d6f534297ff47540cda6ca9b1a23150350662e36ccf771b921083a03c7833c7a",
+        "bytes": 694
+      },
+      "PSF-LICENSE.txt": {
+        "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+        "bytes": 13936
+      },
+      "README.md": {
+        "sha256": "35827ecfd8c04cf49abe9c83716bb9c66d3a74ec554ae5dc9868e578838d8b7f",
+        "bytes": 4583
+      },
+      "SHA256SUMS": {
+        "sha256": "343d310515b64dec9f26aadce84ec9537daf1273b16393295ca1c95dd20dd34d",
+        "bytes": 725
+      }
+    }
+  },
+  "calc": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-CalcLab",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-CalcLab",
+    "revision": "c2f8184cd46403d24896e1abcaeedaa3f3e4af43",
+    "type": "dataset",
+    "files": {
+      "cover.png": {
+        "sha256": "03a50198424738328aa15122fad2b55f7d800f0252ff49e0b6b462588a99a672",
+        "bytes": 29855
+      },
+      "train.parquet": {
+        "sha256": "9b7d5eda680bf32e6272a73cf8688cddbe546c69d18a07e36d62e212490dda36",
+        "bytes": 245128
+      },
+      "validation.parquet": {
+        "sha256": "49be1eb14df5314191daae06058a1567fa5081eba0e569ed174530d052a2eed2",
+        "bytes": 11218
+      },
+      "test.parquet": {
+        "sha256": "ac1e66d90277a73debb4d96a9512c45e6c7162654e8803cb2870c57a151ed60f",
+        "bytes": 11263
+      },
+      "generate.py": {
+        "sha256": "b30459605c9c35ea421790a23ea2d4cc40cc46bfc79041a24778e13b8fcbdb54",
+        "bytes": 4165
+      },
+      "LICENSE.md": {
+        "sha256": "002d241c7f9b34e2fb94b886d8aec74b86476c20aaa39147c0e9b85eb1d88ee1",
+        "bytes": 573
+      },
+      "README.md": {
+        "sha256": "d59f18737b7361589375afc40b98cff94b30d6ec880538892522015ee155c1f9",
+        "bytes": 4168
+      },
+      "SHA256SUMS": {
+        "sha256": "22c067364db2174536a80ae5d9cdf09e6f8158d749a04d9b0226a9566873a3c5",
+        "bytes": 551
+      }
+    }
+  },
+  "plans": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-CalcPlan",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-CalcPlan",
+    "revision": "045a95eb58d6c524e968f451fa89094255552377",
+    "type": "dataset",
+    "files": {
+      "cover.png": {
+        "sha256": "798add109ce11874d6df8900b8092db62848046c487ba41ae5ca0212882c7f0b",
+        "bytes": 28714
+      },
+      "train.parquet": {
+        "sha256": "b9baceb3d6f16a8b002272725be4098a8b8cda2ab5b51b41731756852364bf19",
+        "bytes": 330291
+      },
+      "validation.parquet": {
+        "sha256": "45674bc6fed24fd22c0a48adb7cf2984811aab414328b155ee634211d3f3f398",
+        "bytes": 17110
+      },
+      "test.parquet": {
+        "sha256": "e6d1a67ea2175af91eb93a50d1999503c356dc0054b14323241c1630d9eaffb1",
+        "bytes": 17107
+      },
+      "calculator.py": {
+        "sha256": "612e1c148b6ad55f5e67b9d436b42bb59987f32f020cfb08daf268652fd87ad4",
+        "bytes": 1448
+      },
+      "LICENSE.md": {
+        "sha256": "002d241c7f9b34e2fb94b886d8aec74b86476c20aaa39147c0e9b85eb1d88ee1",
+        "bytes": 573
+      },
+      "README.md": {
+        "sha256": "37c416f428e612fb595e2918b54da8c957e410fc70e5d6cd93140b4adc51d6ae",
+        "bytes": 2860
+      },
+      "SHA256SUMS": {
+        "sha256": "593b220aa6bb252701cdd29e7987c7fe0b2cf4aff470aedb1676b4f08612f3b1",
+        "bytes": 553
+      }
+    }
+  },
+  "states": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Training-States",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Training-States",
+    "revision": "778a26fe91e6bbd093a87d9b3de81f7cc47f9a6f",
+    "type": "dataset",
+    "files": {
+      "cover.png": {
+        "sha256": "206f9f11af239df06d2ddc578dee8b301572afbb51802493bccf3575e1bbcdd1",
+        "bytes": 33932
+      },
+      "LICENSE.md": {
+        "sha256": "d892f8b0ad4da2ead6ce8b0fa8c94984ce7790be139e082227b66ae203b75780",
+        "bytes": 622
+      },
+      "inventory.json": {
+        "sha256": "3b86174bc218130babc2dcd7062c2d074eea0ede742c5e1bb98940a7a27a0f86",
+        "bytes": 1438
+      },
+      "trainlib.py": {
+        "sha256": "c27307a4b00afdf24048d93995672daecbdc323f5df0954eae882bf61facb865",
+        "bytes": 4439
+      },
+      "reason_train.parquet": {
+        "sha256": "7e9235cb3dfc3e1b485584c92a44ccc2920ae9b0ba706e6f2f87da99ad4e054e",
+        "bytes": 1146681
+      },
+      "table_validation.parquet": {
+        "sha256": "fc4ed931b28a9aa43433b87c1d0c69c835919bb445af9a8f2986bd844629cc5e",
+        "bytes": 17337
+      },
+      "math_validation.parquet": {
+        "sha256": "28fe19b57ad55ee34ec826a0ff9992e15e5bd1468c3c3b40520ccb427daf6782",
+        "bytes": 14289
+      },
+      "tools_train.parquet": {
+        "sha256": "2b4dc3233e968102d8dc24c13c7528fc16903ea1f774503b9a42b7440f1a83ed",
+        "bytes": 170356
+      },
+      "router_train.parquet": {
+        "sha256": "516864c5389de2df84b2efe34c87536e86d98505e01c358823663fd1cafafa60",
+        "bytes": 342351
+      },
+      "router_validation.parquet": {
+        "sha256": "f693b490e82d44d8784b872fb2ee180f06349e476dccbcbcc36f704f55279858",
+        "bytes": 14949
+      },
+      "reason_train-000.safetensors": {
+        "sha256": "88bd9ec4e2f80c642b88125624a9da4d6b3c800ee44e34640a072ff4f0a3abb8",
+        "bytes": 123317152
+      },
+      "reason_train-001.safetensors": {
+        "sha256": "f9ccc741b4e8fcf00ea339d25bd1dd20ac7826f8c0dafe00c576c07fda4f5e27",
+        "bytes": 123288424
+      },
+      "reason_train-002.safetensors": {
+        "sha256": "627ee504cf19860c2ac9631270bec75f830dbc61041cfd723caf87dce52eab7d",
+        "bytes": 123185824
+      },
+      "reason_train-003.safetensors": {
+        "sha256": "ff768bd7e995b57755242063273c7cbdf74c50559eff5bd37bc2b0318e60b118",
+        "bytes": 123206344
+      },
+      "reason_train-004.safetensors": {
+        "sha256": "2aa7f33156e7991c24c5bfbf3bf4b730de16953e9776a0b47a0c4af6b5a04f07",
+        "bytes": 123189928
+      },
+      "reason_train-005.safetensors": {
+        "sha256": "a50a5bb897a4517b5aa6ac051126f836260dfe8cc077b6085eb852273b0974f0",
+        "bytes": 123181720
+      },
+      "reason_train-006.safetensors": {
+        "sha256": "491796d02697e31aa6af08334758eb6d9f787768953e42b4710e3cbb2186b986",
+        "bytes": 123157096
+      },
+      "reason_train-007.safetensors": {
+        "sha256": "be9d9e9752149aa0ef442f84d63938663799dfe68f992f7008241064d5f658ab",
+        "bytes": 123136576
+      },
+      "reason_train-008.safetensors": {
+        "sha256": "6a47705915a10e12ca0264b4bb309120c03387684a8d6f86ad9dc230776be68c",
+        "bytes": 123206344
+      },
+      "reason_train-009.safetensors": {
+        "sha256": "946ff0b11c26e9367233255b29ef5cc1cb4febdb4d4e70fd1699717b001495cd",
+        "bytes": 123128368
+      },
+      "reason_train-010.safetensors": {
+        "sha256": "cc5094fce9b354f24e0a17700e259c1d202c447b6f53544c550cf786bd9b1d77",
+        "bytes": 114793144
+      },
+      "table_validation-000.safetensors": {
+        "sha256": "b66aafc5fabce95347f6c65df4c2a5cf754e352bd8842ada36abf4d447f2f26a",
+        "bytes": 12172616
+      },
+      "math_validation-000.safetensors": {
+        "sha256": "6f0ed9076e71188dd9cb6ac5cafd797bc00e25c99adf23fced17283eac70f4ae",
+        "bytes": 5142464
+      },
+      "tools_train-000.safetensors": {
+        "sha256": "31d76eee34da3e5cc4e9873c3e54756f6d0a2af0a6f159826492033437f7431d",
+        "bytes": 123354088
+      },
+      "tools_train-001.safetensors": {
+        "sha256": "83964b9c744bdb7e1e5c7fd1a2c7561f43a9138048e70d5f3be9966f1f803d11",
+        "bytes": 123908128
+      },
+      "tools_train-002.safetensors": {
+        "sha256": "8a3566ebaa508505bf9c8918f29ab5b5e0b2ca83ec8036ef56efd0cf852f3e3b",
+        "bytes": 123313048
+      },
+      "tools_train-003.safetensors": {
+        "sha256": "b5149228fa31f5f9776721323a6820472bdc1f316b0734b1a7ab6b3fdb98777b",
+        "bytes": 48858272
+      },
+      "router_train-000.safetensors": {
+        "sha256": "c64eeda9b4011aafbc9006682eedbb084b75d812d73d3a03278d79de5ca14ca6",
+        "bytes": 123128368
+      },
+      "router_train-001.safetensors": {
+        "sha256": "e3eaa2088b20cde51d63da903afc60e6b55dacf0a4ddc9a2f310b73e1d83c1e7",
+        "bytes": 121125616
+      },
+      "router_validation-000.safetensors": {
+        "sha256": "24710ea2a478bb95e1347448d6302476682f7c38a00c550a5dad847f50bd18d7",
+        "bytes": 7526888
+      },
+      "README.md": {
+        "sha256": "e2690c101dbb66b714bdb4698f7c87a7ecaeaad760b9c97cd0887d941019dfe6",
+        "bytes": 4260
+      },
+      "SHA256SUMS": {
+        "sha256": "0d237de836ec2fb99e56fc067145dc55f1c9ec606ea1e90a65918251c4607002",
+        "bytes": 2829
+      }
+    }
+  },
+  "tooltrace": {
+    "huggingface": "https://huggingface.co/gong0907/Qwen4-35B-A3B-ToolTrace-LoRA",
+    "modelscope": "https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-ToolTrace-LoRA",
+    "revision": "b3ac0d110e33d0fbabf200f880924351a8a0b7b8",
+    "type": "model",
+    "files": {
+      "cover.png": {
+        "sha256": "b3fe0fbae5ee248386c4e6cb2bd306230d09878b7e9a173daf70f791ac01d634",
+        "bytes": 28182
+      },
+      "LICENSE": {
+        "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "bytes": 11343
+      },
+      "adapter_config.json": {
+        "sha256": "30ca559abfc8bce254bf7e6804045d070bf24994d35f15e7c9e0bb9763744337",
+        "bytes": 356
+      },
+      "adapter_model.safetensors": {
+        "sha256": "885a51095e57aae2fe488f9fce4d24d21c6bee3dec6ef2ce6118540a99d9307c",
+        "bytes": 16023808
+      },
+      "metrics.json": {
+        "sha256": "8d0d0a7705e98068e2e357b219a3e3811a87ea2c215a5777ceeb5233b13991c0",
+        "bytes": 559
+      },
+      "trainlib.py": {
+        "sha256": "c27307a4b00afdf24048d93995672daecbdc323f5df0954eae882bf61facb865",
+        "bytes": 4439
+      },
+      "training_index.parquet": {
+        "sha256": "a1272f48ee7e7730b30abd848ff4249345f7baa30062dceefd64d21b4103607a",
+        "bytes": 42405
+      },
+      "reload.json": {
+        "sha256": "e6fca1c83553960bcaf698e13e1c7a82f7461cb263f4f6167918ab0bebb79c57",
+        "bytes": 245
+      },
+      "README.md": {
+        "sha256": "5361503f7c634e2a12d3eebdfaff72fec0331a2cebbb9e0a8989878ee3beb49b",
+        "bytes": 3624
+      },
+      "SHA256SUMS": {
+        "sha256": "bc08c862c89d835e81a9e384aec47c4028fafb0eddc1fae6b46beed127c47233",
+        "bytes": 728
+      }
+    }
+  },
+  "calctrace": {
+    "huggingface": "https://huggingface.co/gong0907/Qwen4-35B-A3B-CalcTrace-LoRA",
+    "modelscope": "https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-CalcTrace-LoRA",
+    "revision": "b8dbd102f9d2257e648d7ed9e9c10576d3d7f879",
+    "type": "model",
+    "files": {
+      "cover.png": {
+        "sha256": "da55181eb387c45bb4ee1f4979610d1ac1140b79303c15b003f441ca7b4d02a4",
+        "bytes": 31001
+      },
+      "LICENSE": {
+        "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "bytes": 11343
+      },
+      "adapter_config.json": {
+        "sha256": "30ca559abfc8bce254bf7e6804045d070bf24994d35f15e7c9e0bb9763744337",
+        "bytes": 356
+      },
+      "adapter_model.safetensors": {
+        "sha256": "aac101295cb1278043728ae1e1911f06df052a943df3fbd340ed6884cebac272",
+        "bytes": 16023808
+      },
+      "metrics.json": {
+        "sha256": "3fa16ef3ac71deebd5a22163a4c371ca02da41783290a34ec8fde22f282c731e",
+        "bytes": 1479
+      },
+      "trainlib.py": {
+        "sha256": "c27307a4b00afdf24048d93995672daecbdc323f5df0954eae882bf61facb865",
+        "bytes": 4439
+      },
+      "training_index.parquet": {
+        "sha256": "09e8de98265d5c49cf4ad2a2ef9217d19fe7f518cb9bb42a5dbf776eb191fd15",
+        "bytes": 375714
+      },
+      "reload.json": {
+        "sha256": "e6fca1c83553960bcaf698e13e1c7a82f7461cb263f4f6167918ab0bebb79c57",
+        "bytes": 245
+      },
+      "predictions.jsonl": {
+        "sha256": "8e97ef9c37e528750b5ae0045388c22e63ed82d464d4da12736729a47084d0f1",
+        "bytes": 295690
+      },
+      "score.py": {
+        "sha256": "fded7620059534de05a2aa9671f823277000fd8f3ef87a6a16d9d5b7affadff4",
+        "bytes": 3667
+      },
+      "evaluation.json": {
+        "sha256": "0e43ef965f6c07369d959b3787ad840b07ec8aa68b286457ca5c639d9b509460",
+        "bytes": 43458
+      },
+      "README.md": {
+        "sha256": "84aac4ed02a7cad9c1a468f118f3ba438c9b2dcbcaeb4009a74914315fb4418c",
+        "bytes": 6889
+      },
+      "SHA256SUMS": {
+        "sha256": "6ea47b30298163d689330d5e93ddfce9b5d2c5b4305182b362aec72d69d620c8",
+        "bytes": 969
+      }
+    }
+  },
+  "router": {
+    "huggingface": "https://huggingface.co/gong0907/Qwen4-35B-A3B-CalcRouter-LoRA",
+    "modelscope": "https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-CalcRouter-LoRA",
+    "revision": "e15e48b58f98046332183ec82fbf49943b11e6ab",
+    "type": "model",
+    "files": {
+      "cover.png": {
+        "sha256": "05ec7214a7f63ea9abb0fc220fddb21fea3b2d0719effaec3b40e17919e4f92c",
+        "bytes": 29186
+      },
+      "LICENSE": {
+        "sha256": "50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+        "bytes": 11343
+      },
+      "adapter_config.json": {
+        "sha256": "30ca559abfc8bce254bf7e6804045d070bf24994d35f15e7c9e0bb9763744337",
+        "bytes": 356
+      },
+      "adapter_model.safetensors": {
+        "sha256": "0fd25604785606f9ccba881b7d609017a3f4b6f6b313dd2e65c2af89aee58005",
+        "bytes": 16023808
+      },
+      "metrics.json": {
+        "sha256": "ffa0831f8a168f3b7b1c5e20abe620db54e58480ff030b9efd22a5e70c5d6f50",
+        "bytes": 1109
+      },
+      "trainlib.py": {
+        "sha256": "c27307a4b00afdf24048d93995672daecbdc323f5df0954eae882bf61facb865",
+        "bytes": 4439
+      },
+      "training_index.parquet": {
+        "sha256": "0667e9d8ac983cdd6fd427a581004ddf83cd32d4f9424339f03c3c07915ba6c5",
+        "bytes": 101657
+      },
+      "reload.json": {
+        "sha256": "e6fca1c83553960bcaf698e13e1c7a82f7461cb263f4f6167918ab0bebb79c57",
+        "bytes": 245
+      },
+      "replay.jsonl": {
+        "sha256": "972f272220e6c33fcb0fbcf7d6207518d9c7105d015836f33a6e81b70a8a5bfc",
+        "bytes": 137233
+      },
+      "fallback.json": {
+        "sha256": "58f81fed74914b76b132186bfc6e16ab613768c68fe37f6a648be99ebabfc42e",
+        "bytes": 39704
+      },
+      "fallback.py": {
+        "sha256": "cf37b815ad246c7ca981185f4f925b009ec7a77a613594f36c3da0555ec5e19f",
+        "bytes": 2022
+      },
+      "predictions.jsonl": {
+        "sha256": "32b8ca6c7bf3205c33b83180edfc49d734aecfec3977df67b540355d1287ebd6",
+        "bytes": 47664
+      },
+      "evaluation.json": {
+        "sha256": "9f7741e4ffdc8b52dc52a967018cccae63f3c2024cc8b35ef9c521419c24008c",
+        "bytes": 3499
+      },
+      "calculator.py": {
+        "sha256": "612e1c148b6ad55f5e67b9d436b42bb59987f32f020cfb08daf268652fd87ad4",
+        "bytes": 1448
+      },
+      "score.py": {
+        "sha256": "eda468ac1fbec0323bbb26457907a15b9b283703b0accd366ccc9df390422439",
+        "bytes": 2277
+      },
+      "README.md": {
+        "sha256": "81b70eb68721252cf9ba0c1869fcecc310f42500deb9d26c8ab18be23ae48560",
+        "bytes": 6949
+      },
+      "SHA256SUMS": {
+        "sha256": "0d33d8fc3a995b97f53f335efc37d78276465109efd5af375fe778d83d032e4d",
+        "bytes": 1286
+      }
+    }
+  }
+}
