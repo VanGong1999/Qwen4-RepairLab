@@ -1,0 +1,10 @@
+{
+  "peft": "0.22.0",
+  "transformers": "5.27.1",
+  "architecture": "Qwen4MoeForConditionalGeneration",
+  "backbone": "meta",
+  "head": "original BF16 cpu",
+  "adapter_tensors_match": true,
+  "bf16_output_equal": true,
+  "disabled_equal": true
+}

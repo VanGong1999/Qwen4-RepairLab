@@ -1,0 +1,57 @@
+
+# Qwen4 RepairLab · Where did the data go? 数据用途地图
+
+[Source archive](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas) · [Hugging Face](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab-Data-Map) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab-Data-Map)
+
+**Was this record used for training, validation or diagnostics?** Look up a public Response Atlas ID before building a new split. All 16,306 rows have exactly one primary use in this snapshot. Individual adapter flags may overlap. The index covers only the public archive of Qwen4-35B-A3B responses collected on one MetaX C550.
+
+**哪些题训练过，哪些应该保留？** 这张表把公开档案按题号连接到训练清单、验证集和两项诊断。它仅包含索引与历史标签。不能把模型错误回答当作训练目标，也不能把本表下载分区当作独立测试集。
+
+| usage | IDs | Interpretation · 用途 |
+|---|---:|---|
+| trained_id | 7,389 | ID seen during optimization · 训练用过题号，可能只用了修正答案或动作片段 |
+| validation | 816 | Hold out · 其中 765 对可做偏好评测 |
+| schema_screen | 4,222 | Instruction screening · 其中 1,472 条进入结构评测 |
+| tool_screen | 3,595 | Agent screening · 其中 2,661 条可检查参数键 |
+| unassigned | 284 | No use in these four groups · 表格和推理各 142 条 |
+
+### Before training · 训练前注意
+
+The 5,633 TableChoice training IDs are a subset of CalcTrace. The earlier 844-row pilot is also contained in the later table training set. Three thousand and seventy-two synthetic calculation tasks outside this archive bring the training union to 10,461 IDs. The `router` flag is false throughout this archive because it used the synthetic calculation set. Record-level exclusion cannot rule out shared families, repeated workflows or near duplicates.
+
+剩余 284 条中，原始归档标记通过 167 条、失败 73 条、待处理 44 条。另按结束原因有 29 条截断，9 条曾脱敏，这些维度可能重叠。未归类不代表可以训练。务必检查题族、来源许可、目标内容和验证污染风险。不可将历史通过标签自动转成新的训练授权。
+
+```python
+from datasets import load_dataset
+rows = load_dataset("gong0907/Qwen4-RepairLab-Data-Map", split="test")
+remaining = rows.filter(lambda row: row["usage"] == "unassigned")
+print(len(remaining))  # 284
+```
+
+`detail` preserves the diagnostic category when applicable. Join using `record_id`. The release contains no private IDs from non-public sources and no prompt or answer text. The original license and split constraints still apply. This is a research index, not an instruction corpus.
+
+## Rebuild from public files · 从公开文件重建
+
+From the repository root, install PyArrow, then run the commands below. The downloader checks pinned file hashes. The script reads metadata only and does not need model weights for analysis. The fetch command includes adapter files from the selected repositories. To avoid fetching the adapters, supply only their training_index.parquet files in the corresponding subdirectories.
+
+```bash
+python tools/fetch.py atlas repair calctrace tooltrace router tablepairs schema contracts
+python studies/coverage/build.py downloads runs/coverage
+```
+
+按题号去重，脚本会检查验证集与训练题号是否重合，并确认 TableChoice 训练样本全部属于 CalcTrace 的题号集合。每一组计数都由公开文件重建。
+
+## What is left · 待处理的 284 条
+
+A follow-up on the original 284 unassigned IDs found 167 historical programmatic passes. The table below describes what happened to those 167. The published usage map stays tied to the training snapshot. No weights were updated with these additional IDs.
+
+| Route · 用途 | IDs | Next step · 下一步 |
+|---|---:|---|
+| [Table Reserve](https://huggingface.co/datasets/gong0907/StructTrace-Table-Reserve) · [魔搭](https://modelscope.cn/datasets/gongfan990/StructTrace-Table-Reserve) | 101 | 53 existing training families. 62 final-row checks and 39 schema/source-value checks. Review the second group before SFT. |
+| Validation families · 验证题族 | 23 | Keep separate from training. These are outside the original 816. |
+| Python documentation · 文档证据 | 28 | Retain for evaluation design. Three rows were redacted. |
+| Thinking controls · 思考对照 | 15 | Preserve eight prompts with different effort settings for comparisons. |
+
+This leaves 73 historical failures and 44 pending labels among the original 284. A missing training assignment does not identify its cause. The available records document the selection rules and family membership, without a definitive historical exclusion reason for each row.
+
+补充集的 101 条样本与原 5,879 条表格训练提示和 816 条验证提示逐一核对，没有完全相同的输入。题族早已出现，不能用于证明新题族泛化。按历史检查强度区分样本，保留原题号，也保留未分配时的状态。其余失败或待处理数据需要独立参考答案或复核。

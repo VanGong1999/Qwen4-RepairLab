@@ -618,5 +618,153 @@
         "bytes": 1286
       }
     }
+  },
+  "schema": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/Qwen4-Schema-Audit",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/Qwen4-Schema-Audit",
+    "revision": "22406e80261dc5565d6a63367f830a6ea9bcb767",
+    "type": "dataset",
+    "files": {
+      "audit.jsonl": {
+        "sha256": "c8247776de5cac8e632702c26dc8be791f6450385ac6c1d7be33b98d2f86c0c3",
+        "bytes": 1664916
+      },
+      "audit.parquet": {
+        "sha256": "a205e6a9bae0ae50e7a8f834851f61da9be51ef41e5d2ab5dc6d04dca1d68fb7",
+        "bytes": 158532
+      },
+      "audit.py": {
+        "sha256": "4a2773e6f48447afa1286a93eebcb72d161aace5e7730099b39a0e646cfba6ac",
+        "bytes": 6361
+      },
+      "results.json": {
+        "sha256": "02aab514df90293dcc4bc1275eed2363cac013dc69574415bf3a022627d88a71",
+        "bytes": 764
+      },
+      "sources.json": {
+        "sha256": "7ec60068704a6c973b8ba23cea19f7d5569997a632e0bcaa43069420774f941f",
+        "bytes": 1363
+      }
+    }
+  },
+  "contracts": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/Qwen4-Tool-Contracts",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/Qwen4-Tool-Contracts",
+    "revision": "19dc4cb382207f63039b0b6365e7337bd4462ede",
+    "type": "dataset",
+    "files": {
+      "audit_tools.py": {
+        "sha256": "31e414e15396d5090fdcfc5780497f9766f513029e385155383948de057aab0f",
+        "bytes": 3391
+      },
+      "contracts.parquet": {
+        "sha256": "8a7392add387fa7397e385ee485c47f1e5f01d4571dfdd8d74ea9aa281c48cf8",
+        "bytes": 126568
+      },
+      "summary.json": {
+        "sha256": "4d99d596cfc69449b0405bbbe932f659f97afb9be82524dbde9b18febff9c391",
+        "bytes": 716
+      }
+    }
+  },
+  "tablepairs": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-TableChoice",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-TableChoice",
+    "revision": "10487303b8666ae1d18ad03500ab11cf1c840f0f",
+    "type": "dataset",
+    "files": {
+      "prepare.py": {
+        "sha256": "5e84a6beb487992cb1675904ef8ef6b4a9c7b716e9ba0eff31f965fd0a2faa7f",
+        "bytes": 3272
+      },
+      "train.parquet": {
+        "sha256": "e7eef1bf88e86a5af711599a9eda1a861430b8055c0f4a00c2c44cac7e8b834b",
+        "bytes": 252029
+      },
+      "validation.parquet": {
+        "sha256": "2912775ff8dc3f4196542aee79934fc90d43f9f11f2667fa67addab4e497ff82",
+        "bytes": 33094
+      }
+    }
+  },
+  "map": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/Qwen4-RepairLab-Data-Map",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab-Data-Map",
+    "revision": "2d1e5ca4c59fc6896dcce8f817627f2daea3c08d",
+    "type": "dataset",
+    "files": {
+      "coverage.json": {
+        "sha256": "8330a7cc9c2528b6b0495782e9297630680a1eda17498b5873b425189551be8e",
+        "bytes": 667
+      },
+      "coverage.parquet": {
+        "sha256": "ffe37ed60c3a6d7fbdd4890c00a01d8d2fed884cce0f5a266076355d65aadb0b",
+        "bytes": 561241
+      }
+    }
+  },
+  "tablechoice": {
+    "huggingface": "https://huggingface.co/gong0907/Qwen4-35B-A3B-TableChoice-LoRA",
+    "modelscope": "https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-TableChoice-LoRA",
+    "revision": "5da5ebacc347db4fda7c183035aa59d30b68a829",
+    "type": "model",
+    "files": {
+      "adapter_config.json": {
+        "sha256": "30ca559abfc8bce254bf7e6804045d070bf24994d35f15e7c9e0bb9763744337",
+        "bytes": 356
+      },
+      "adapter_model.safetensors": {
+        "sha256": "7b9d6f852cb845eec52083c02f4e1962419da5dbf1c624ba99a503a59ba0ff45",
+        "bytes": 16023808
+      },
+      "comparison.json": {
+        "sha256": "144a0b5276b61808b1f90ad8e88b8516eb8781af5e1f02b92cd3315afcba507f",
+        "bytes": 711
+      },
+      "full_margins.json": {
+        "sha256": "a1c0bc03b367bce0726e696d7a2e30cd8b9ecc1532d2c5431eca6ed966861aea",
+        "bytes": 77884
+      },
+      "margins.json": {
+        "sha256": "9a4d9eb9638ab3bd2473aa9e8ffdfd958d54009bd07171ebf161217b5a4204b7",
+        "bytes": 4659
+      },
+      "metrics.json": {
+        "sha256": "f48b541a1695f1e34af3a956d1c85a4da54a1490e8d849baeb0f84bb41490567",
+        "bytes": 1115
+      },
+      "per_case.jsonl": {
+        "sha256": "5c810b5a75fe7db2f8afe8d74e55371226605cc9621390a3a510e892bc664472",
+        "bytes": 34770
+      },
+      "prepare.py": {
+        "sha256": "5e84a6beb487992cb1675904ef8ef6b4a9c7b716e9ba0eff31f965fd0a2faa7f",
+        "bytes": 3272
+      },
+      "reload.json": {
+        "sha256": "e6fca1c83553960bcaf698e13e1c7a82f7461cb263f4f6167918ab0bebb79c57",
+        "bytes": 245
+      },
+      "train.py": {
+        "sha256": "9454bbd407f3fa84de34702f5077c7a756ea79daf3f7a5629c6807cea0026d9f",
+        "bytes": 4169
+      },
+      "verify_peft.py": {
+        "sha256": "e39061443d5614aa3be71551ab581215b77b0d860ed1afcce8d464de37713861",
+        "bytes": 1655
+      }
+    }
+  },
+  "reserve": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-Table-Reserve",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-Table-Reserve",
+    "revision": "29e5ad4ecb27ad182230a0e8066006b49d9e23cf",
+    "type": "dataset",
+    "files": {
+      "train.parquet": {
+        "sha256": "42a317180ef867c550868935c69fa90d6e45c1acd9dda59268751667e90d123f",
+        "bytes": 38513
+      }
+    }
   }
 }

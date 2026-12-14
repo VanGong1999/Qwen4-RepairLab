@@ -11,6 +11,8 @@
 
 [![同样 96 道题，CalcTrace 的整份 JSON 正确数从 10 增至 49，最终整数正确数从 84 降至 49。](assets/comparison_zh.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
+**[TableChoice · 选对一个词元，能写对整张表吗？](studies/tablechoice/README.md)** 用 5,633 对偏好训练 LoRA，比较 765 次局部选择和 96 道完整生成。另见 [数据用途地图](studies/coverage/README.md) 与 [工具参数检查](studies/contracts/README.md)。
+
 **[270 条结构失败里，哪些可以直接修复？](studies/schema/README.md)** 在 1,472 条指定 JSON Schema 的回答中，1,202 条原样通过。仅处理引号转义和代码围栏后，另有 142 条符合结构要求。字段值仍需单独核对。
 
 ## 先看一道能手算的错题
@@ -68,6 +70,11 @@ python3 repairlab.py score examples/answer.jsonl --rows
 | 项目 | 内容 | 下载 |
 |---|---|---|
 | **RepairLab** | 96 题 × 8 次生成 · 103 条观察 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab) · [魔搭](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab) |
+| **[TableChoice LoRA](studies/tablechoice/README.md)** | Rank 16 · MetaX C550 | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-TableChoice-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-TableChoice-LoRA) |
+| **[TableChoice](studies/tablechoice/README.md)** | 6,398 对偏好 | [HF](https://huggingface.co/datasets/gong0907/StructTrace-TableChoice) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-TableChoice) |
+| **[Table Reserve](studies/coverage/README.md)** | 101 条尚未训练的补充正例 | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Table-Reserve) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Table-Reserve) |
+| **[Tool Contracts](studies/contracts/README.md)** | 6,601 次调用 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-Tool-Contracts) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Tool-Contracts) |
+| **[Data Map](studies/coverage/README.md)** | 16,306 条用途记录 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab-Data-Map) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab-Data-Map) |
 | **[Schema Audit](studies/schema/README.md)** | 4,222 条指令 · 1,472 条结构评测 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-Schema-Audit) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Schema-Audit) |
 | **StructTrace Repair** | 5,879 条表格训练样本、偏好对和文件动作 | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Repair) · [魔搭](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Repair) |
 | **Response Atlas** | 16,306 条回答，含失败和截断 | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas) · [魔搭](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Response-Atlas) |

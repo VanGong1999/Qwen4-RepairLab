@@ -1,0 +1,42 @@
+{
+  "pair_count": 765,
+  "pair": {
+    "base": {
+      "wins": 153,
+      "ties": 9,
+      "mean_gap": -1.5697712418300653
+    },
+    "adapter": {
+      "wins": 508,
+      "ties": 6,
+      "mean_gap": 3.8105392156862745
+    }
+  },
+  "prompt_count": 96,
+  "generation": {
+    "base": {
+      "valid": 82,
+      "match": 2,
+      "truncated": 0,
+      "total_tokens": 5311,
+      "gained": 0,
+      "lost": 0
+    },
+    "quarter": {
+      "valid": 92,
+      "match": 7,
+      "truncated": 0,
+      "total_tokens": 4385,
+      "gained": 6,
+      "lost": 1
+    },
+    "adapter": {
+      "valid": 81,
+      "match": 4,
+      "truncated": 7,
+      "total_tokens": 3241,
+      "gained": 4,
+      "lost": 2
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Research diagnostic metadata derived from public StructTrace records. Retain source attribution and respect the original [Response Atlas terms](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas/blob/main/LICENSE.md). This index contains no model weights or source answers. Keep the evaluation data out of training.

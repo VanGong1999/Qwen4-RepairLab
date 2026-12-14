@@ -1,0 +1,38 @@
+{
+  "training_union_including_synthetic": 10461,
+  "usage": {
+    "tool_screen": 3595,
+    "trained_id": 7389,
+    "schema_screen": 4222,
+    "validation": 816,
+    "unassigned": 284
+  },
+  "unassigned": {
+    "tables": {
+      "rows": 142,
+      "redacted": 0,
+      "judgment": {
+        "pass": 124,
+        "fail": 18
+      },
+      "finish": {
+        "stop": 128,
+        "length": 14
+      }
+    },
+    "reasoning": {
+      "rows": 142,
+      "redacted": 9,
+      "judgment": {
+        "pass": 43,
+        "fail": 55,
+        "pending": 28,
+        "teacher_pending": 16
+      },
+      "finish": {
+        "stop": 127,
+        "length": 15
+      }
+    }
+  }
+}

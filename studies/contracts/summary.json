@@ -1,0 +1,36 @@
+{
+  "status": {
+    "keys_match": 2660,
+    "no_function_block": 927,
+    "unparsed": 2,
+    "redacted": 3,
+    "incomplete": 2,
+    "key_mismatch": 1
+  },
+  "parsed_calls": 6601,
+  "affected_rows": {
+    "missing_required": 0,
+    "extra_key": 1,
+    "repeated_key": 0,
+    "unknown_tool": 0,
+    "duplicate_calls": 0
+  },
+  "by_category": {
+    "agent_compound_filesystem": {
+      "keys_match": 1946,
+      "no_function_block": 752,
+      "unparsed": 2,
+      "incomplete": 2,
+      "key_mismatch": 1
+    },
+    "agent_filesystem": {
+      "keys_match": 277,
+      "no_function_block": 73,
+      "redacted": 3
+    },
+    "agent_tool_calling": {
+      "no_function_block": 102,
+      "keys_match": 437
+    }
+  }
+}
