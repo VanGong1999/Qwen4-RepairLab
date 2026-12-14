@@ -11,6 +11,8 @@ An independent, bilingual lab for testing **structured output, reasoning and too
 
 [![CalcTrace got more complete JSON objects right and fewer final integers right on the same 96 problems.](assets/comparison.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
+**[Which of 270 structural failures can a parser recover?](studies/schema/README.md)** Of 1,472 responses with explicit JSON schemas, 1,202 passed unchanged. Escaping quotes or removing a code fence recovered 142 more. Field values still need checking.
+
 ## A failure you can check by hand
 
 Each pair updates the value for one ID. A later value replaces an earlier one.
@@ -66,6 +68,7 @@ The first row combines existing test IDs into a new paired view. Counts overlap 
 | Artifact | What you get | Download |
 |---|---|---|
 | **RepairLab** | 96 cases × 8 outputs · 103 findings | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab) |
+| **[Schema Audit](studies/schema/README.md)** | 4,222 instructions · 1,472 schema checks | [HF](https://huggingface.co/datasets/gong0907/Qwen4-Schema-Audit) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Schema-Audit) |
 | **StructTrace Repair** | 5,879 table train rows, preference pairs and file actions | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Repair) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Repair) |
 | **Response Atlas** | 16,306 responses with failures and truncations | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Response-Atlas) |
 | **StructTrace Bench** | 216 test prompts and a typed-value scorer | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Bench) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Bench) |

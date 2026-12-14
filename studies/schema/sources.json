@@ -1,0 +1,22 @@
+{
+  "repair/sft/train.parquet": {
+    "url": "https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Repair/resolve/b54f7e242971c16d39f65a59935e64550f3aeacc/sft/train.parquet",
+    "sha256": "72a8b7d68f190e76855b52bbd9c94821af9a67a4cbfb6c37ca4824fcd487a714"
+  },
+  "atlas/instructions.parquet": {
+    "url": "https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas/resolve/66223cf347d50c59bbb112294d89fd1e5e57ecd6/instructions.parquet",
+    "sha256": "098eacd51f5d31aa3bc99a7c8d3ceb1ab08c235d5bf21bb77bcf7622c96096d9"
+  },
+  "calctrace/training_index.parquet": {
+    "url": "https://huggingface.co/gong0907/Qwen4-35B-A3B-CalcTrace-LoRA/resolve/b8dbd102f9d2257e648d7ed9e9c10576d3d7f879/training_index.parquet",
+    "sha256": "09e8de98265d5c49cf4ad2a2ef9217d19fe7f518cb9bb42a5dbf776eb191fd15"
+  },
+  "router/training_index.parquet": {
+    "url": "https://huggingface.co/gong0907/Qwen4-35B-A3B-CalcRouter-LoRA/resolve/e15e48b58f98046332183ec82fbf49943b11e6ab/training_index.parquet",
+    "sha256": "0667e9d8ac983cdd6fd427a581004ddf83cd32d4f9424339f03c3c07915ba6c5"
+  },
+  "tooltrace/training_index.parquet": {
+    "url": "https://huggingface.co/gong0907/Qwen4-35B-A3B-ToolTrace-LoRA/resolve/b3ac0d110e33d0fbabf200f880924351a8a0b7b8/training_index.parquet",
+    "sha256": "a1272f48ee7e7730b30abd848ff4249345f7baa30062dceefd64d21b4103607a"
+  }
+}

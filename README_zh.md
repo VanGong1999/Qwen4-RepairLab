@@ -11,6 +11,8 @@
 
 [![同样 96 道题，CalcTrace 的整份 JSON 正确数从 10 增至 49，最终整数正确数从 84 降至 49。](assets/comparison_zh.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
+**[270 条结构失败里，哪些可以直接修复？](studies/schema/README.md)** 在 1,472 条指定 JSON Schema 的回答中，1,202 条原样通过。仅处理引号转义和代码围栏后，另有 142 条符合结构要求。字段值仍需单独核对。
+
 ## 先看一道能手算的错题
 
 下列每一对数字表示编号和新值。同一编号只保留最后一次更新。
@@ -66,6 +68,7 @@ python3 repairlab.py score examples/answer.jsonl --rows
 | 项目 | 内容 | 下载 |
 |---|---|---|
 | **RepairLab** | 96 题 × 8 次生成 · 103 条观察 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab) · [魔搭](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab) |
+| **[Schema Audit](studies/schema/README.md)** | 4,222 条指令 · 1,472 条结构评测 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-Schema-Audit) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Schema-Audit) |
 | **StructTrace Repair** | 5,879 条表格训练样本、偏好对和文件动作 | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Repair) · [魔搭](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Repair) |
 | **Response Atlas** | 16,306 条回答，含失败和截断 | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas) · [魔搭](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Response-Atlas) |
 | **StructTrace Bench** | 216 道测试题和类型严格评分器 | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Bench) · [魔搭](https://modelscope.cn/datasets/gongfan990/StructTrace-Bench) |

@@ -1,0 +1,44 @@
+{
+  "eligible": 1472,
+  "instructions": 4222,
+  "original_labels": {
+    "incomplete": {
+      "fail": 1
+    },
+    "pass": {
+      "fail": 162,
+      "pending": 1040
+    },
+    "schema": {
+      "fail": 102
+    },
+    "syntax": {
+      "fail": 167
+    }
+  },
+  "outcomes": {
+    "incomplete": 1,
+    "outside": 2747,
+    "pass": 1202,
+    "redacted": 3,
+    "schema": 102,
+    "syntax": 167
+  },
+  "quote_recovered": 117,
+  "recovered": 25,
+  "schema_keywords": {
+    "additionalProperties": 95,
+    "enum": 1,
+    "minLength": 1,
+    "required": 87,
+    "type": 4
+  },
+  "syntax_messages": {
+    "Expecting ',' delimiter": 128,
+    "Expecting value": 33,
+    "Extra data": 6
+  },
+  "training_id_overlap": 0,
+  "unique_training_ids": 10461,
+  "whole_fence": 33
+}
