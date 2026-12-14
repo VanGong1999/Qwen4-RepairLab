@@ -782,5 +782,109 @@
         "bytes": 20632
       }
     }
+  },
+  "continuation-states": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-Continuation-States",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-Continuation-States",
+    "revision": "e73b961b7925cd3011377dd67f6b7149eb653548",
+    "type": "dataset",
+    "files": {
+      "index.parquet": {
+        "sha256": "c589b1356abc80ca135c6a69c502a96753d3647ed8eb748df2122a96382cb081",
+        "bytes": 95075
+      },
+      "reason_train-000.safetensors": {
+        "sha256": "0d272829d1d001724811432fcdf0f98bdb7e1de8d94247ba9c57b96d7f3337e1",
+        "bytes": 39501152
+      }
+    }
+  },
+  "continuation-pairs": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-Continuation-Preferences",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-Continuation-Preferences",
+    "revision": "50b3cf10c6c1d4573b01d94e815508714a0be8c1",
+    "type": "dataset",
+    "files": {
+      "train.parquet": {
+        "sha256": "7e0b7b890a939bf858bcf70ff84e2542ecab078a0705cf410cd11ec8ed801800",
+        "bytes": 34237
+      }
+    }
+  },
+  "teacher-review": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-Teacher-Review",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-Teacher-Review",
+    "revision": "8f0c1f2c662e1dab023159bc69a4b426d0f7e56c",
+    "type": "dataset",
+    "files": {
+      "train.parquet": {
+        "sha256": "ae8af050b57fc489476f53ee689e72dcd7c4c62a4f08ae50c996e36fb800c8f3",
+        "bytes": 102118
+      }
+    }
+  },
+  "table-reserve-lora": {
+    "huggingface": "https://huggingface.co/gong0907/Qwen4-35B-A3B-TableReserve-LoRA",
+    "modelscope": "https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-TableReserve-LoRA",
+    "revision": "087cc7d721cb99059887ed5d8b2ca31e9dfa95f3",
+    "type": "model",
+    "files": {
+      "adapter_config.json": {
+        "sha256": "30ca559abfc8bce254bf7e6804045d070bf24994d35f15e7c9e0bb9763744337",
+        "bytes": 356
+      },
+      "reload.json": {
+        "sha256": "e6fca1c83553960bcaf698e13e1c7a82f7461cb263f4f6167918ab0bebb79c57",
+        "bytes": 245
+      },
+      "math-reserve.json": {
+        "sha256": "9b7824f1e25072b489b8d744edb6efe2318da9a6faf4c528e6b4650326ae1608",
+        "bytes": 19986
+      },
+      "math-summary.json": {
+        "sha256": "bb55ec2c72b3c7b7657df674b18d92329870e4c5d223df6f85f297f2b30698bf",
+        "bytes": 340
+      },
+      "adapter_model.safetensors": {
+        "sha256": "1f63061ecb4623b6cfa7fbed84543a0c8eb404c088921a40e7d3e09f1c52a476",
+        "bytes": 16023808
+      },
+      "metrics.json": {
+        "sha256": "61697ca7487d3c5ee0b1bce7b0756aedc74b0abc4cd63d1b4287f4cea267cf86",
+        "bytes": 707
+      }
+    }
+  },
+  "sequence-dpo": {
+    "huggingface": "https://huggingface.co/gong0907/Qwen4-35B-A3B-SeqPreference-LoRA",
+    "modelscope": "https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-SeqPreference-LoRA",
+    "revision": "9300cf127c81eb4a506aaaf83a2309b557d6f5b6",
+    "type": "model",
+    "files": {
+      "adapter_config.json": {
+        "sha256": "603c058bd0beab25252de5eb321f576ca1f6a1a8cc773ff4dba20a0d4b4f7942",
+        "bytes": 355
+      },
+      "reload.json": {
+        "sha256": "e6fca1c83553960bcaf698e13e1c7a82f7461cb263f4f6167918ab0bebb79c57",
+        "bytes": 245
+      },
+      "math-dpo.json": {
+        "sha256": "7f039ec775721ba0440fa4cfb1bd58d4d494a306f5d87301b5eeb8ede7ab88e5",
+        "bytes": 20453
+      },
+      "math-summary.json": {
+        "sha256": "bb55ec2c72b3c7b7657df674b18d92329870e4c5d223df6f85f297f2b30698bf",
+        "bytes": 340
+      },
+      "adapter_model.safetensors": {
+        "sha256": "be4921626c69b36b815d9a392a4a6f1405eb7f86e7b788af8a0887cc857bc8ac",
+        "bytes": 16023808
+      },
+      "metrics.json": {
+        "sha256": "8c05cf3bfaffdcd5f3385c5ddb6410ff6b0a6e6e560362b16aa0ac878206e97c",
+        "bytes": 3835
+      }
+    }
   }
 }

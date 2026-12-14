@@ -11,6 +11,8 @@
 
 [![同样 96 道题，CalcTrace 的整份 JSON 正确数从 10 增至 49，最终整数正确数从 84 降至 49。](assets/comparison_zh.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
+**[补充训练与完整序列 DPO](studies/continuation/README.md)** 已训练 101 条表格 SFT 和 35 对完整回答偏好，提供两组 LoRA、171 份 BF16 状态及 32 道新数学题的对照。
+
 **[StructTrace Replay · 完整复算完成](studies/replay/README.md)** 101 条表格补充正例全部通过，已提供 Token、标签和损失掩码。另 117 条错误与待处理记录完成参考比对。
 
 **[TableChoice · 选对一个词元，能写对整张表吗？](studies/tablechoice/README.md)** 用 5,633 对偏好训练 LoRA，比较 765 次局部选择和 96 道完整生成。另见 [数据用途地图](studies/coverage/README.md) 与 [工具参数检查](studies/contracts/README.md)。

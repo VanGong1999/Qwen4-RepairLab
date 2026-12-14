@@ -1,0 +1,155 @@
+{
+  "pairs": 35,
+  "epochs": 1,
+  "beta": 0.1,
+  "lr": 5e-05,
+  "seed": 73122,
+  "rank": 16,
+  "alpha": 32,
+  "seconds": 1.6563212670153007,
+  "history": [
+    {
+      "record_id": "810cdb1c951f433287d0882e99c87f8b",
+      "loss": 0.6931471824645996
+    },
+    {
+      "record_id": "1af73bdb73174a889358b6594f78e7f8",
+      "loss": 0.6927894949913025
+    },
+    {
+      "record_id": "03ff677017f4416da7cc479ff83fc85f",
+      "loss": 0.6930196285247803
+    },
+    {
+      "record_id": "14c3c86a24a64ae086d92333047d53b9",
+      "loss": 0.6931645274162292
+    },
+    {
+      "record_id": "17587fdc2970492eb679021218efefa4",
+      "loss": 0.6928476095199585
+    },
+    {
+      "record_id": "57fad06682b9441f9ff201874045bbce",
+      "loss": 0.692451000213623
+    },
+    {
+      "record_id": "a3e82a9fc9694c4ca287e06168e28881",
+      "loss": 0.6927628517150879
+    },
+    {
+      "record_id": "5b672b625b804900843e2f5279d7c163",
+      "loss": 0.6935314536094666
+    },
+    {
+      "record_id": "7e852003c66d4f06b7f60076a80208e3",
+      "loss": 0.6929434537887573
+    },
+    {
+      "record_id": "cc0edca5953d4558b49086b4b333fd0d",
+      "loss": 0.6931552886962891
+    },
+    {
+      "record_id": "b3f0b0becd43456692fde8683e7fff7d",
+      "loss": 0.6922280788421631
+    },
+    {
+      "record_id": "52b3ba13bac34ffbb219ca8525c0e5c7",
+      "loss": 0.6927728652954102
+    },
+    {
+      "record_id": "303e60f7c88c4d4bb20d18f698ebdde1",
+      "loss": 0.6930446028709412
+    },
+    {
+      "record_id": "b98d43f9f11b476885e66d5845eeb76a",
+      "loss": 0.6935064196586609
+    },
+    {
+      "record_id": "c2267725750e462598dcac68df18a5f1",
+      "loss": 0.689566969871521
+    },
+    {
+      "record_id": "5ab1ff4e15b640bc93cc13d0a20bb125",
+      "loss": 0.6922301054000854
+    },
+    {
+      "record_id": "bc9d2281ad2b4a4abfbff0b59027b231",
+      "loss": 0.6923381090164185
+    },
+    {
+      "record_id": "d46fac8699714a9bbf7f38c7fcae2357",
+      "loss": 0.6908419132232666
+    },
+    {
+      "record_id": "e57bd7fc148d46aa8db2ddcba1681baa",
+      "loss": 0.692499041557312
+    },
+    {
+      "record_id": "8fe71bdcc1e54430be8c1cadf106dd50",
+      "loss": 0.6891492009162903
+    },
+    {
+      "record_id": "06a51442725b4d98b4ff2f0c86d36eff",
+      "loss": 0.6914421916007996
+    },
+    {
+      "record_id": "75eabced2c614b34a964498f789d496c",
+      "loss": 0.6928748488426208
+    },
+    {
+      "record_id": "af52352a87884ba0bde35428da7ca66a",
+      "loss": 0.6927601099014282
+    },
+    {
+      "record_id": "f3043044f36f4aa9ab064d6d0b567741",
+      "loss": 0.6914861798286438
+    },
+    {
+      "record_id": "4b1410bd0cff48a7b115dcf39a2a628b",
+      "loss": 0.6884911060333252
+    },
+    {
+      "record_id": "0d6887696be848049555abb3fa72dddd",
+      "loss": 0.6927023530006409
+    },
+    {
+      "record_id": "b39268b4469b4e6da14f30ae882fab98",
+      "loss": 0.6892609596252441
+    },
+    {
+      "record_id": "c232f3a8c7ad46d29f68617e4b5ac9e1",
+      "loss": 0.6900383234024048
+    },
+    {
+      "record_id": "f6c138af55ad467580db99ffd35b1df1",
+      "loss": 0.6911725997924805
+    },
+    {
+      "record_id": "86747ec4b3d443dc95c7afcd7c13f722",
+      "loss": 0.6917643547058105
+    },
+    {
+      "record_id": "540626d8ad4b478d92722b7ba515a174",
+      "loss": 0.6907019019126892
+    },
+    {
+      "record_id": "c87bf00b0221442488fe79ea6f21b075",
+      "loss": 0.6932716369628906
+    },
+    {
+      "record_id": "9e4732c7d6c54a588b70b20dca1ccf14",
+      "loss": 0.6939211487770081
+    },
+    {
+      "record_id": "0b20ecb445814078a76f7127e44ee9e9",
+      "loss": 0.6934953927993774
+    },
+    {
+      "record_id": "17848196f9ed4aafb36a46953f0ea4fa",
+      "loss": 0.6958338618278503
+    }
+  ],
+  "reference": "original BF16 output head, full unnormalized continuation log probability",
+  "backbone": "frozen",
+  "evaluation": "pending"
+}

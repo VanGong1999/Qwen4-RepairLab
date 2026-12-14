@@ -1,0 +1,194 @@
+[
+  {
+    "id": "fraction-000",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (4/4 + 15/26) × 18/20，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "369/260"
+  },
+  {
+    "id": "fraction-001",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (28/21 + 11/8) × 8/23，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "65/69"
+  },
+  {
+    "id": "fraction-002",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (25/3 + 8/24) × 3/21，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "26/21"
+  },
+  {
+    "id": "fraction-003",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (21/20 + 9/7) × 22/2，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "3597/140"
+  },
+  {
+    "id": "fraction-004",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (24/28 + 27/5) × 13/15，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "949/175"
+  },
+  {
+    "id": "fraction-005",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (3/25 + 25/17) × 19/14，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "6422/2975"
+  },
+  {
+    "id": "fraction-006",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (9/12 + 28/16) × 28/15，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "14/3"
+  },
+  {
+    "id": "fraction-007",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (8/19 + 19/5) × 27/12，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "3609/380"
+  },
+  {
+    "id": "fraction-008",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (9/21 + 10/21) × 9/3，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "19/7"
+  },
+  {
+    "id": "fraction-009",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (22/4 + 10/20) × 16/12，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "8/1"
+  },
+  {
+    "id": "fraction-010",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (15/16 + 14/20) × 19/22，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "2489/1760"
+  },
+  {
+    "id": "fraction-011",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (22/20 + 19/24) × 17/6，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "3859/720"
+  },
+  {
+    "id": "fraction-012",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (13/10 + 7/9) × 5/17，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "11/18"
+  },
+  {
+    "id": "fraction-013",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (6/5 + 15/8) × 22/9，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "451/60"
+  },
+  {
+    "id": "fraction-014",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (22/13 + 8/4) × 6/24，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "12/13"
+  },
+  {
+    "id": "fraction-015",
+    "category": "rational_arithmetic",
+    "question": "精确计算 (25/23 + 7/22) × 2/3，结果约分成最简分数。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "237/253"
+  },
+  {
+    "id": "fraction-016",
+    "category": "hypergeometric",
+    "question": "袋中有 9 个红球和 5 个蓝球，球除颜色外相同。从中不放回等概率抽取 4 个球，恰有 3 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "60/143"
+  },
+  {
+    "id": "fraction-017",
+    "category": "hypergeometric",
+    "question": "袋中有 8 个红球和 11 个蓝球，球除颜色外相同。从中不放回等概率抽取 2 个球，恰有 0 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "55/171"
+  },
+  {
+    "id": "fraction-018",
+    "category": "hypergeometric",
+    "question": "袋中有 10 个红球和 11 个蓝球，球除颜色外相同。从中不放回等概率抽取 2 个球，恰有 2 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "3/14"
+  },
+  {
+    "id": "fraction-019",
+    "category": "hypergeometric",
+    "question": "袋中有 12 个红球和 5 个蓝球，球除颜色外相同。从中不放回等概率抽取 2 个球，恰有 0 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "5/68"
+  },
+  {
+    "id": "fraction-020",
+    "category": "hypergeometric",
+    "question": "袋中有 7 个红球和 4 个蓝球，球除颜色外相同。从中不放回等概率抽取 2 个球，恰有 2 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "21/55"
+  },
+  {
+    "id": "fraction-021",
+    "category": "hypergeometric",
+    "question": "袋中有 11 个红球和 8 个蓝球，球除颜色外相同。从中不放回等概率抽取 4 个球，恰有 3 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "110/323"
+  },
+  {
+    "id": "fraction-022",
+    "category": "hypergeometric",
+    "question": "袋中有 4 个红球和 9 个蓝球，球除颜色外相同。从中不放回等概率抽取 4 个球，恰有 0 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "126/715"
+  },
+  {
+    "id": "fraction-023",
+    "category": "hypergeometric",
+    "question": "袋中有 9 个红球和 7 个蓝球，球除颜色外相同。从中不放回等概率抽取 4 个球，恰有 3 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "21/65"
+  },
+  {
+    "id": "fraction-024",
+    "category": "hypergeometric",
+    "question": "袋中有 4 个红球和 8 个蓝球，球除颜色外相同。从中不放回等概率抽取 4 个球，恰有 4 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "1/495"
+  },
+  {
+    "id": "fraction-025",
+    "category": "hypergeometric",
+    "question": "袋中有 11 个红球和 6 个蓝球，球除颜色外相同。从中不放回等概率抽取 3 个球，恰有 1 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "33/136"
+  },
+  {
+    "id": "fraction-026",
+    "category": "hypergeometric",
+    "question": "袋中有 10 个红球和 7 个蓝球，球除颜色外相同。从中不放回等概率抽取 2 个球，恰有 0 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "21/136"
+  },
+  {
+    "id": "fraction-027",
+    "category": "hypergeometric",
+    "question": "袋中有 8 个红球和 11 个蓝球，球除颜色外相同。从中不放回等概率抽取 3 个球，恰有 2 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "308/969"
+  },
+  {
+    "id": "fraction-028",
+    "category": "hypergeometric",
+    "question": "袋中有 6 个红球和 6 个蓝球，球除颜色外相同。从中不放回等概率抽取 3 个球，恰有 1 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "9/22"
+  },
+  {
+    "id": "fraction-029",
+    "category": "hypergeometric",
+    "question": "袋中有 10 个红球和 11 个蓝球，球除颜色外相同。从中不放回等概率抽取 3 个球，恰有 1 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "55/133"
+  },
+  {
+    "id": "fraction-030",
+    "category": "hypergeometric",
+    "question": "袋中有 10 个红球和 12 个蓝球，球除颜色外相同。从中不放回等概率抽取 2 个球，恰有 0 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "2/7"
+  },
+  {
+    "id": "fraction-031",
+    "category": "hypergeometric",
+    "question": "袋中有 4 个红球和 8 个蓝球，球除颜色外相同。从中不放回等概率抽取 2 个球，恰有 0 个红球的概率是多少？用最简分数表示。只输出一个 JSON 对象，唯一键 answer，值为形如 a/b 的字符串。",
+    "answer": "14/33"
+  }
+]

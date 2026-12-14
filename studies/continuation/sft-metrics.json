@@ -1,0 +1,36 @@
+{
+  "seed": 73519,
+  "lr": 0.00018,
+  "steps": 22,
+  "epochs": 2,
+  "parameters": 4005888,
+  "training_tokens": 5365,
+  "selected_epoch": 2,
+  "history": [
+    {
+      "epoch": 0,
+      "train": {
+        "n": 5365,
+        "mean_nll": 0.04772890060723439,
+        "accuracy": 0.9843429636533085
+      }
+    },
+    {
+      "epoch": 1,
+      "train": {
+        "n": 5365,
+        "mean_nll": 0.045752945728426433,
+        "accuracy": 0.9849021435228332
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "n": 5365,
+        "mean_nll": 0.04265936489762931,
+        "accuracy": 0.9862068965517241
+      }
+    }
+  ],
+  "sha256": "1f63061ecb4623b6cfa7fbed84543a0c8eb404c088921a40e7d3e09f1c52a476"
+}

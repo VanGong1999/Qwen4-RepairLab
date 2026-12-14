@@ -11,6 +11,8 @@ An independent, bilingual lab for testing **structured output, reasoning and too
 
 [![CalcTrace got more complete JSON objects right and fewer final integers right on the same 96 problems.](assets/comparison.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
+**[Continuation training and full-sequence DPO](studies/continuation/README.md)** Two output-head LoRAs, 101 table SFT examples, 35 full continuation pairs, 171 BF16 states and 32 new arithmetic/probability tests.
+
 **[StructTrace Replay · Complete table recalculation](studies/replay/README.md)** All 101 reserve table answers passed. Download tokenized targets and masks, plus 117 historical error and pending-record diagnostics.
 
 **[TableChoice · Can a better token choice fix a whole table?](studies/tablechoice/README.md)** Follow a LoRA trained on 5,633 pairs from 765 local decisions to 96 free-generation tests. Explore the [data map](studies/coverage/README.md) and [tool contracts](studies/contracts/README.md).

@@ -1,0 +1,23 @@
+{
+  "base": {
+    "correct": 0,
+    "extracted_correct": 23,
+    "truncated": 2,
+    "valid": 3,
+    "n": 32
+  },
+  "reserve": {
+    "correct": 0,
+    "extracted_correct": 22,
+    "truncated": 2,
+    "valid": 5,
+    "n": 32
+  },
+  "dpo": {
+    "correct": 0,
+    "extracted_correct": 24,
+    "truncated": 1,
+    "valid": 3,
+    "n": 32
+  }
+}
