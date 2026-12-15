@@ -3,9 +3,11 @@
 
 [Source archive](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas) · [Hugging Face](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab-Data-Map) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab-Data-Map)
 
-**[Latest map and selection rules · 最新用途与筛选规则](usage-notes.md)** · [Role totals and 23 teacher conflicts](current.json) · [All 20 edit comparisons](range-summary.json) · [148 allocations](allocation.json) · [Agent Replay](../episodes/README.md)
+**[After AgentMix · 本轮训练后](../agentmix/README.md)** Of 16,914 public IDs, 7,827 now have training use. Rebuild the updated map with [usage.py](../agentmix/usage.py). 下方为本轮之前的索引，280 个动作与 22 个 Python 答案已在本轮训练。
 
-Use the current configuration for 16,914 public IDs. The original and intermediate snapshots below remain available for historical comparisons. The latest allocation supersedes their unassigned counts. All counts refer to existing IDs. New candidates have not undergone gradient updates.
+**[Pre-training map and selection rules · 本轮前的用途与筛选规则](usage-notes.md)** · [Role totals and 23 teacher conflicts](current.json) · [All 20 edit comparisons](range-summary.json) · [148 allocations](allocation.json) · [Agent Replay](../episodes/README.md)
+
+Use the current configuration for 16,914 public IDs. The original and intermediate snapshots below remain available for historical comparisons. The latest allocation supersedes their unassigned counts. All counts refer to existing IDs. At the time of this snapshot, the 302 candidates were still unused.
 
 最新用途索引保留训练题号、任务重叠、长度检查、结构检查及历史用途。原先未分配的 148 条均有用途或排除原因。以下命令用固定版本重建索引，并将 22 条 Python 候选和 13 条回归用例分别导出。请保留来源条款与 Python 许可说明。回归数据不得并入训练。
 

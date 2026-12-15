@@ -1,0 +1,1227 @@
+[
+  {
+    "id": "agentmix-filter-1",
+    "category": "sql",
+    "family": "filter",
+    "prompt": "只调用一次 query_rows。查询 specimens 表中字段 code 等于字符串 M-934 的记录。用 filters，比较符 eq。不要指定其他可选参数。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "query_rows",
+        "arguments": {
+          "table": "specimens",
+          "filters": [
+            {
+              "column": "code",
+              "op": "eq",
+              "value": "M-934"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-sum-1",
+    "category": "sql",
+    "family": "sum",
+    "prompt": "只用一次 sum_rows 对表 site_22 的 count 列按 zone 分组求和，不加筛选。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "sum_rows",
+        "arguments": {
+          "table": "site_22",
+          "sum_column": "count",
+          "group_by": "zone"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-insert-1",
+    "category": "sql",
+    "family": "insert",
+    "prompt": "只调用一次 insert_row，在 exhibits 表新增一行。id 为字符串 M-934，copies 为整数 22，不加其他字段。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "insert_row",
+        "arguments": {
+          "table": "exhibits",
+          "values": {
+            "id": "M-934",
+            "copies": 22
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-update-1",
+    "category": "sql",
+    "family": "update",
+    "prompt": "通过一次 update_row 将 loans 表里 id 为 M-934 的行的 returned 改为整数 1，其他字段保持不变。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "update_row",
+        "arguments": {
+          "table": "loans",
+          "id": "M-934",
+          "changes": {
+            "returned": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-read-1",
+    "category": "fs",
+    "family": "read",
+    "prompt": "仅用一次 read_file 读取 collections/M-934/note.txt。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "read_file",
+        "arguments": {
+          "path": "collections/M-934/note.txt"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-write-1",
+    "category": "fs",
+    "family": "write",
+    "prompt": "只用一次 write_file 将如下单行原文写入 notes/22.txt，末尾不换行。原文是「M-934 已校验」。不要写入引号。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "write_file",
+        "arguments": {
+          "path": "notes/22.txt",
+          "content": "M-934 已校验"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-move-1",
+    "category": "fs",
+    "family": "move",
+    "prompt": "只用一次 move_file 把 incoming/M-934.csv 移到 done/22.csv。不要执行其他操作。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "move_file",
+        "arguments": {
+          "source": "incoming/M-934.csv",
+          "destination": "done/22.csv"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-date-1",
+    "category": "python",
+    "family": "date",
+    "prompt": "date(2024, 2, 11) + timedelta(days=22) 的 isoformat() 返回什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": "2024-03-04"
+    }
+  },
+  {
+    "id": "agentmix-slice-1",
+    "category": "python",
+    "family": "slice",
+    "prompt": "Python 表达式 list(range(22))[1:19:3] 的值是什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ]
+    }
+  },
+  {
+    "id": "agentmix-divmod-1",
+    "category": "python",
+    "family": "divmod",
+    "prompt": "Python 表达式 divmod(-742, 22) 的值是什么？元组转数组。只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        -34,
+        6
+      ]
+    }
+  },
+  {
+    "id": "agentmix-filter-2",
+    "category": "sql",
+    "family": "filter",
+    "prompt": "只调用一次 query_rows。查询 specimens 表中字段 code 等于字符串 M-951 的记录。用 filters，比较符 eq。不要指定其他可选参数。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "query_rows",
+        "arguments": {
+          "table": "specimens",
+          "filters": [
+            {
+              "column": "code",
+              "op": "eq",
+              "value": "M-951"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-sum-2",
+    "category": "sql",
+    "family": "sum",
+    "prompt": "只用一次 sum_rows 对表 site_25 的 count 列按 zone 分组求和，不加筛选。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "sum_rows",
+        "arguments": {
+          "table": "site_25",
+          "sum_column": "count",
+          "group_by": "zone"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-insert-2",
+    "category": "sql",
+    "family": "insert",
+    "prompt": "只调用一次 insert_row，在 exhibits 表新增一行。id 为字符串 M-951，copies 为整数 25，不加其他字段。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "insert_row",
+        "arguments": {
+          "table": "exhibits",
+          "values": {
+            "id": "M-951",
+            "copies": 25
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-update-2",
+    "category": "sql",
+    "family": "update",
+    "prompt": "通过一次 update_row 将 loans 表里 id 为 M-951 的行的 returned 改为整数 1，其他字段保持不变。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "update_row",
+        "arguments": {
+          "table": "loans",
+          "id": "M-951",
+          "changes": {
+            "returned": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-read-2",
+    "category": "fs",
+    "family": "read",
+    "prompt": "仅用一次 read_file 读取 collections/M-951/note.txt。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "read_file",
+        "arguments": {
+          "path": "collections/M-951/note.txt"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-write-2",
+    "category": "fs",
+    "family": "write",
+    "prompt": "只用一次 write_file 将如下单行原文写入 notes/25.txt，末尾不换行。原文是「M-951 已校验」。不要写入引号。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "write_file",
+        "arguments": {
+          "path": "notes/25.txt",
+          "content": "M-951 已校验"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-move-2",
+    "category": "fs",
+    "family": "move",
+    "prompt": "只用一次 move_file 把 incoming/M-951.csv 移到 done/25.csv。不要执行其他操作。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "move_file",
+        "arguments": {
+          "source": "incoming/M-951.csv",
+          "destination": "done/25.csv"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-date-2",
+    "category": "python",
+    "family": "date",
+    "prompt": "date(2024, 2, 12) + timedelta(days=25) 的 isoformat() 返回什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": "2024-03-08"
+    }
+  },
+  {
+    "id": "agentmix-slice-2",
+    "category": "python",
+    "family": "slice",
+    "prompt": "Python 表达式 list(range(25))[2:19:3] 的值是什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ]
+    }
+  },
+  {
+    "id": "agentmix-divmod-2",
+    "category": "python",
+    "family": "divmod",
+    "prompt": "Python 表达式 divmod(-753, 25) 的值是什么？元组转数组。只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        -31,
+        22
+      ]
+    }
+  },
+  {
+    "id": "agentmix-filter-3",
+    "category": "sql",
+    "family": "filter",
+    "prompt": "只调用一次 query_rows。查询 specimens 表中字段 code 等于字符串 M-968 的记录。用 filters，比较符 eq。不要指定其他可选参数。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "query_rows",
+        "arguments": {
+          "table": "specimens",
+          "filters": [
+            {
+              "column": "code",
+              "op": "eq",
+              "value": "M-968"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-sum-3",
+    "category": "sql",
+    "family": "sum",
+    "prompt": "只用一次 sum_rows 对表 site_28 的 count 列按 zone 分组求和，不加筛选。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "sum_rows",
+        "arguments": {
+          "table": "site_28",
+          "sum_column": "count",
+          "group_by": "zone"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-insert-3",
+    "category": "sql",
+    "family": "insert",
+    "prompt": "只调用一次 insert_row，在 exhibits 表新增一行。id 为字符串 M-968，copies 为整数 28，不加其他字段。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "insert_row",
+        "arguments": {
+          "table": "exhibits",
+          "values": {
+            "id": "M-968",
+            "copies": 28
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-update-3",
+    "category": "sql",
+    "family": "update",
+    "prompt": "通过一次 update_row 将 loans 表里 id 为 M-968 的行的 returned 改为整数 1，其他字段保持不变。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "update_row",
+        "arguments": {
+          "table": "loans",
+          "id": "M-968",
+          "changes": {
+            "returned": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-read-3",
+    "category": "fs",
+    "family": "read",
+    "prompt": "仅用一次 read_file 读取 collections/M-968/note.txt。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "read_file",
+        "arguments": {
+          "path": "collections/M-968/note.txt"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-write-3",
+    "category": "fs",
+    "family": "write",
+    "prompt": "只用一次 write_file 将如下单行原文写入 notes/28.txt，末尾不换行。原文是「M-968 已校验」。不要写入引号。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "write_file",
+        "arguments": {
+          "path": "notes/28.txt",
+          "content": "M-968 已校验"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-move-3",
+    "category": "fs",
+    "family": "move",
+    "prompt": "只用一次 move_file 把 incoming/M-968.csv 移到 done/28.csv。不要执行其他操作。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "move_file",
+        "arguments": {
+          "source": "incoming/M-968.csv",
+          "destination": "done/28.csv"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-date-3",
+    "category": "python",
+    "family": "date",
+    "prompt": "date(2024, 2, 13) + timedelta(days=28) 的 isoformat() 返回什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": "2024-03-12"
+    }
+  },
+  {
+    "id": "agentmix-slice-3",
+    "category": "python",
+    "family": "slice",
+    "prompt": "Python 表达式 list(range(28))[3:19:3] 的值是什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        3,
+        6,
+        9,
+        12,
+        15,
+        18
+      ]
+    }
+  },
+  {
+    "id": "agentmix-divmod-3",
+    "category": "python",
+    "family": "divmod",
+    "prompt": "Python 表达式 divmod(-764, 28) 的值是什么？元组转数组。只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        -28,
+        20
+      ]
+    }
+  },
+  {
+    "id": "agentmix-filter-4",
+    "category": "sql",
+    "family": "filter",
+    "prompt": "只调用一次 query_rows。查询 specimens 表中字段 code 等于字符串 M-985 的记录。用 filters，比较符 eq。不要指定其他可选参数。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "query_rows",
+        "arguments": {
+          "table": "specimens",
+          "filters": [
+            {
+              "column": "code",
+              "op": "eq",
+              "value": "M-985"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-sum-4",
+    "category": "sql",
+    "family": "sum",
+    "prompt": "只用一次 sum_rows 对表 site_31 的 count 列按 zone 分组求和，不加筛选。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "sum_rows",
+        "arguments": {
+          "table": "site_31",
+          "sum_column": "count",
+          "group_by": "zone"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-insert-4",
+    "category": "sql",
+    "family": "insert",
+    "prompt": "只调用一次 insert_row，在 exhibits 表新增一行。id 为字符串 M-985，copies 为整数 31，不加其他字段。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "insert_row",
+        "arguments": {
+          "table": "exhibits",
+          "values": {
+            "id": "M-985",
+            "copies": 31
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-update-4",
+    "category": "sql",
+    "family": "update",
+    "prompt": "通过一次 update_row 将 loans 表里 id 为 M-985 的行的 returned 改为整数 1，其他字段保持不变。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "update_row",
+        "arguments": {
+          "table": "loans",
+          "id": "M-985",
+          "changes": {
+            "returned": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-read-4",
+    "category": "fs",
+    "family": "read",
+    "prompt": "仅用一次 read_file 读取 collections/M-985/note.txt。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "read_file",
+        "arguments": {
+          "path": "collections/M-985/note.txt"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-write-4",
+    "category": "fs",
+    "family": "write",
+    "prompt": "只用一次 write_file 将如下单行原文写入 notes/31.txt，末尾不换行。原文是「M-985 已校验」。不要写入引号。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "write_file",
+        "arguments": {
+          "path": "notes/31.txt",
+          "content": "M-985 已校验"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-move-4",
+    "category": "fs",
+    "family": "move",
+    "prompt": "只用一次 move_file 把 incoming/M-985.csv 移到 done/31.csv。不要执行其他操作。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "move_file",
+        "arguments": {
+          "source": "incoming/M-985.csv",
+          "destination": "done/31.csv"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-date-4",
+    "category": "python",
+    "family": "date",
+    "prompt": "date(2024, 2, 14) + timedelta(days=31) 的 isoformat() 返回什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": "2024-03-16"
+    }
+  },
+  {
+    "id": "agentmix-slice-4",
+    "category": "python",
+    "family": "slice",
+    "prompt": "Python 表达式 list(range(31))[4:19:3] 的值是什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        4,
+        7,
+        10,
+        13,
+        16
+      ]
+    }
+  },
+  {
+    "id": "agentmix-divmod-4",
+    "category": "python",
+    "family": "divmod",
+    "prompt": "Python 表达式 divmod(-775, 31) 的值是什么？元组转数组。只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        -25,
+        0
+      ]
+    }
+  },
+  {
+    "id": "agentmix-filter-5",
+    "category": "sql",
+    "family": "filter",
+    "prompt": "只调用一次 query_rows。查询 specimens 表中字段 code 等于字符串 M-1002 的记录。用 filters，比较符 eq。不要指定其他可选参数。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "query_rows",
+        "arguments": {
+          "table": "specimens",
+          "filters": [
+            {
+              "column": "code",
+              "op": "eq",
+              "value": "M-1002"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-sum-5",
+    "category": "sql",
+    "family": "sum",
+    "prompt": "只用一次 sum_rows 对表 site_34 的 count 列按 zone 分组求和，不加筛选。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "sum_rows",
+        "arguments": {
+          "table": "site_34",
+          "sum_column": "count",
+          "group_by": "zone"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-insert-5",
+    "category": "sql",
+    "family": "insert",
+    "prompt": "只调用一次 insert_row，在 exhibits 表新增一行。id 为字符串 M-1002，copies 为整数 34，不加其他字段。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "insert_row",
+        "arguments": {
+          "table": "exhibits",
+          "values": {
+            "id": "M-1002",
+            "copies": 34
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-update-5",
+    "category": "sql",
+    "family": "update",
+    "prompt": "通过一次 update_row 将 loans 表里 id 为 M-1002 的行的 returned 改为整数 1，其他字段保持不变。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "update_row",
+        "arguments": {
+          "table": "loans",
+          "id": "M-1002",
+          "changes": {
+            "returned": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-read-5",
+    "category": "fs",
+    "family": "read",
+    "prompt": "仅用一次 read_file 读取 collections/M-1002/note.txt。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "read_file",
+        "arguments": {
+          "path": "collections/M-1002/note.txt"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-write-5",
+    "category": "fs",
+    "family": "write",
+    "prompt": "只用一次 write_file 将如下单行原文写入 notes/34.txt，末尾不换行。原文是「M-1002 已校验」。不要写入引号。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "write_file",
+        "arguments": {
+          "path": "notes/34.txt",
+          "content": "M-1002 已校验"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-move-5",
+    "category": "fs",
+    "family": "move",
+    "prompt": "只用一次 move_file 把 incoming/M-1002.csv 移到 done/34.csv。不要执行其他操作。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "move_file",
+        "arguments": {
+          "source": "incoming/M-1002.csv",
+          "destination": "done/34.csv"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-date-5",
+    "category": "python",
+    "family": "date",
+    "prompt": "date(2024, 2, 15) + timedelta(days=34) 的 isoformat() 返回什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": "2024-03-20"
+    }
+  },
+  {
+    "id": "agentmix-slice-5",
+    "category": "python",
+    "family": "slice",
+    "prompt": "Python 表达式 list(range(34))[5:19:3] 的值是什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        5,
+        8,
+        11,
+        14,
+        17
+      ]
+    }
+  },
+  {
+    "id": "agentmix-divmod-5",
+    "category": "python",
+    "family": "divmod",
+    "prompt": "Python 表达式 divmod(-786, 34) 的值是什么？元组转数组。只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        -24,
+        30
+      ]
+    }
+  },
+  {
+    "id": "agentmix-filter-6",
+    "category": "sql",
+    "family": "filter",
+    "prompt": "只调用一次 query_rows。查询 specimens 表中字段 code 等于字符串 M-1019 的记录。用 filters，比较符 eq。不要指定其他可选参数。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "query_rows",
+        "arguments": {
+          "table": "specimens",
+          "filters": [
+            {
+              "column": "code",
+              "op": "eq",
+              "value": "M-1019"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-sum-6",
+    "category": "sql",
+    "family": "sum",
+    "prompt": "只用一次 sum_rows 对表 site_37 的 count 列按 zone 分组求和，不加筛选。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "sum_rows",
+        "arguments": {
+          "table": "site_37",
+          "sum_column": "count",
+          "group_by": "zone"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-insert-6",
+    "category": "sql",
+    "family": "insert",
+    "prompt": "只调用一次 insert_row，在 exhibits 表新增一行。id 为字符串 M-1019，copies 为整数 37，不加其他字段。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "insert_row",
+        "arguments": {
+          "table": "exhibits",
+          "values": {
+            "id": "M-1019",
+            "copies": 37
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-update-6",
+    "category": "sql",
+    "family": "update",
+    "prompt": "通过一次 update_row 将 loans 表里 id 为 M-1019 的行的 returned 改为整数 1，其他字段保持不变。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "update_row",
+        "arguments": {
+          "table": "loans",
+          "id": "M-1019",
+          "changes": {
+            "returned": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-read-6",
+    "category": "fs",
+    "family": "read",
+    "prompt": "仅用一次 read_file 读取 collections/M-1019/note.txt。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "read_file",
+        "arguments": {
+          "path": "collections/M-1019/note.txt"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-write-6",
+    "category": "fs",
+    "family": "write",
+    "prompt": "只用一次 write_file 将如下单行原文写入 notes/37.txt，末尾不换行。原文是「M-1019 已校验」。不要写入引号。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "write_file",
+        "arguments": {
+          "path": "notes/37.txt",
+          "content": "M-1019 已校验"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-move-6",
+    "category": "fs",
+    "family": "move",
+    "prompt": "只用一次 move_file 把 incoming/M-1019.csv 移到 done/37.csv。不要执行其他操作。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "move_file",
+        "arguments": {
+          "source": "incoming/M-1019.csv",
+          "destination": "done/37.csv"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-date-6",
+    "category": "python",
+    "family": "date",
+    "prompt": "date(2024, 2, 16) + timedelta(days=37) 的 isoformat() 返回什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": "2024-03-24"
+    }
+  },
+  {
+    "id": "agentmix-slice-6",
+    "category": "python",
+    "family": "slice",
+    "prompt": "Python 表达式 list(range(37))[6:19:3] 的值是什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        6,
+        9,
+        12,
+        15,
+        18
+      ]
+    }
+  },
+  {
+    "id": "agentmix-divmod-6",
+    "category": "python",
+    "family": "divmod",
+    "prompt": "Python 表达式 divmod(-797, 37) 的值是什么？元组转数组。只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        -22,
+        17
+      ]
+    }
+  },
+  {
+    "id": "agentmix-filter-7",
+    "category": "sql",
+    "family": "filter",
+    "prompt": "只调用一次 query_rows。查询 specimens 表中字段 code 等于字符串 M-1036 的记录。用 filters，比较符 eq。不要指定其他可选参数。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "query_rows",
+        "arguments": {
+          "table": "specimens",
+          "filters": [
+            {
+              "column": "code",
+              "op": "eq",
+              "value": "M-1036"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-sum-7",
+    "category": "sql",
+    "family": "sum",
+    "prompt": "只用一次 sum_rows 对表 site_40 的 count 列按 zone 分组求和，不加筛选。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "sum_rows",
+        "arguments": {
+          "table": "site_40",
+          "sum_column": "count",
+          "group_by": "zone"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-insert-7",
+    "category": "sql",
+    "family": "insert",
+    "prompt": "只调用一次 insert_row，在 exhibits 表新增一行。id 为字符串 M-1036，copies 为整数 40，不加其他字段。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "insert_row",
+        "arguments": {
+          "table": "exhibits",
+          "values": {
+            "id": "M-1036",
+            "copies": 40
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-update-7",
+    "category": "sql",
+    "family": "update",
+    "prompt": "通过一次 update_row 将 loans 表里 id 为 M-1036 的行的 returned 改为整数 1，其他字段保持不变。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "update_row",
+        "arguments": {
+          "table": "loans",
+          "id": "M-1036",
+          "changes": {
+            "returned": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-read-7",
+    "category": "fs",
+    "family": "read",
+    "prompt": "仅用一次 read_file 读取 collections/M-1036/note.txt。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "read_file",
+        "arguments": {
+          "path": "collections/M-1036/note.txt"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-write-7",
+    "category": "fs",
+    "family": "write",
+    "prompt": "只用一次 write_file 将如下单行原文写入 notes/40.txt，末尾不换行。原文是「M-1036 已校验」。不要写入引号。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "write_file",
+        "arguments": {
+          "path": "notes/40.txt",
+          "content": "M-1036 已校验"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-move-7",
+    "category": "fs",
+    "family": "move",
+    "prompt": "只用一次 move_file 把 incoming/M-1036.csv 移到 done/40.csv。不要执行其他操作。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "move_file",
+        "arguments": {
+          "source": "incoming/M-1036.csv",
+          "destination": "done/40.csv"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-date-7",
+    "category": "python",
+    "family": "date",
+    "prompt": "date(2024, 2, 17) + timedelta(days=40) 的 isoformat() 返回什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": "2024-03-28"
+    }
+  },
+  {
+    "id": "agentmix-slice-7",
+    "category": "python",
+    "family": "slice",
+    "prompt": "Python 表达式 list(range(40))[7:19:3] 的值是什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        7,
+        10,
+        13,
+        16
+      ]
+    }
+  },
+  {
+    "id": "agentmix-divmod-7",
+    "category": "python",
+    "family": "divmod",
+    "prompt": "Python 表达式 divmod(-808, 40) 的值是什么？元组转数组。只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        -21,
+        32
+      ]
+    }
+  },
+  {
+    "id": "agentmix-filter-8",
+    "category": "sql",
+    "family": "filter",
+    "prompt": "只调用一次 query_rows。查询 specimens 表中字段 code 等于字符串 M-1053 的记录。用 filters，比较符 eq。不要指定其他可选参数。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "query_rows",
+        "arguments": {
+          "table": "specimens",
+          "filters": [
+            {
+              "column": "code",
+              "op": "eq",
+              "value": "M-1053"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-sum-8",
+    "category": "sql",
+    "family": "sum",
+    "prompt": "只用一次 sum_rows 对表 site_43 的 count 列按 zone 分组求和，不加筛选。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "sum_rows",
+        "arguments": {
+          "table": "site_43",
+          "sum_column": "count",
+          "group_by": "zone"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-insert-8",
+    "category": "sql",
+    "family": "insert",
+    "prompt": "只调用一次 insert_row，在 exhibits 表新增一行。id 为字符串 M-1053，copies 为整数 43，不加其他字段。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "insert_row",
+        "arguments": {
+          "table": "exhibits",
+          "values": {
+            "id": "M-1053",
+            "copies": 43
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-update-8",
+    "category": "sql",
+    "family": "update",
+    "prompt": "通过一次 update_row 将 loans 表里 id 为 M-1053 的行的 returned 改为整数 1，其他字段保持不变。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "update_row",
+        "arguments": {
+          "table": "loans",
+          "id": "M-1053",
+          "changes": {
+            "returned": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-read-8",
+    "category": "fs",
+    "family": "read",
+    "prompt": "仅用一次 read_file 读取 collections/M-1053/note.txt。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "read_file",
+        "arguments": {
+          "path": "collections/M-1053/note.txt"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-write-8",
+    "category": "fs",
+    "family": "write",
+    "prompt": "只用一次 write_file 将如下单行原文写入 notes/43.txt，末尾不换行。原文是「M-1053 已校验」。不要写入引号。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "write_file",
+        "arguments": {
+          "path": "notes/43.txt",
+          "content": "M-1053 已校验"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-move-8",
+    "category": "fs",
+    "family": "move",
+    "prompt": "只用一次 move_file 把 incoming/M-1053.csv 移到 done/43.csv。不要执行其他操作。只输出工具调用，无须说明。",
+    "target": [
+      {
+        "name": "move_file",
+        "arguments": {
+          "source": "incoming/M-1053.csv",
+          "destination": "done/43.csv"
+        }
+      }
+    ]
+  },
+  {
+    "id": "agentmix-date-8",
+    "category": "python",
+    "family": "date",
+    "prompt": "date(2024, 2, 18) + timedelta(days=43) 的 isoformat() 返回什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": "2024-04-01"
+    }
+  },
+  {
+    "id": "agentmix-slice-8",
+    "category": "python",
+    "family": "slice",
+    "prompt": "Python 表达式 list(range(43))[8:19:3] 的值是什么？只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        8,
+        11,
+        14,
+        17
+      ]
+    }
+  },
+  {
+    "id": "agentmix-divmod-8",
+    "category": "python",
+    "family": "divmod",
+    "prompt": "Python 表达式 divmod(-819, 43) 的值是什么？元组转数组。只返回一个 JSON 对象，唯一键为 value，不加说明或围栏。",
+    "target": {
+      "value": [
+        -20,
+        41
+      ]
+    }
+  }
+]

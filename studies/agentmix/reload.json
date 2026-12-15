@@ -1,0 +1,19 @@
+{
+  "peft": "0.22.0",
+  "transformers": "5.27.1",
+  "checks": {
+    "model.language_model.layers.39.self_attn.k_proj": {
+      "tensors_equal": true,
+      "output_equal": true,
+      "disable_equal": true,
+      "changed": 2933
+    },
+    "model.language_model.layers.39.self_attn.v_proj": {
+      "tensors_equal": true,
+      "output_equal": true,
+      "disable_equal": true,
+      "changed": 2802
+    }
+  },
+  "backbone": "meta except two original CPU projection matrices"
+}

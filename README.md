@@ -11,6 +11,8 @@ An independent, bilingual lab for testing **structured output, reasoning and too
 
 [![CalcTrace got more complete JSON objects right and fewer final integers right on the same 96 problems.](assets/comparison.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
+**[AgentMix · 80 paired prompts](studies/agentmix/README.md)** Strict matches rose from 62 to 69. All seven gains were on Python prompts. Four base answers already held the correct value inside a code fence. The 56 tool outputs stayed identical.
+
 **[Agent Replay](studies/episodes/README.md)** Of 989 file and database tasks, 426 reached the reference state and 411 also finished normally. Inspect 280 new action targets and [trace training overlap across 16,914 public IDs](studies/coverage/usage-notes.md).
 
 **[Last-block backbone LoRA](studies/backbone/README.md)** Train 40,960 K/V parameters on one C550. Table JSON parseability moved from 58/64 to 64/64, with exact answers unchanged at 4/64. Explore [775 stored teacher reviews](https://huggingface.co/datasets/gong0907/StructTrace-Review-Ledger), [608 historical math decodes](studies/gsm8k/README.md), and the [current data-use map](studies/coverage/README.md).
@@ -78,6 +80,8 @@ The first row combines existing test IDs into a new paired view. Counts overlap 
 | Artifact | What you get | Download |
 |---|---|---|
 | **RepairLab** | 96 cases × 8 outputs · 103 findings | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab) |
+| **[AgentMix LoRA](studies/agentmix/README.md)** | Final K/V · 160 generations | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-AgentMix-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-AgentMix-LoRA) |
+| **AgentMix 302** | 302 train · 10 validation · 80 test | [HF](https://huggingface.co/datasets/gong0907/Qwen4-AgentMix-302) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-AgentMix-302) |
 | **[Agent Replay](studies/episodes/README.md)** | 989 tasks · 280 action targets | [HF](https://huggingface.co/datasets/gong0907/Qwen4-Agent-Replay) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Agent-Replay) |
 | **[LastBlock LoRA](studies/backbone/README.md)** | 40,960 attention parameters | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-LastBlock-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-LastBlock-LoRA) |
 | **[LastBlock States](studies/backbone/README.md)** | 101 train + 64 validation sequences | [HF](https://huggingface.co/datasets/gong0907/StructTrace-LastBlock-States) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-LastBlock-States) |
@@ -107,7 +111,7 @@ python3 tools/fetch.py bench calc plans       # download selected releases
 python3 tools/fetch.py --verify bench calc plans
 ```
 
-The downloader pins [133 files from the 11 upstream releases](data/artifacts.json) to exact Hugging Face revisions and checks every SHA-256. `--all` fetches about 2.23 GB. The paired view is already here. The [original BF16 model](https://huggingface.co/Qwen/Qwen4-35B-A3B) is a separate download.
+The downloader pins [233 files from 30 upstream releases](data/artifacts.json) to exact Hugging Face revisions and checks every SHA-256. `--all` fetches about 3.95 GB. The paired view is already here. The [original BF16 model](https://huggingface.co/Qwen/Qwen4-35B-A3B) is a separate download.
 
 ## Research and engineering
 
@@ -119,6 +123,6 @@ The downloader pins [133 files from the 11 upstream releases](data/artifacts.jso
 | Understand the C550 memory workaround | [MetaX field guide](docs/METAX.md) · [CPU embedding gather](inference/bf16_cpu_ple.py) |
 | Contribute a minimal reproduction | [Contribution guide](CONTRIBUTING.md) · [Report an issue](https://github.com/VanGong1999/Qwen4-RepairLab/issues/new/choose) |
 
-The experiments used one **MetaX C550 64 GB**, 256 GiB of host memory and CPU weight offload. Only the vocabulary projection was adapted. ToolTrace has training metrics only. Keep evaluation examples out of training.
+The experiments used one **MetaX C550 64 GB**, 256 GiB of host memory and CPU weight offload. Earlier runs targeted the vocabulary projection. LastBlock and AgentMix trained K/V adapters in the final attention layer. ToolTrace has training metrics only. Keep evaluation examples out of training.
 
 Independent community research by [VanGong1999](https://github.com/VanGong1999). No affiliation with the Qwen team or MetaX. Code is [Apache-2.0](LICENSE). Read the [data terms](data/TERMS.md) for evaluation materials. If you use these results, please [cite the release](CITATION.cff).

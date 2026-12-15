@@ -1,0 +1,157 @@
+{
+  "base": {
+    "all": {
+      "match": 62,
+      "unparsed": 12,
+      "incomplete": 2,
+      "different": 4
+    },
+    "python": {
+      "unparsed": 12,
+      "match": 8,
+      "incomplete": 2,
+      "different": 2
+    },
+    "sql": {
+      "match": 30,
+      "different": 2
+    },
+    "fs": {
+      "match": 24
+    },
+    "date": {
+      "unparsed": 4,
+      "match": 4
+    },
+    "divmod": {
+      "unparsed": 2,
+      "incomplete": 2,
+      "match": 2,
+      "different": 2
+    },
+    "filter": {
+      "match": 8
+    },
+    "insert": {
+      "match": 7,
+      "different": 1
+    },
+    "move": {
+      "match": 8
+    },
+    "read": {
+      "match": 8
+    },
+    "slice": {
+      "unparsed": 6,
+      "match": 2
+    },
+    "sum": {
+      "match": 8
+    },
+    "update": {
+      "match": 7,
+      "different": 1
+    },
+    "write": {
+      "match": 8
+    }
+  },
+  "agentmix": {
+    "all": {
+      "match": 69,
+      "unparsed": 5,
+      "incomplete": 1,
+      "different": 5
+    },
+    "python": {
+      "match": 15,
+      "unparsed": 5,
+      "incomplete": 1,
+      "different": 3
+    },
+    "sql": {
+      "match": 30,
+      "different": 2
+    },
+    "fs": {
+      "match": 24
+    },
+    "date": {
+      "match": 6,
+      "unparsed": 2
+    },
+    "divmod": {
+      "match": 4,
+      "incomplete": 1,
+      "different": 3
+    },
+    "filter": {
+      "match": 8
+    },
+    "insert": {
+      "match": 7,
+      "different": 1
+    },
+    "move": {
+      "match": 8
+    },
+    "read": {
+      "match": 8
+    },
+    "slice": {
+      "unparsed": 3,
+      "match": 5
+    },
+    "sum": {
+      "match": 8
+    },
+    "update": {
+      "match": 7,
+      "different": 1
+    },
+    "write": {
+      "match": 8
+    }
+  },
+  "gained": [
+    "agentmix-date-1",
+    "agentmix-date-4",
+    "agentmix-divmod-1",
+    "agentmix-divmod-3",
+    "agentmix-slice-2",
+    "agentmix-slice-4",
+    "agentmix-slice-7"
+  ],
+  "lost": [],
+  "python_extra_matches_if_unfenced": {
+    "base": [
+      "agentmix-date-1",
+      "agentmix-slice-1",
+      "agentmix-slice-2",
+      "agentmix-date-3",
+      "agentmix-date-4",
+      "agentmix-slice-5",
+      "agentmix-slice-7",
+      "agentmix-slice-8"
+    ],
+    "agentmix": [
+      "agentmix-slice-1",
+      "agentmix-date-3",
+      "agentmix-slice-5",
+      "agentmix-slice-8"
+    ]
+  },
+  "different_tokens": [
+    "agentmix-date-1",
+    "agentmix-divmod-1",
+    "agentmix-slice-2",
+    "agentmix-divmod-2",
+    "agentmix-divmod-3",
+    "agentmix-date-4",
+    "agentmix-slice-4",
+    "agentmix-divmod-6",
+    "agentmix-slice-7",
+    "agentmix-date-8"
+  ]
+}

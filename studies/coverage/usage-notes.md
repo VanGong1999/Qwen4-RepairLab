@@ -1,6 +1,12 @@
-## Current map · 最新索引
+## After AgentMix · 本轮训练后
 
-**16,914 public record IDs** link the original archive to [Agent Replay](https://huggingface.co/datasets/gong0907/Qwen4-Agent-Replay), [GSM8K Decode Audit](https://huggingface.co/datasets/gong0907/Qwen4-GSM8K-Decode-Audit) and the [Review Ledger](https://huggingface.co/datasets/gong0907/StructTrace-Review-Ledger). Use the **current** configuration for new work. The default configuration preserves the 16,306-row historical snapshot for compatibility.
+[AgentMix](../agentmix/README.md) used every one of the 280 tool decisions and 22 Python answers identified below. The historical training count is now **7,827**. The original snapshot remains pinned. Build the updated index with [usage.py](../agentmix/usage.py).
+
+本轮使用全部 302 条候选，按原始 ID 去重后参与梯度更新的公开记录为 7,827 条。以下筛选记录、训练重叠标记和示例均描述本轮开始前的状态。
+
+## Previous map · 上一版索引
+
+**16,914 public record IDs** link the original archive to [Agent Replay](https://huggingface.co/datasets/gong0907/Qwen4-Agent-Replay), [GSM8K Decode Audit](https://huggingface.co/datasets/gong0907/Qwen4-GSM8K-Decode-Audit) and the [Review Ledger](https://huggingface.co/datasets/gong0907/StructTrace-Review-Ledger). Use the **current** configuration as the input to the AgentMix update. The default configuration preserves the 16,306-row historical snapshot for compatibility.
 
 ```python
 from datasets import load_dataset

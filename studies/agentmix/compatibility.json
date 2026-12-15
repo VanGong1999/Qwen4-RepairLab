@@ -1,0 +1,32 @@
+[
+  {
+    "record_id": "5e820bfb71e048ffa529c322b5dd93b2",
+    "min_cos": 0.9172433614730835,
+    "mean_cos": 0.9993827939033508,
+    "mean_abs": 0.020477863028645515,
+    "max_abs": 4.875,
+    "native_nll": 0.0023617709521204233,
+    "vendor_nll": 0.00236528436653316,
+    "argmax_agreement": 1.0
+  },
+  {
+    "record_id": "289fbf22d0f145889caf102dbd02562e",
+    "min_cos": 0.9321415424346924,
+    "mean_cos": 0.9996119737625122,
+    "mean_abs": 0.019057011231780052,
+    "max_abs": 4.15625,
+    "native_nll": 0.04473249241709709,
+    "vendor_nll": 0.043693907558918,
+    "argmax_agreement": 1.0
+  },
+  {
+    "record_id": "agentmix-filter-0",
+    "min_cos": 0.9520328044891357,
+    "mean_cos": 0.9995258450508118,
+    "mean_abs": 0.01999776065349579,
+    "max_abs": 5.0,
+    "native_nll": 6.6195393628731836e-06,
+    "vendor_nll": 6.421525540645234e-06,
+    "argmax_agreement": 1.0
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "history": 46143,
+  "public": 16914,
+  "previously_trained": 7525,
+  "agentmix_new": 302,
+  "historical_trained": 7827,
+  "public_not_trained": 9087,
+  "private_not_trained": 29229,
+  "diagnostic_coverage": {
+    "cmmlu": 4974,
+    "chinese": 5112,
+    "cross": 3364,
+    "controlled": 5871
+  },
+  "remaining_outside_these_diagnostics": 9908
+}

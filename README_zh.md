@@ -11,6 +11,8 @@
 
 [![同样 96 道题，CalcTrace 的整份 JSON 正确数从 10 增至 49，最终整数正确数从 84 降至 49。](assets/comparison_zh.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
+**[AgentMix · 80 道同题对照](studies/agentmix/README.md)** 严格匹配从 62 题增至 69 题。7 个新增命中都来自 Python，其中 4 个原本就算对了，只多了一层代码围栏。56 个工具调用输出逐 token 相同。
+
 **[工具任务回放](studies/episodes/README.md)** 在 989 个文件和数据库任务中，426 个达到参考状态，其中 411 个正常结束。获取 280 条原生工具动作候选，或查看 [16,914 个题号的用途与训练重叠](studies/coverage/usage-notes.md)。
 
 **[主干末层 LoRA](studies/backbone/README.md)** 已训练 40,960 个 K/V 参数，表格 JSON 可解析数从 58/64 增至 64/64，整题正确均为 4/64。另回放了 [775 条教师审核](https://huggingface.co/datasets/gong0907/StructTrace-Review-Ledger)，并用 [608 次旧数学记录](studies/gsm8k/README.md) 检查输出预算的影响。[查看最新数据用途](studies/coverage/usage-notes.md)。
@@ -78,6 +80,8 @@ python3 repairlab.py score examples/answer.jsonl --rows
 | 项目 | 内容 | 下载 |
 |---|---|---|
 | **RepairLab** | 96 题 × 8 次生成 · 103 条观察 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab) · [魔搭](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab) |
+| **[AgentMix LoRA](studies/agentmix/README.md)** | 末层 K/V · 160 条生成输出 | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-AgentMix-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-AgentMix-LoRA) |
+| **AgentMix 302** | 302 条训练 · 10 条验证 · 80 条测试 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-AgentMix-302) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-AgentMix-302) |
 | **[Agent Replay](studies/episodes/README.md)** | 989 tasks · 280 action targets | [HF](https://huggingface.co/datasets/gong0907/Qwen4-Agent-Replay) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Agent-Replay) |
 | **[LastBlock LoRA](studies/backbone/README.md)** | 40,960 attention parameters | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-LastBlock-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-LastBlock-LoRA) |
 | **[LastBlock States](studies/backbone/README.md)** | 101 train + 64 validation sequences | [HF](https://huggingface.co/datasets/gong0907/StructTrace-LastBlock-States) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-LastBlock-States) |
@@ -107,7 +111,7 @@ python3 tools/fetch.py bench calc plans
 python3 tools/fetch.py --verify bench calc plans
 ```
 
-下载器锁定 [11 个上游仓库的 133 个文件](data/artifacts.json)，按 Hugging Face 提交版本下载并逐文件核对 SHA-256。使用 `--all` 可下载全部约 2.23 GB 配套材料。当前仓库已附上逐题对照数据。[原版 BF16 基座](https://modelscope.cn/models/Qwen/Qwen4-35B-A3B)需另行获取。
+下载器锁定 [30 个上游仓库的 233 个文件](data/artifacts.json)，按 Hugging Face 提交版本下载并逐文件核对 SHA-256。使用 `--all` 可下载全部约 3.95 GB 配套材料。当前仓库已附上逐题对照数据。[原版 BF16 基座](https://modelscope.cn/models/Qwen/Qwen4-35B-A3B)需另行获取。
 
 ## 复现与贡献
 
@@ -119,6 +123,6 @@ python3 tools/fetch.py --verify bench calc plans
 | 在沐曦上部署 | [C550 实测与排障](docs/METAX.md) · [CPU 嵌入表实现](inference/bf16_cpu_ple.py) |
 | 补充最小复现案例 | [贡献指南](CONTRIBUTING.md) · [提交问题](https://github.com/VanGong1999/Qwen4-RepairLab/issues/new/choose) |
 
-模型实验在**单张沐曦曦云 C550 64 GB**、256 GiB 主机内存上完成，使用 CPU 权重卸载。四个适配器只修改输出投影。ToolTrace 暂无独立任务成功率评测。请保留测试集边界。
+模型实验在**单张沐曦曦云 C550 64 GB**、256 GiB 主机内存上完成，使用 CPU 权重卸载。早期适配器修改输出投影，LastBlock 和 AgentMix 训练末层注意力的 K/V 适配器。ToolTrace 暂无独立任务成功率评测。请保留测试集边界。
 
 本项目由 [VanGong1999](https://github.com/VanGong1999) 独立开展，与千问及沐曦官方无隶属关系。代码采用 [Apache-2.0](LICENSE)，数据遵循[单独条款](data/TERMS.md)。研究引用见 [CITATION.cff](CITATION.cff)。
