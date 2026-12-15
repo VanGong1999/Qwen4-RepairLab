@@ -886,5 +886,141 @@
         "bytes": 3835
       }
     }
+  },
+  "lastblock": {
+    "huggingface": "https://huggingface.co/gong0907/Qwen4-35B-A3B-LastBlock-LoRA",
+    "modelscope": "https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-LastBlock-LoRA",
+    "revision": "1fa8d7aa176ac23b93e9cae96c4272b062476483",
+    "type": "model",
+    "files": {
+      "metrics.json": {
+        "sha256": "e74dd647fa3ce318e7076f0ad99a04b0b3227d93ee6190b7d45211a29b9b6678",
+        "bytes": 7396
+      },
+      "adapter_model.safetensors": {
+        "sha256": "6ca8ed03a48ec21e586ea08d285f36d51cdd80e31c1c11e11f030ad2c98a2d48",
+        "bytes": 164456
+      },
+      "scored-backbone.json": {
+        "sha256": "afafd94bffbf997b04549247340f7c8ff94ad99f241630e6a8b1f63610922a5c",
+        "bytes": 55867
+      },
+      "weight-verification.json": {
+        "sha256": "08aaa592648f6c81ffbe1c0b38046f0044714cf7f7b6d14761df8af252917bf0",
+        "bytes": 426
+      },
+      "adapter_config.json": {
+        "sha256": "f56b32b7cb3c7990b123337188b4287a913504329425a5d00855e5ad1fd0503b",
+        "bytes": 376
+      },
+      "scored-base.json": {
+        "sha256": "bf66033554922707760a13fd9a98f5c0f4d2c599ce486691c02845682b364763",
+        "bytes": 57778
+      },
+      "reload.json": {
+        "sha256": "c29194f75dd7e7f9a0aa1e1e02a978cd2c93a2d1bdf850f5a07c1eb17597a4bb",
+        "bytes": 478
+      },
+      "typed-generation-summary.json": {
+        "sha256": "d42f7cb798494dae8f806c125d6685f0616356e5c8811aa1325b61c13ab36024",
+        "bytes": 607
+      },
+      "compatibility.json": {
+        "sha256": "54569dfb0887eda05a0ecd3a48cda2415fd66e89bc4bf2e441b28c5b1a6764ef",
+        "bytes": 919
+      }
+    }
+  },
+  "lastblock-states": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-LastBlock-States",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-LastBlock-States",
+    "revision": "1c2c77ee6b8f771afea0707d9ae48e64846ef6c1",
+    "type": "dataset",
+    "files": {
+      "states-5.tar.gz": {
+        "sha256": "09822ca64426beef8258309ed949d75a401e7600c9cf8ef5fcd666575b63cefd",
+        "bytes": 200240301
+      },
+      "states-7.tar.gz": {
+        "sha256": "7da426fd83b3ee76417c610e330a3dfdc51a908053d1512d4112efac9733cf96",
+        "bytes": 203452945
+      },
+      "states-3.tar.gz": {
+        "sha256": "94da4df7ca5818f2e8ded645cdffa4b294644b1cb252e4f4a5aa6a8c2d33999a",
+        "bytes": 214285500
+      },
+      "index.parquet": {
+        "sha256": "17c85cced8a70559f35eb8c1793e0db55f66d83892174e2762792a42e500bae2",
+        "bytes": 75452
+      },
+      "states-6.tar.gz": {
+        "sha256": "a4f130f7a02e4d452d63576c40edb0df82bc981640b2994927cb5787f8a57cc8",
+        "bytes": 202770237
+      },
+      "states-4.tar.gz": {
+        "sha256": "32b2de238602a172bf8b490535851d96aef21fb4b51b94f47afab196b7cdf8f0",
+        "bytes": 201095089
+      },
+      "states-0.tar.gz": {
+        "sha256": "7d4634d9e58a8fa85ea319efd5cdf8bdd050c50758c4e28d0a1fee2675330ec5",
+        "bytes": 196806480
+      },
+      "states-2.tar.gz": {
+        "sha256": "197b4a8c601488dfa69ec5b3faba8499dbeceece4ea2a689f041b8986662cffd",
+        "bytes": 203578673
+      },
+      "states-1.tar.gz": {
+        "sha256": "fad26cb585c5430ab3795b9f7202a8d22027fd3f03491a11027c3e193b97b67d",
+        "bytes": 205110199
+      }
+    }
+  },
+  "review-ledger": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/StructTrace-Review-Ledger",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/StructTrace-Review-Ledger",
+    "revision": "a43cd6ea7d06b37a32cfd77213aa786a8810faa6",
+    "type": "dataset",
+    "files": {
+      "review_index.parquet": {
+        "sha256": "daefb4c3b4131609d086088f1683684257a6ab554dcc35767b9998a30b46e559",
+        "bytes": 29047
+      },
+      "preference_candidates.parquet": {
+        "sha256": "a63d4fe6d6eb0267634b3909886832da1a62d1335a7d60a56121227d9f8d06a5",
+        "bytes": 81732
+      },
+      "originals.parquet": {
+        "sha256": "5c165868b4d68774b1adb04cc662d97a3895aca1d9b9353c60c4578283348bf1",
+        "bytes": 445362
+      }
+    }
+  },
+  "gsm8k-decode": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/Qwen4-GSM8K-Decode-Audit",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/Qwen4-GSM8K-Decode-Audit",
+    "revision": "59219a100eb2e20fa4a0a2240622dac9e7aae4a5",
+    "type": "dataset",
+    "files": {
+      "results.json": {
+        "sha256": "4bb636a23b259a2bc13692246e9cb04311b340005a89a8332b53b5d230db9f35",
+        "bytes": 3083
+      },
+      "heldout_test.parquet": {
+        "sha256": "793a0d164cde96462f3e93642f15df2175feea531ac616ca96e204bbbb2a345c",
+        "bytes": 47335
+      },
+      "source-proof.json": {
+        "sha256": "d846474829aa89a22426d58f2055d769e28089c5ecf523b97e7f65215d69d6ad",
+        "bytes": 462
+      },
+      "development.parquet": {
+        "sha256": "b7853cdc11f5cda2d538cc538844635c0213b51fceda58b0cd5a7cea92d4045b",
+        "bytes": 183550
+      },
+      "score.py": {
+        "sha256": "34d4bb6eab48e038d6f968696419a625e7e4cb560eb23b3862bb875d81293771",
+        "bytes": 1318
+      }
+    }
   }
 }

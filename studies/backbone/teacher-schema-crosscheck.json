@@ -1,0 +1,2713 @@
+{
+  "teacher_judgments": 385,
+  "overlap": [
+    {
+      "record_id": "00526c56296c47458b49210365c53883",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "00917d59a6a1478bae7639f1fef53f9e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "009c1210ce4d45acb171ba2bd5ba6ba6",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "00a5e23fa3c7438ea15c2759dd38d634",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "01c455849bb64dc08465165f0c1a0979",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "023f6d61f8934f1eb5a55b08faece737",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "02d5d00fae8b44b9841ad5269d02a852",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "02d720aa88e54975b56d35dc1fe2fe7c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "04252c1daacb45899f60723bd0d7414f",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "04301c4a646e423381dce1f54b180637",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "04fd907ef8e94be58a99d64fe8c2a601",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "05682e45297946eba56ffe730a1b83a1",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "05e8c56374f54a83abdd2c5203636be6",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "061f1cb49dcb40629b98ec13c92d86c2",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "064e172225f240ed80022d4f1219d1a6",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "06c740d4cdeb447198eacb11d4bd6dc5",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "072f8800e19e4fcb99ca77dc377bf146",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "0892849dcc4a469aa760761d319e1c12",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "0a96e80bf0d141c28550d3bd456a8aa7",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "0b934c2eb39648feba3f3834ba1af4c9",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "0b99d152d1b34eadae337596b0493d08",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "0c86a4e67495472c825d7d69038dd82b",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "0e05ba3350274995b011bf0f46166989",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "0e30e95ca8a74e3c8ed6671b91f33df7",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "0fdebf8698fe4eff9a918713a4717bbf",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "10a8e3315e8642138b936adbe3d1923d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "12aa2b158c504937bf95a15ecc3589fa",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "1309662429a94c74875061294523fde1",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "13b90ae71d634b1abbb7c726b64d0f1c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "13cc4a93b2dc4546bb8b51aff9f95db9",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "14813095a83c4ae3b224ba72b8e6b8da",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "14e3851a22514acaa1f1f0e5e1b3b2ea",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "157f19e1013d4140bc8a500f134b72e6",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "15b0143480a34a548c89ab3eeac0f7b7",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "15d689db14e448adab5735bc735ca294",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "164875d8f96b48d4845cb99408601150",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "16ef4dd26746486487960d6a82a80c55",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "17097b3414374790a05f0fb43c623329",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "17ae8041f8e849f9b29444b81256ea3e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "17f623260660425c828a480f107be42c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "18f319b0013146ba96e8e3bfe41d36a4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "1902a91676bd476ca8c2c6e966ecd417",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "190da6ad3b594b698ef3913cac81087f",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "191c637dd5b2491f985ca8b3e3406bd6",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "1a6eb6c907e445d890c5a71add299d57",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "1ca781fadd474db3838da5fc1bb829a2",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "1ca7f2a2dfb8432ba923674b802b99e7",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "1d4190ad5c40434daac428f6da64128c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "1d82163a86054fae84385c21106afd44",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "1d8cfd94a3e34f07bb485ed3fea81fe3",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "20bc67edd67c4f82b639476d75c102a3",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "20f50b5001b243e5818741d5d21dd48d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "224eb459cbfa4b19b6b6e2ddcca5b4bd",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "22598f9fed294b33bc2cef7edecb76d9",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "22a59fbee4094856a62731365bb72951",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "22bbff0833754d139de6b7ba53c6680d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "232e8f45cbc3423bb236174c01a40cd7",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "235a849b66ec47d19403ccb44131168c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "237503ac1fc74fb2a88926aec26e9c55",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "2503604151b442889f69d8076f6aa5f4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "251aa84622e64366b2998f06d7dca41e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "263cc40bcbbd42ecaa54220d630a3180",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "270b8c3336ec4559b59c2a1de2b3eacf",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "28d180f03ef143b6b9589713b4170539",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "290ebe84fccc4d2793497cbc6720cb9c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "29939ba4545643a29ef7e883d27e822d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "29b13a7e0f1d4160976f2314df22afb4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "2a00706843c04c3fbc2b56f568b851ac",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "2b3834b1e30d4825924405e951c97378",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "2b5f7dc520664faeae3e0a6c431595ef",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "2b6a2d357d6541cb874ff2470f468e7d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "2dc4e93513e64781841d910207ec9ef8",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "2ea58a857d8148f8bb7f4968ba67f234",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "2f407ff0c6a24f8c88b25effff2ec2e7",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "2f5b47203c27472281bf4df63b9e0665",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "2fb481a0de124216b455ba8e5e15887e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "30c755a73d5644a4bfab44d22c05957b",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "32c5b412b3334603a7c26b8b574dd136",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "32ef7979bf434fe79523d25109bf7a7e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "33407635954c4ea7ae772323adf31694",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "33a9f422558a455ab2d16d8284c59eae",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "348b3ce097bc4b4c86e0bb95225d8cdf",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "363acdf963a944dcb508613cf8d8b8a4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "36795de60e6946ab97cfe9ba2e2063af",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "36c9e7ebaf184cc2bf4a78d5e0df8790",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "36dc1f1f38f04ddbbee7d58b373c84df",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "3731d33651f9455487cd04db77a9ad08",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "39782e5dab5044b8acda01c56fe821e3",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "3ba3baabcb2a4257a264243af2a69b8f",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "3bb4e7fadeda45b9b4ef301dee9afcf4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "3bf4a032faea42219c89e7b22977023a",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "3c5b3db6821e4228ae4d919e64878569",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "3c705349f1eb432393cd0a30746a504c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "3d1d8f3c39c54c588652a98a966d23be",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "3d5d59e0bfcd437f83aafc00fa4d61f4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "3da47cead78249c982d04d107cf66e38",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "3e70297cd98f4029af5e66974c65bb5d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "3e7f5fbdaa5d47d699d31fce9ff668aa",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "408d1270b2b14b2bab203c563a4dcdc3",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "41ef50508c9043219c7c6e42926896ac",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "4362d85f3d634553ab057e52e54c6178",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "438520265bf74bcfaf69c06d99e4f1d1",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "43c6c22d96164ebc9d4e2f3b71cf42c7",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "43e6009b144d44b3bb8e05579f2f7e79",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "456301cf422b4a5aa50c949d5720f4de",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "45f54f78c1d5475fb3bc4897cef5cf8f",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "461d6d32a0504d0c86e002d8ef9b2022",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "46697a8090564cfdbd18ff3a99549fe0",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "475d2267ba6e4266b44c038fc2010e4a",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "47ebd3ade5924878b2aba4993bd9da6b",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "494e86e9097a4aa7b5c60d9a356637ea",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "49506b8c3ff34d83880a832bf17eaeea",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "49626a3fd2f940a4a0a9c0f359a13869",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "4c9094490a124b3d9f948f1577704698",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "4db87d9ae1cd40d8a8692b071097a57a",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "4ddb57b0056b40b6841ed841d1f8d128",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "4e76b4f32a9a4a73a1231d602c94bcd4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "4f4ac053363040b5b0e60e04c38bb2c1",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "4f9e44a31c574d2cb72ca39a500f3561",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "508222513c4048f58a7d2c21ca3a6706",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "50917b5f26404e9aacdc482fd347070f",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "515b4a516a37459e8ff228ee4e75d254",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "520776437ee74683aaf42a03182ab975",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "523150a45d174db39a240998774d438f",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "53582f71fb654192a62656a342e967a3",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "53d77fd5214d4cb3a474db5819a2a1cb",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "53ee6aa5ce1545d39f0f23b4d8045b7c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "53fdeba893444e71afce1fdfed9ade01",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "syntax",
+      "schema_details": [
+        "Expecting ',' delimiter"
+      ],
+      "contradiction": true
+    },
+    {
+      "record_id": "549f8eef28524ec6838d00719a1e1b55",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "54a8ded483ab4f5d9449a154c66fafef",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "56999e882f4048bd84688ac9d1995485",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "570793f9e70c4058b0c0cf0f517648d5",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "57b5505c1cf3480fbd67a3c07d21ff55",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "57bafacd5ee147318cac6802bfa10961",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "586e3103f4024379a1dad74a6ded4046",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "58c7648a963d42c3a0935183ceb3c255",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "598a97fc16fc4b0cad8a345c10dfbd31",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "59f872a99907400c8525be6234ded1d2",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "5ac121b35898498ab0c600e42fa36eb1",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "5b1cd9a1e14f43bdb1659eb75beb646b",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "5b4f2184b9e845ed85a06edc87a7eb38",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "5ba4f767d5614ec0aca6c59ea5c0a2e1",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "5bd6a2d9214047569f5e6bc376280b89",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "5bf1cc137bc547199fceac3fb0385080",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "5da78e657c654718874043a3b7766563",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "5dba664f54404ebe88ad6a7432502312",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "5e0cecc1b251455c91e60a9afda23b9a",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "5e2b3d211d7d4ba3a2238dfe5f146b55",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "5f0fb59a59fd4af5a0d27023acb4c29d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "5f35a3d7aa8a4c299e6d8d6eef50ea34",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "60205563050b4bd3bec89e06a94ba9ae",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "613ed3fc49254ee4a169f3648765a0a0",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "62ada415df3f44aca3545ad899f69a62",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "630e5dd9f67b4ebda5d26b56e29540d8",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "639aebf0af8b438da0b8471d28e70fef",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "63a0420cfa054751a12b10976a2faad5",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "641a06302d7e4ecdbf973a1658c1b313",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "645e7a12180b4b7db12b79d7f068d05c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "64778a616f0348a7b0129530a3c03811",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "64b176f934a34f3e95ea832a4865e57a",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "65c280b211ed4a79a2a9e1e2105418aa",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "65eb82cd84be4dc2872a73676aa13d5e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "66d00f83e9c34694a9c72ec585eac143",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "673d448c21f44774989bc2798c980647",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "683cae8471e942d9beac9f94e81b6511",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "6914d655a33b4361bce193a490991e67",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "6b2acf518f6e421ab8b09b38adb8ae42",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "6d3a2d15f5604c85a45848f91a59d1e0",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "6eb530069f2649afb43b38b9c6b44ac1",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "6ebaac2fcd634003a7f6d220746a23a4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "6effa59be73342989906662d8cfc0798",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "6f6bcffb289642138f120cd58cb8c50c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "6ff4bdf7c6ac426e9180107113df0221",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "6ffa80adb2614ee0815d40c0ec5939e5",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "703bc7bc38c2409b9418171bdae1528d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "72ed606b329c49d58e56333825b9bb3d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "75955627e6e94aa0938cdbfde5c32d75",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "75ceec5236414490b051fa777bca6ff6",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "7725e56654384c9db830c5d2cdca3bf2",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "77947c84c0fe4862af67962562f5597d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "7bb448212e1648259d64397016c08fed",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "7e6224e90ea44afb8b27d228f178cd60",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "7f2c9f956f8d4551a7c90513196d643d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "7f6c700911c141ad87ffd5687b3dc1ca",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8003a99a9076474184bd2f0c6a18f52d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "812e9b514ea14459a1911d1d86115c4c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "82f065f571944c03b4cfbb2ce3fbba28",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8411c9980c5243c9b6c65e14db92001e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8418dcd2c6aa4693a9784b8863a76a60",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "845a4e7c0d3249fc969fbd336edbaf38",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "84681fa9ba024ca19c0331ec0e757cdc",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8640efe1728d4b98b0441cbce174643e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "86c0ce7b0d964cff91538acf2c886b84",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "87396afd342d4d31a4edfcbd1924956d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "874b16929f1a4153905be58eb54a4847",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "89c84dcdb0a5417da8602ae59bd3c69c",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8a89d4d83a664bf4bc49df6c4db8096b",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8aa6e2fb017c4e43a8f432a03bae82ee",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8b767a8f4cb74f8b9ecfecccc457b626",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8baa067cd0894400903f2b040573c633",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8c221f54bdce4854b643a1a5fe473e9a",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8c3667ceb68d4b1cae408b99d572eb1f",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8d2ed7a4c6e24d5e9caa27edeb4fb2f1",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8d35307dc8034a6b903b0f749a45b4a7",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8d7adb2504c44256868464035de391a2",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8ebda7091f8a4578afdca6ab042ff7e0",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "8fe7106eb6eb4e67a4c19de13a00f855",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "9083cfbab4244ceb9f5dcf23e269378b",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "90f455225ea943689c8105cb49d7e26c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "9190cd8c618b49b5bd1507ab4df47f21",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "91d7dbd242c4471da503ba1e6127cfc3",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "926d3b0996214061883cf5c12f9c9974",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "93ebfa593c2a4353a2018bba4709b669",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "96c98e1955d24bc39d29e7d7181741dd",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "schema",
+      "schema_details": [
+        "additionalProperties",
+        "required"
+      ],
+      "contradiction": true
+    },
+    {
+      "record_id": "976c4e4de0af4513a4b2913db606dfe2",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "984f8db2c48c4006987f06c7e6005200",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "98bdfda8fd2b47ed8a15fb4b948a6dab",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "98ca03ccd70e4764a63f85612aff3cee",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "98f4b42665d94315a9b4783fee91d6d4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "9a63e1920915460380a07e048cf5de90",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "9b8a8667f189452cb822a5dd9229329e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "9ca13930e1d54d1ab30cb922d1fbb9a3",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "9d800dc219a842339358dec267902364",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "9e10bf23aaa341a59263076c038f0e85",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "9e5affc6b2ee41719bab362165ceded2",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "9e98d9b8c950440394f3f8be39e60f6a",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "9ee578aaf3a94558975aebe30da05d4a",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "9f570bb679964ab483ee0d41242a1796",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "9f807ccb3198468c94bee784e074e268",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a08496b085f84eb2b796f456db1483b2",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a17647ee917741749f47ab9c66a33013",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a1dabde4e2fa4b6a8d8a00340e4c46f4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a1f72f6a9abc4043b29bc1cc2eb5bb11",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a209b22b07414c028807d788daaac0e8",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a34357d6202847bd8439bf2c4f1043c5",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a400eba3dedb43939cf107578a2830d0",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a4412b1be8b04c6e9965a1782a963148",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a4693f5ef28a4151952762e71acc0e8a",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a4a78f3adb7247b2b6ba5b999d4baddd",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a5106dde95a0446ca6c46ca6ab683e3c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a5384be5ec2e4e5bb38fc08c58563862",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a56eceab8d564d499e95b0c903f7ed85",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a57a51c65adf45108190bb6ee133d466",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a5fed6dfc01c41e8bf45cd2b926957a9",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a6437bddc5ae47bdac8019f68adef092",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a7c56757e8994eb9a30c2f67187a433e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a7edd6cbc2f145e1a18d73ebc8e44f12",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a8587a58c53f43818e44155e27258994",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a907e2a474b14a6c85133bb178c205ec",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a9106eb00c0b49e290e73298445994f1",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a9847cfa86dc482ca88726c8eb6a4c3b",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "a99b8c3063574625a147545a6c139686",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "aa4b2a5866904916a162c43971c8ba66",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ab43b66c001e4a88bff3c30ed20a8a55",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "acab764edef74ea7a2a1056bb03bd760",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "add9f5eaa64649a0983be79a78e0be27",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ae496eadde024b46bc469814af4b2435",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "af167114360346398d6491ec1b442b77",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "af198063e0454d1aa82262fe9f6dde39",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "af271a3bbe904969bfd6c4ad65fb98d6",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "afe55266788943c0b52149b7b71f60c5",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "b02f45af51504d1a94cc9aeedbe6a1c3",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "b230e4ef1f8242018b8e7a68037ed9c0",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "b3385d72661f45dc983c643be5809761",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "b3a9dd2430d44055bde2a1f1d3d51510",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "b3b96c894d66418ca55258b647664fab",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "b4c49bafa0e542848bdae6644be46746",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "b6027855e6e54ff1984adbdbe8e48e01",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "b604e11454db4233b7f9d151df2c4c0a",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "b7c92db09d734c9489a276f8fa68bdb7",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "b80094c2cc704aec86e570a7a3ec2929",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "b8f4320d6f6e4748b5b8e548d74ea76e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "b930f498b66146af9f91e855de3e44eb",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ba31d37ca0514e13aed81c7562d1b339",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ba6d579e86e24847a1455ba49691c719",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "bb5ad45899f4497387afc4bdc4e6eae1",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "bb5f739ecaed4adf894054d9e750f3df",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "schema",
+      "schema_details": [
+        "additionalProperties",
+        "required"
+      ],
+      "contradiction": true
+    },
+    {
+      "record_id": "bb776df6d777423e808480fe31d63662",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "bcaa309ba69145098b199099209b6204",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "beac6551deca4877aa9e7cd692edb44d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "bec786b2e467495f837084f15012dfdc",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "bef00661989540f4a810d4e5dcce89de",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "bf8a658111dd458d81eaff5c32fd8e11",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "bffabea34617477b817064f6bc1ac755",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c0051659551340dbbe3c6b999d5f948d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c0eec328fca540db86ce31b99a1fa162",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c241cf856a7a4cad8e0b68aa9b66d1ed",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c2b0541e5ebe4ad1afce85321163baa7",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c34d1c3840314e22931a4424eecddef7",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c484c1e08a644c78a7444cebed204506",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c4d203f00ca545c78df88fdef40cf506",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c61c72e25fca43099ebdde2c8a9b74b3",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c6a2bcf7f3e2489cad43813b2b741a60",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c78cb30f93ee47ac87b0fd743f34c51b",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c7e7414e9c1442bda3288d722dece140",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c83559151352421d97780f416709dbd7",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c84a07a556dc474a9161d10bc0625f64",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c8cd159db8614e6f9c850f9c3688325e",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c901000b22154db0a2ad40c693224a7d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "c9ff4b6088f34367b7e52733ec4ec52b",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ca2e45335f01409584d57c4264164cbe",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "caed309fd0cd43b995b5592f700673f2",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "cb315e33227549e0bc7ae06cc474a085",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "pass",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "cb6a7a7f498547f983ecaf27d802810c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "cbf715e15e3e42d299c3f59b97cccc93",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "cc67b94a76cf43489c5ae78a208355c8",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "cc7f3185c03b4acdbc23b5e88af93d5b",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ccbff58eba8844d6904f7a149a8cf3c2",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "cd8d127e1f1e4cc1ae1a90aaa5b2680e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "cdff3d2774a040d8a77129642df23314",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "cf2eadc8651542e68cb2ce046611fc9e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "cfd2eac1b6e440b895cf1b28e99f845f",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "d07d032493f543cf8cffce4238e09287",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "d0dc8d4aed674f20a25c928fa0b3705c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "d10b3da0a68148ccac663bcf946b5f43",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "d13c3f5d7a2d41568f1ac44a8257d165",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "d3bd899b634c4c3790b20e41701bdde6",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "d4cda5c1e25e4a3d84ad8ce6ac30b4d6",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "d5dc2a0efb5448be8df91ca63616f256",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "d6c61405ec47439a9fc99d5f7b1a93ea",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "d71916cec5874866ab8eb2485311672c",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "d7df8184a7404620b08bf1d0c861a19e",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "d8faa9428bc145248ed54594bfa5b803",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "db7af52074a04659bb5d7f7506e58ba5",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "dc4a5457992d4178b992acae0973c595",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "dc6dbba9cf5d49d78a5c17cc3816983d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "dd1d4370d556478daa496115e85a128f",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "dd333c6cf32443a6969b6faabd8a187d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "dd8b425a5f8f4299b1b921e94c2e84df",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "de0e031737ab4d598601651a041f6906",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ded58c9d574a4184879b00c7483a5dc0",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "df17cf7589074c6c9c032959e0d537ad",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "dff79212c68e4cf799d2c449b0c2bef7",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e02e66d8e5514aeebba093c910881de9",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e13f72bd5a2c49ffaf15e5a2ea53b282",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e1635518db7e4d7a90e2c47099a4164d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e173ad78387742609296ec181781e726",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e28edbd42c80476d9858756ec5a81ed5",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e43fe3d1a1d54ef5a9ad83c4efe9fd5a",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e49770c46639467daa89445eb864e1b6",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e57537c59a654efa848e29f6b9c5f2db",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e5974cf9374944bfbf6436a4b999245e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e5ca7a7ae6e7411f82b442223d267590",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e5cf04cb4e584797b9e83b6bcec2e9a1",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e64665cbd80e4c08b734ce8957745d6b",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e6d04ffbf4bd4ca7a20c21cf1917fbda",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e7bfdd6049be45aebbbc002755c89071",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e8357632d0b04144b0488cbde59de646",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "e934b39ba735465fa201496d05b828f9",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "eb81badfb917477c9f01095a54d5d025",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ec45f003432444aea47d789819b6a937",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ecd5c5105bfd40d6a657d34a1e65e15d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ecda117f9a524c148aab88f16cce2131",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ecf45994cc30437eadc1c209db52db62",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ed946b94b84a4ee79b64e2285c00f619",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ef55fd59b4c34dceb694c25fcfb52c3f",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ef67fb72f200463f8cc8489d486a0d8e",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f00f7b6d96bc46deb1ac99f0b89414e8",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f0220611c1e5497eb49ae80e13d84035",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f084af5907aa4571a34f0fd7f8ff80b4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f18f5343eaf1439b8fe470c53571e603",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f1a6827381084cc89280a185001be527",
+      "teacher_status": "teacher_agreed_correction_candidate",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f1c67ab8ee864ee0892023a167f803e4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f201dbd3e8e0482a8e11c73b3bf988b5",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f21ce81b2737488ca9c1e8ed5555ea3b",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f2299c4fd9734af78115adcaf6150863",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f2ec9aa739ba44548d9f2f04c10c9f4d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f31f9f7be3aa493093153e4fb8b128ad",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f356228b0a254ff48713f44654b5e476",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f495de0bee4b4f6485ad7c43ebe24851",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f52ba93f66cd4f20b9325d075aa924a4",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f53e26c319f743c6b72e22306ae7594f",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f565242032c644dba2f1eade1928caa7",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f65d6ebcef65476696eceff0eb26de21",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f6da14e803e649ba91208052d1187142",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f9403c3b566d466f91927eba38918952",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f949b080e76d45168ab931dbf1711a65",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "f951b94ca3364479a955901e70bf8a02",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "fabb1e586db74339bd4503ea2e2e69ce",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "fc656893f1e04ecba1e26d75ecdbc7a3",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "fcb8ba5458874645a124869a523d56a8",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "fd1f287fb2fb48a5b185d9b086c2f314",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "fe6aa4c9b24e4b2c8bc0ecc8bb5ebc81",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ff0f450b45ec4ec880b4e34e1dc3a73d",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    },
+    {
+      "record_id": "ff927b3043d84134985f4f8030553b81",
+      "teacher_status": "teacher_context_agreement_original",
+      "schema_outcome": "outside",
+      "schema_details": [],
+      "contradiction": false
+    }
+  ],
+  "original_agreement_with_structural_failure": [
+    "53fdeba893444e71afce1fdfed9ade01",
+    "96c98e1955d24bc39d29e7d7181741dd",
+    "bb5f739ecaed4adf894054d9e750f3df"
+  ]
+}

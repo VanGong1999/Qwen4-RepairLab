@@ -1,0 +1,38 @@
+{
+  "base": {
+    "tables": {
+      "n": 64,
+      "strict": 4,
+      "extracted": 4,
+      "fence_tolerant": 4,
+      "valid": 58,
+      "length": 0
+    },
+    "math": {
+      "n": 32,
+      "strict": 0,
+      "extracted": 23,
+      "fence_tolerant": 0,
+      "valid": 3,
+      "length": 2
+    }
+  },
+  "backbone": {
+    "tables": {
+      "n": 64,
+      "strict": 4,
+      "extracted": 4,
+      "fence_tolerant": 4,
+      "valid": 64,
+      "length": 0
+    },
+    "math": {
+      "n": 32,
+      "strict": 0,
+      "extracted": 22,
+      "fence_tolerant": 0,
+      "valid": 7,
+      "length": 0
+    }
+  }
+}

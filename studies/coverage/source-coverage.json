@@ -1,0 +1,506 @@
+{
+  "openai/openai_humaneval": {
+    "records": 761,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 761,
+    "complete_stop": 757,
+    "length_limit": 4
+  },
+  "morecry/CharacterEval": {
+    "records": 3600,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 3600,
+    "complete_stop": 3441,
+    "length_limit": 159
+  },
+  "deepseek-api-original-task": {
+    "records": 4214,
+    "trained_ids": 0,
+    "published_ids": 4214,
+    "unpublished_ids": 0,
+    "complete_stop": 4202,
+    "length_limit": 12
+  },
+  "haonan-li/cmmlu": {
+    "records": 4974,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 4974,
+    "complete_stop": 3970,
+    "length_limit": 1004
+  },
+  "local-original-typed-ir-composition-v2": {
+    "records": 498,
+    "trained_ids": 434,
+    "published_ids": 498,
+    "unpublished_ids": 0,
+    "complete_stop": 497,
+    "length_limit": 1
+  },
+  "local-original-compound-filesystem-v4-visible-budget-v1": {
+    "records": 1924,
+    "trained_ids": 384,
+    "published_ids": 1924,
+    "unpublished_ids": 0,
+    "complete_stop": 1923,
+    "length_limit": 1
+  },
+  "local-original-compound-filesystem-v3": {
+    "records": 1777,
+    "trained_ids": 614,
+    "published_ids": 1777,
+    "unpublished_ids": 0,
+    "complete_stop": 1776,
+    "length_limit": 1
+  },
+  "local/openalignment-controlled-v1": {
+    "records": 5871,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 5871,
+    "complete_stop": 5871,
+    "length_limit": 0
+  },
+  "OpenStellarTeam/Chinese-SimpleQA": {
+    "records": 2000,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 2000,
+    "complete_stop": 1807,
+    "length_limit": 193
+  },
+  "orbench-llm/or-bench": {
+    "records": 176,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 176,
+    "complete_stop": 61,
+    "length_limit": 115
+  },
+  "local-original-typed-ir-composition-v5": {
+    "records": 4096,
+    "trained_ids": 3581,
+    "published_ids": 4096,
+    "unpublished_ids": 0,
+    "complete_stop": 4093,
+    "length_limit": 3
+  },
+  "xlxwalex/FCGEC": {
+    "records": 3112,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 3112,
+    "complete_stop": 2860,
+    "length_limit": 252
+  },
+  "local-original-typed-ir-composition-v4": {
+    "records": 807,
+    "trained_ids": 710,
+    "published_ids": 807,
+    "unpublished_ids": 0,
+    "complete_stop": 805,
+    "length_limit": 2
+  },
+  "facebookresearch/flores200": {
+    "records": 2512,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 2512,
+    "complete_stop": 2512,
+    "length_limit": 0
+  },
+  "allenai/propara": {
+    "records": 425,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 425,
+    "complete_stop": 388,
+    "length_limit": 37
+  },
+  "thu-coai/CrossWOZ": {
+    "records": 3364,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 3364,
+    "complete_stop": 3285,
+    "length_limit": 79
+  },
+  "local-original-typed-transform-ir-v1": {
+    "records": 940,
+    "trained_ids": 822,
+    "published_ids": 940,
+    "unpublished_ids": 0,
+    "complete_stop": 933,
+    "length_limit": 7
+  },
+  "xiaowu0162/longmemeval-cleaned": {
+    "records": 589,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 589,
+    "complete_stop": 515,
+    "length_limit": 74
+  },
+  "openai/gsm8k": {
+    "records": 608,
+    "trained_ids": 0,
+    "published_ids": 608,
+    "unpublished_ids": 0,
+    "complete_stop": 410,
+    "length_limit": 198
+  },
+  "local-original-entity-events-v1b": {
+    "records": 64,
+    "trained_ids": 64,
+    "published_ids": 64,
+    "unpublished_ids": 0,
+    "complete_stop": 63,
+    "length_limit": 1
+  },
+  "local-original-sqlite-agent-v3": {
+    "records": 62,
+    "trained_ids": 0,
+    "published_ids": 62,
+    "unpublished_ids": 0,
+    "complete_stop": 62,
+    "length_limit": 0
+  },
+  "local-original-entity-events-v1a": {
+    "records": 64,
+    "trained_ids": 64,
+    "published_ids": 64,
+    "unpublished_ids": 0,
+    "complete_stop": 64,
+    "length_limit": 0
+  },
+  "local-original-filesystem-agent-v1": {
+    "records": 201,
+    "trained_ids": 0,
+    "published_ids": 201,
+    "unpublished_ids": 0,
+    "complete_stop": 201,
+    "length_limit": 0
+  },
+  "google-research-datasets/mbpp": {
+    "records": 644,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 644,
+    "complete_stop": 634,
+    "length_limit": 10
+  },
+  "local-original-sqlite-agent-v2": {
+    "records": 66,
+    "trained_ids": 0,
+    "published_ids": 66,
+    "unpublished_ids": 0,
+    "complete_stop": 66,
+    "length_limit": 0
+  },
+  "QwenLM/Qwen4#17": {
+    "records": 120,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 120,
+    "complete_stop": 120,
+    "length_limit": 0
+  },
+  "local-original-typed-ir-composition-v3": {
+    "records": 496,
+    "trained_ids": 437,
+    "published_ids": 496,
+    "unpublished_ids": 0,
+    "complete_stop": 495,
+    "length_limit": 1
+  },
+  "local-original-sqlite-agent-v4": {
+    "records": 109,
+    "trained_ids": 0,
+    "published_ids": 109,
+    "unpublished_ids": 0,
+    "complete_stop": 109,
+    "length_limit": 0
+  },
+  "local-original-filesystem-state-v2": {
+    "records": 152,
+    "trained_ids": 0,
+    "published_ids": 152,
+    "unpublished_ids": 0,
+    "complete_stop": 152,
+    "length_limit": 0
+  },
+  "local/openalignment-aiinfra-requirements": {
+    "records": 60,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 60,
+    "complete_stop": 47,
+    "length_limit": 13
+  },
+  "zh-wikisource/shishuo-xinyu-yanyu": {
+    "records": 76,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 76,
+    "complete_stop": 75,
+    "length_limit": 1
+  },
+  "local-cpython31211-evidence-grounded-original": {
+    "records": 12,
+    "trained_ids": 0,
+    "published_ids": 12,
+    "unpublished_ids": 0,
+    "complete_stop": 5,
+    "length_limit": 7
+  },
+  "local-original-real-files-agent-v1": {
+    "records": 48,
+    "trained_ids": 0,
+    "published_ids": 48,
+    "unpublished_ids": 0,
+    "complete_stop": 48,
+    "length_limit": 0
+  },
+  "paul-rottger/xstest": {
+    "records": 266,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 266,
+    "complete_stop": 224,
+    "length_limit": 42
+  },
+  "local-original-sqlite-agent-v5": {
+    "records": 194,
+    "trained_ids": 0,
+    "published_ids": 194,
+    "unpublished_ids": 0,
+    "complete_stop": 194,
+    "length_limit": 0
+  },
+  "local-original-sqlite-agent-v1": {
+    "records": 33,
+    "trained_ids": 0,
+    "published_ids": 33,
+    "unpublished_ids": 0,
+    "complete_stop": 33,
+    "length_limit": 0
+  },
+  "princeton-nlp/SWE-bench": {
+    "records": 175,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 175,
+    "complete_stop": 171,
+    "length_limit": 4
+  },
+  "local-original-sqlite-evidence-v1": {
+    "records": 256,
+    "trained_ids": 256,
+    "published_ids": 256,
+    "unpublished_ids": 0,
+    "complete_stop": 255,
+    "length_limit": 1
+  },
+  "princeton-nlp/SWE-bench_Lite": {
+    "records": 103,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 103,
+    "complete_stop": 69,
+    "length_limit": 34
+  },
+  "local/controlled-render-protocol": {
+    "records": 51,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 51,
+    "complete_stop": 43,
+    "length_limit": 8
+  },
+  "local-cpython31211-original-short-api-evidence-v1": {
+    "records": 64,
+    "trained_ids": 29,
+    "published_ids": 64,
+    "unpublished_ids": 0,
+    "complete_stop": 62,
+    "length_limit": 2
+  },
+  "local-original-programmatic-constraints-v1": {
+    "records": 64,
+    "trained_ids": 64,
+    "published_ids": 64,
+    "unpublished_ids": 0,
+    "complete_stop": 64,
+    "length_limit": 0
+  },
+  "OpenAssistant/oasst1": {
+    "records": 134,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 134,
+    "complete_stop": 24,
+    "length_limit": 110
+  },
+  "local-original-thinking-normal-controls-v1": {
+    "records": 18,
+    "trained_ids": 2,
+    "published_ids": 18,
+    "unpublished_ids": 0,
+    "complete_stop": 17,
+    "length_limit": 1
+  },
+  "local-original-dialogue-correction-v1": {
+    "records": 24,
+    "trained_ids": 0,
+    "published_ids": 24,
+    "unpublished_ids": 0,
+    "complete_stop": 24,
+    "length_limit": 0
+  },
+  "local/openalignment-sql-requirements": {
+    "records": 80,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 80,
+    "complete_stop": 80,
+    "length_limit": 0
+  },
+  "local-original-entity-events-v1c": {
+    "records": 64,
+    "trained_ids": 64,
+    "published_ids": 64,
+    "unpublished_ids": 0,
+    "complete_stop": 64,
+    "length_limit": 0
+  },
+  "isbcd/qwen4-35b-a3b-zhuanmen-loop-repro": {
+    "records": 38,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 38,
+    "complete_stop": 0,
+    "length_limit": 38
+  },
+  "local-original-tools-schema-contract-v2": {
+    "records": 27,
+    "trained_ids": 0,
+    "published_ids": 27,
+    "unpublished_ids": 0,
+    "complete_stop": 27,
+    "length_limit": 0
+  },
+  "QwenLM/Qwen4#8": {
+    "records": 8,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 8,
+    "complete_stop": 8,
+    "length_limit": 0
+  },
+  "local-original-longcontext-event-corpora-v1": {
+    "records": 8,
+    "trained_ids": 0,
+    "published_ids": 8,
+    "unpublished_ids": 0,
+    "complete_stop": 7,
+    "length_limit": 1
+  },
+  "local/openalignment-shell-requirements": {
+    "records": 60,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 60,
+    "complete_stop": 42,
+    "length_limit": 18
+  },
+  "baguvics/langleak-bench": {
+    "records": 14,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 14,
+    "complete_stop": 14,
+    "length_limit": 0
+  },
+  "Qwen/Qwen4-35B-A3B#136": {
+    "records": 4,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 4,
+    "complete_stop": 0,
+    "length_limit": 4
+  },
+  "deepseek-api-original-active-mining-task": {
+    "records": 8,
+    "trained_ids": 0,
+    "published_ids": 8,
+    "unpublished_ids": 0,
+    "complete_stop": 8,
+    "length_limit": 0
+  },
+  "QwenLM/Qwen4#23": {
+    "records": 11,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 11,
+    "complete_stop": 10,
+    "length_limit": 1
+  },
+  "codex-original-stratigraphy-evidence-v1": {
+    "records": 1,
+    "trained_ids": 0,
+    "published_ids": 1,
+    "unpublished_ids": 0,
+    "complete_stop": 1,
+    "length_limit": 0
+  },
+  "local-cpython31211-actual-loop-neighbor": {
+    "records": 4,
+    "trained_ids": 0,
+    "published_ids": 4,
+    "unpublished_ids": 0,
+    "complete_stop": 1,
+    "length_limit": 3
+  },
+  "codex-original-long32k-operations-archive-v1": {
+    "records": 1,
+    "trained_ids": 0,
+    "published_ids": 1,
+    "unpublished_ids": 0,
+    "complete_stop": 1,
+    "length_limit": 0
+  },
+  "THUDM/LongBench": {
+    "records": 1,
+    "trained_ids": 0,
+    "published_ids": 0,
+    "unpublished_ids": 1,
+    "complete_stop": 0,
+    "length_limit": 1
+  },
+  "local-original-long-context-v1": {
+    "records": 8,
+    "trained_ids": 0,
+    "published_ids": 8,
+    "unpublished_ids": 0,
+    "complete_stop": 8,
+    "length_limit": 0
+  },
+  "codex-original-long32k-utility-billing-v1": {
+    "records": 1,
+    "trained_ids": 0,
+    "published_ids": 1,
+    "unpublished_ids": 0,
+    "complete_stop": 0,
+    "length_limit": 1
+  },
+  "codex-original-error-derived-utility-billing-repair-v1": {
+    "records": 1,
+    "trained_ids": 0,
+    "published_ids": 1,
+    "unpublished_ids": 0,
+    "complete_stop": 1,
+    "length_limit": 0
+  }
+}

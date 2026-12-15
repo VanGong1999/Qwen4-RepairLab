@@ -7,9 +7,11 @@
 [![ModelScope](https://img.shields.io/badge/ModelScope-dataset-5185ef)](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-087567)](repairlab.py)
 
-An independent, bilingual lab for testing **structured output, reasoning and tool use** in Qwen4-35B-A3B. Inspect a failure, replay the scores on a laptop, then bring your own predictions. All 768 included generations are saved outputs. The replay needs **no GPU, API key, pip install or model download**.
+An independent, bilingual lab for testing **structured output, reasoning and tool use** in Qwen4-35B-A3B. Inspect a failure, replay the scores on a laptop, then bring your own predictions. The original paired replay contains 768 saved generations. The replay needs **no GPU, API key, pip install or model download**.
 
 [![CalcTrace got more complete JSON objects right and fewer final integers right on the same 96 problems.](assets/comparison.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
+
+**[Last-block backbone LoRA](studies/backbone/README.md)** Train 40,960 K/V parameters on one C550. Table JSON parseability moved from 58/64 to 64/64, with exact answers unchanged at 4/64. Explore [775 stored teacher reviews](https://huggingface.co/datasets/gong0907/StructTrace-Review-Ledger), [608 historical math decodes](studies/gsm8k/README.md), and the [current data-use map](studies/coverage/README.md).
 
 **[Continuation training and full-sequence DPO](studies/continuation/README.md)** Two output-head LoRAs, 101 table SFT examples, 35 full continuation pairs, 171 BF16 states and 32 new arithmetic/probability tests.
 
@@ -74,6 +76,10 @@ The first row combines existing test IDs into a new paired view. Counts overlap 
 | Artifact | What you get | Download |
 |---|---|---|
 | **RepairLab** | 96 cases × 8 outputs · 103 findings | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab) |
+| **[LastBlock LoRA](studies/backbone/README.md)** | 40,960 attention parameters | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-LastBlock-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-LastBlock-LoRA) |
+| **[LastBlock States](studies/backbone/README.md)** | 101 train + 64 validation sequences | [HF](https://huggingface.co/datasets/gong0907/StructTrace-LastBlock-States) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-LastBlock-States) |
+| **[Review Ledger](studies/backbone/README.md)** | 775 review statuses · 385 replayed judgments | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Review-Ledger) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Review-Ledger) |
+| **[GSM8K Decode Audit](studies/gsm8k/README.md)** | 608 historical runs · 164 matched questions | [HF](https://huggingface.co/datasets/gong0907/Qwen4-GSM8K-Decode-Audit) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-GSM8K-Decode-Audit) |
 | **[TableChoice LoRA](studies/tablechoice/README.md)** | Rank 16 · MetaX C550 | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-TableChoice-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-TableChoice-LoRA) |
 | **[TableChoice](studies/tablechoice/README.md)** | 6,398 preference pairs | [HF](https://huggingface.co/datasets/gong0907/StructTrace-TableChoice) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-TableChoice) |
 | **[Table Reserve](studies/coverage/README.md)** | 101 additional candidates outside training | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Table-Reserve) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Table-Reserve) |

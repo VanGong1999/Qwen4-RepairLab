@@ -1,0 +1,33 @@
+{
+  "canonical_terminals": 46143,
+  "original_public_archive": 16306,
+  "new_gsm_evaluation_records": 608,
+  "current_public_terminal_ids": 16914,
+  "raw_terminal_ids_with_gradient_updates": 7525,
+  "training_union_including_3072_synthetic_ids": 10597,
+  "original_archive_current_use": {
+    "tool_screen": 3595,
+    "trained_id": 7525,
+    "schema_screen": 4222,
+    "validation": 816,
+    "unassigned": 148
+  },
+  "unpublished_terminal_records": 29229,
+  "unregistered_ids_not_counted_as_canonical": 7228,
+  "teacher_review": {
+    "total_instruction_records": 4222,
+    "stored_reviews": 775,
+    "original_agreement": 365,
+    "correction_candidates": 20,
+    "needs_review": 390,
+    "no_stored_review": 3447,
+    "teacher_approved_originals_with_structural_failure": 3
+  },
+  "tool_screen": {
+    "outside_training": 3595,
+    "parseable_rows": 2661,
+    "calls": 6601,
+    "task_success_not_established": true
+  },
+  "scope": "46,143 canonical historical collection records; later adapter evaluations and program-only synthetic inputs are excluded from this terminal denominator."
+}

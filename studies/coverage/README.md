@@ -55,3 +55,30 @@ A follow-up on the original 284 unassigned IDs found 167 historical programmatic
 This leaves 73 historical failures and 44 pending labels among the original 284. A missing training assignment does not identify its cause. The available records document the selection rules and family membership, without a definitive historical exclusion reason for each row.
 
 补充集的 101 条样本与原 5,879 条表格训练提示和 816 条验证提示逐一核对，没有完全相同的输入。题族早已出现，不能用于证明新题族泛化。按历史检查强度区分样本，保留原题号，也保留未分配时的状态。其余失败或待处理数据需要独立参考答案或复核。
+
+## Current use after the last-block study · 末层训练后的最新用途
+
+[current-usage.json](current-usage.json) tracks the canonical 46,143 historical terminal records, excluding later adapter evaluations and program-only synthetic inputs. Of those historical records, 16,914 are now public after the GSM8K source-license review. 29,229 remain unpublished pending source-specific review. Their old flags describe project approval at the time and should not be treated as blanket statements about upstream licenses.
+
+| Original Response Atlas use | Current IDs |
+|---|---:|
+| Gradient-updated historical IDs | 7,525 |
+| Original table validation | 816 |
+| Instruction/schema research | 4,222 |
+| Tool-call research outside training | 3,595 |
+| Still unassigned | 148 |
+| Original archive total | 16,306 |
+
+The new last-block adapter reuses the 101 Table Reserve IDs, so it does not increase the training union. The cumulative training union remains 10,597 after including the 3,072 program-generated calculation IDs outside the historical terminal archive. Original table-family validation and held-out benchmark uses remain separate.
+
+还有 3,447 条指令记录没有保存的教师审核结果，390 条仍需审核。已回放 365 条认可原回答和 20 条修正候选，其中 3 条认可原回答同时未通过结构要求。3,595 条工具记录的参数检查不能替代任务执行验证。7228 个额外 trace ID 尚待注册核对，未加入 46,143 的正式终态分母。分来源覆盖见 [source-coverage.json](source-coverage.json)。
+
+## Useful next work · 后续有价值的工作
+
+- Check teacher candidates against instruction constraints and independent references, retaining disagreement cases.
+- Reconstruct filesystem and database episode outcomes before admitting more tool actions as correct supervision.
+- Review upstream licenses source by source. Preserve the project evaluation roles when publishing additional observations.
+- Evaluate longer-context and broader general-capability regressions for the last-block adapter. The present training contexts are short.
+- Select a fresh, untouched assessment before promoting a model as a reasoning improvement. Repeated use of a validation set limits that claim.
+
+上述事项仍未完成，不以“已经发布一个视图”代替训练、任务验证或完整研究目标完成。

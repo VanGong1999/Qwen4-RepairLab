@@ -1,0 +1,13 @@
+{
+  "base_model_name_or_path": "Qwen/Qwen4-35B-A3B",
+  "revision": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+  "peft_type": "LORA",
+  "task_type": "CAUSAL_LM",
+  "inference_mode": true,
+  "r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.0,
+  "bias": "none",
+  "target_modules": "model\\.language_model\\.layers\\.39\\.self_attn\\.(k_proj|v_proj)",
+  "fan_in_fan_out": false
+}
