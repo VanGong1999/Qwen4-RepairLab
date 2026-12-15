@@ -1,0 +1,295 @@
+{
+  "archive": {
+    "outside": 3211,
+    "inside": 752,
+    "long": 197,
+    "short": 59,
+    "redacted": 3
+  },
+  "teacher_agreed_originals": {
+    "outside": 298,
+    "long": 15,
+    "inside": 47,
+    "short": 5
+  },
+  "corrections": [
+    {
+      "record_id": "15b0143480a34a548c89ab3eeac0f7b7",
+      "limits": [
+        140,
+        240
+      ],
+      "before": 141,
+      "after": 150,
+      "screen": "inside",
+      "wording": "explicit",
+      "requested": [
+        140,
+        240
+      ],
+      "manual_range_comparison": "inside"
+    },
+    {
+      "record_id": "1ca7f2a2dfb8432ba923674b802b99e7",
+      "limits": null,
+      "before": 1635,
+      "after": 1630,
+      "screen": "outside",
+      "wording": "approximate",
+      "requested": [
+        900,
+        1300
+      ],
+      "manual_range_comparison": "long"
+    },
+    {
+      "record_id": "263cc40bcbbd42ecaa54220d630a3180",
+      "limits": null,
+      "before": 1150,
+      "after": 1135,
+      "screen": "outside",
+      "wording": "approximate",
+      "requested": [
+        500,
+        700
+      ],
+      "manual_range_comparison": "long"
+    },
+    {
+      "record_id": "2f407ff0c6a24f8c88b25effff2ec2e7",
+      "limits": null,
+      "before": 944,
+      "after": 944,
+      "screen": "outside",
+      "wording": "approximate",
+      "requested": [
+        550,
+        550
+      ],
+      "manual_range_comparison": "long"
+    },
+    {
+      "record_id": "46697a8090564cfdbd18ff3a99549fe0",
+      "limits": [
+        180,
+        320
+      ],
+      "before": 168,
+      "after": 167,
+      "screen": "short",
+      "wording": "explicit",
+      "requested": [
+        180,
+        320
+      ],
+      "manual_range_comparison": "short"
+    },
+    {
+      "record_id": "47ebd3ade5924878b2aba4993bd9da6b",
+      "limits": [
+        260,
+        420
+      ],
+      "before": 339,
+      "after": 344,
+      "screen": "inside",
+      "wording": "explicit",
+      "requested": [
+        260,
+        420
+      ],
+      "manual_range_comparison": "inside"
+    },
+    {
+      "record_id": "57b5505c1cf3480fbd67a3c07d21ff55",
+      "limits": null,
+      "before": 224,
+      "after": 220,
+      "screen": "outside",
+      "wording": "characters",
+      "requested": [
+        20,
+        240
+      ],
+      "manual_range_comparison": "inside"
+    },
+    {
+      "record_id": "5ac121b35898498ab0c600e42fa36eb1",
+      "limits": null,
+      "before": 735,
+      "after": 715,
+      "screen": "outside",
+      "wording": "plain_zi",
+      "requested": [
+        350,
+        600
+      ],
+      "manual_range_comparison": "long"
+    },
+    {
+      "record_id": "5da78e657c654718874043a3b7766563",
+      "limits": null,
+      "before": 397,
+      "after": 388,
+      "screen": "outside",
+      "wording": "approximate",
+      "requested": [
+        200,
+        300
+      ],
+      "manual_range_comparison": "long"
+    },
+    {
+      "record_id": "6effa59be73342989906662d8cfc0798",
+      "limits": [
+        250,
+        400
+      ],
+      "before": 264,
+      "after": 264,
+      "screen": "inside",
+      "wording": "explicit",
+      "requested": [
+        250,
+        400
+      ],
+      "manual_range_comparison": "inside"
+    },
+    {
+      "record_id": "86c0ce7b0d964cff91538acf2c886b84",
+      "limits": null,
+      "before": 576,
+      "after": 577,
+      "screen": "outside",
+      "wording": "approximate",
+      "requested": [
+        350,
+        550
+      ],
+      "manual_range_comparison": "long"
+    },
+    {
+      "record_id": "89c84dcdb0a5417da8602ae59bd3c69c",
+      "limits": null,
+      "before": 197,
+      "after": 192,
+      "screen": "outside",
+      "wording": "plain_zi",
+      "requested": [
+        100,
+        180
+      ],
+      "manual_range_comparison": "long"
+    },
+    {
+      "record_id": "91d7dbd242c4471da503ba1e6127cfc3",
+      "limits": null,
+      "before": 410,
+      "after": 407,
+      "screen": "outside",
+      "wording": "approximate",
+      "requested": [
+        350,
+        500
+      ],
+      "manual_range_comparison": "inside"
+    },
+    {
+      "record_id": "a56eceab8d564d499e95b0c903f7ed85",
+      "limits": null,
+      "before": 461,
+      "after": 459,
+      "screen": "outside",
+      "wording": "explicit",
+      "requested": [
+        400,
+        550
+      ],
+      "manual_range_comparison": "inside"
+    },
+    {
+      "record_id": "a8587a58c53f43818e44155e27258994",
+      "limits": [
+        230,
+        400
+      ],
+      "before": 248,
+      "after": 255,
+      "screen": "inside",
+      "wording": "explicit",
+      "requested": [
+        230,
+        400
+      ],
+      "manual_range_comparison": "inside"
+    },
+    {
+      "record_id": "ba31d37ca0514e13aed81c7562d1b339",
+      "limits": [
+        200,
+        360
+      ],
+      "before": 270,
+      "after": 270,
+      "screen": "inside",
+      "wording": "explicit",
+      "requested": [
+        200,
+        360
+      ],
+      "manual_range_comparison": "inside"
+    },
+    {
+      "record_id": "c8cd159db8614e6f9c850f9c3688325e",
+      "limits": null,
+      "before": 744,
+      "after": 740,
+      "screen": "outside",
+      "wording": "approximate",
+      "requested": [
+        550,
+        700
+      ],
+      "manual_range_comparison": "long"
+    },
+    {
+      "record_id": "d7df8184a7404620b08bf1d0c861a19e",
+      "limits": null,
+      "before": 1357,
+      "after": 1347,
+      "screen": "outside",
+      "wording": "approximate",
+      "requested": [
+        600,
+        1000
+      ],
+      "manual_range_comparison": "long"
+    },
+    {
+      "record_id": "f18f5343eaf1439b8fe470c53571e603",
+      "limits": null,
+      "before": 211,
+      "after": 202,
+      "screen": "outside",
+      "wording": "plain_zi",
+      "requested": [
+        100,
+        180
+      ],
+      "manual_range_comparison": "long"
+    },
+    {
+      "record_id": "f1a6827381084cc89280a185001be527",
+      "limits": null,
+      "before": 214,
+      "after": 215,
+      "screen": "outside",
+      "wording": "plain_zi",
+      "requested": [
+        120,
+        220
+      ],
+      "manual_range_comparison": "inside"
+    }
+  ]
+}

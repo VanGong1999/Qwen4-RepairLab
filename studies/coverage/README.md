@@ -3,6 +3,23 @@
 
 [Source archive](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas) · [Hugging Face](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab-Data-Map) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab-Data-Map)
 
+**[Latest map and selection rules · 最新用途与筛选规则](usage-notes.md)** · [Role totals and 23 teacher conflicts](current.json) · [All 20 edit comparisons](range-summary.json) · [148 allocations](allocation.json) · [Agent Replay](../episodes/README.md)
+
+Use the current configuration for 16,914 public IDs. The original and intermediate snapshots below remain available for historical comparisons. The latest allocation supersedes their unassigned counts. All counts refer to existing IDs. New candidates have not undergone gradient updates.
+
+最新用途索引保留训练题号、任务重叠、长度检查、结构检查及历史用途。原先未分配的 148 条均有用途或排除原因。以下命令用固定版本重建索引，并将 22 条 Python 候选和 13 条回归用例分别导出。请保留来源条款与 Python 许可说明。回归数据不得并入训练。
+
+```bash
+python -m pip install pyarrow
+python tools/fetch.py atlas map replay continuation-pairs agent-replay schema review-ledger gsm8k-decode
+python studies/coverage/current.py downloads runs/current
+python studies/coverage/materialize.py downloads runs/current
+```
+
+The first builder joins published metadata and the allocation file, which records local family checks and historical recomputation hashes. The second exports canonical JSON candidates after verifying the hashes. Neither command reruns the original private experiment. Keep the Python notice distributed with the archive when sharing derived prompts.
+
+## Original snapshot · 初次统计
+
 **Was this record used for training, validation or diagnostics?** Look up a public Response Atlas ID before building a new split. All 16,306 rows have exactly one primary use in this snapshot. Individual adapter flags may overlap. The index covers only the public archive of Qwen4-35B-A3B responses collected on one MetaX C550.
 
 **哪些题训练过，哪些应该保留？** 这张表把公开档案按题号连接到训练清单、验证集和两项诊断。它仅包含索引与历史标签。不能把模型错误回答当作训练目标，也不能把本表下载分区当作独立测试集。
@@ -56,7 +73,7 @@ This leaves 73 historical failures and 44 pending labels among the original 284.
 
 补充集的 101 条样本与原 5,879 条表格训练提示和 816 条验证提示逐一核对，没有完全相同的输入。题族早已出现，不能用于证明新题族泛化。按历史检查强度区分样本，保留原题号，也保留未分配时的状态。其余失败或待处理数据需要独立参考答案或复核。
 
-## Current use after the last-block study · 末层训练后的最新用途
+## Intermediate snapshot after the last-block study · 末层训练后的历史用途
 
 [current-usage.json](current-usage.json) tracks the canonical 46,143 historical terminal records, excluding later adapter evaluations and program-only synthetic inputs. Of those historical records, 16,914 are now public after the GSM8K source-license review. 29,229 remain unpublished pending source-specific review. Their old flags describe project approval at the time and should not be treated as blanket statements about upstream licenses.
 
@@ -76,7 +93,7 @@ The new last-block adapter reuses the 101 Table Reserve IDs, so it does not incr
 ## Useful next work · 后续有价值的工作
 
 - Check teacher candidates against instruction constraints and independent references, retaining disagreement cases.
-- Reconstruct filesystem and database episode outcomes before admitting more tool actions as correct supervision.
+- Evaluate new action targets on untouched task families before claiming better tool performance.
 - Review upstream licenses source by source. Preserve the project evaluation roles when publishing additional observations.
 - Evaluate longer-context and broader general-capability regressions for the last-block adapter. The present training contexts are short.
 - Select a fresh, untouched assessment before promoting a model as a reasoning improvement. Repeated use of a validation set limits that claim.

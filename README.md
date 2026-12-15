@@ -11,6 +11,8 @@ An independent, bilingual lab for testing **structured output, reasoning and too
 
 [![CalcTrace got more complete JSON objects right and fewer final integers right on the same 96 problems.](assets/comparison.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
+**[Agent Replay](studies/episodes/README.md)** Of 989 file and database tasks, 426 reached the reference state and 411 also finished normally. Inspect 280 new action targets and [trace training overlap across 16,914 public IDs](studies/coverage/usage-notes.md).
+
 **[Last-block backbone LoRA](studies/backbone/README.md)** Train 40,960 K/V parameters on one C550. Table JSON parseability moved from 58/64 to 64/64, with exact answers unchanged at 4/64. Explore [775 stored teacher reviews](https://huggingface.co/datasets/gong0907/StructTrace-Review-Ledger), [608 historical math decodes](studies/gsm8k/README.md), and the [current data-use map](studies/coverage/README.md).
 
 **[Continuation training and full-sequence DPO](studies/continuation/README.md)** Two output-head LoRAs, 101 table SFT examples, 35 full continuation pairs, 171 BF16 states and 32 new arithmetic/probability tests.
@@ -76,6 +78,7 @@ The first row combines existing test IDs into a new paired view. Counts overlap 
 | Artifact | What you get | Download |
 |---|---|---|
 | **RepairLab** | 96 cases × 8 outputs · 103 findings | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab) |
+| **[Agent Replay](studies/episodes/README.md)** | 989 tasks · 280 action targets | [HF](https://huggingface.co/datasets/gong0907/Qwen4-Agent-Replay) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Agent-Replay) |
 | **[LastBlock LoRA](studies/backbone/README.md)** | 40,960 attention parameters | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-LastBlock-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-LastBlock-LoRA) |
 | **[LastBlock States](studies/backbone/README.md)** | 101 train + 64 validation sequences | [HF](https://huggingface.co/datasets/gong0907/StructTrace-LastBlock-States) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-LastBlock-States) |
 | **[Review Ledger](studies/backbone/README.md)** | 775 review statuses · 385 replayed judgments | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Review-Ledger) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Review-Ledger) |
@@ -84,7 +87,7 @@ The first row combines existing test IDs into a new paired view. Counts overlap 
 | **[TableChoice](studies/tablechoice/README.md)** | 6,398 preference pairs | [HF](https://huggingface.co/datasets/gong0907/StructTrace-TableChoice) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-TableChoice) |
 | **[Table Reserve](studies/coverage/README.md)** | 101 additional candidates outside training | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Table-Reserve) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Table-Reserve) |
 | **[Tool Contracts](studies/contracts/README.md)** | 6,601 static call checks | [HF](https://huggingface.co/datasets/gong0907/Qwen4-Tool-Contracts) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Tool-Contracts) |
-| **[Data Map](studies/coverage/README.md)** | 16,306 public IDs by use | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab-Data-Map) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab-Data-Map) |
+| **[Data Map](studies/coverage/README.md)** | 16,914 public IDs by use | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab-Data-Map) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab-Data-Map) |
 | **[Schema Audit](studies/schema/README.md)** | 4,222 instructions · 1,472 schema checks | [HF](https://huggingface.co/datasets/gong0907/Qwen4-Schema-Audit) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Schema-Audit) |
 | **StructTrace Repair** | 5,879 table train rows, preference pairs and file actions | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Repair) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Repair) |
 | **Response Atlas** | 16,306 responses with failures and truncations | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Response-Atlas) |

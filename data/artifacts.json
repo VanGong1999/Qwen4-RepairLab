@@ -690,7 +690,7 @@
   "map": {
     "huggingface": "https://huggingface.co/datasets/gong0907/Qwen4-RepairLab-Data-Map",
     "modelscope": "https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab-Data-Map",
-    "revision": "2d1e5ca4c59fc6896dcce8f817627f2daea3c08d",
+    "revision": "6873e450a557ecd8d2f955ae8b06487314263915",
     "type": "dataset",
     "files": {
       "coverage.json": {
@@ -700,6 +700,18 @@
       "coverage.parquet": {
         "sha256": "ffe37ed60c3a6d7fbdd4890c00a01d8d2fed884cce0f5a266076355d65aadb0b",
         "bytes": 561241
+      },
+      "current.parquet": {
+        "sha256": "13f677a4a393c8596a68611ad3bb81607f5c0eba532007fa10a436453679fc83",
+        "bytes": 404749
+      },
+      "current.json": {
+        "sha256": "04532ffaa55a6e610b06acbc75e14958c51bcfa46dcc4600ba792cf970ea2d68",
+        "bytes": 1419
+      },
+      "range-summary.json": {
+        "sha256": "70c178b260ddd23a79394fbd17b9b2c8ac08a99dcd4efee1f42053a694bb2b0b",
+        "bytes": 6109
       }
     }
   },
@@ -1020,6 +1032,38 @@
       "score.py": {
         "sha256": "34d4bb6eab48e038d6f968696419a625e7e4cb560eb23b3862bb875d81293771",
         "bytes": 1318
+      }
+    }
+  },
+  "agent-replay": {
+    "huggingface": "https://huggingface.co/datasets/gong0907/Qwen4-Agent-Replay",
+    "modelscope": "https://modelscope.cn/datasets/gongfan990/Qwen4-Agent-Replay",
+    "revision": "82a480f653081031582f0a4c260bb90c398760af",
+    "type": "dataset",
+    "files": {
+      "actions.parquet": {
+        "sha256": "1ea87ffd53966f475992891ff949174a35ab0d2b72ccf99bbd4481693fe41b7b",
+        "bytes": 158352
+      },
+      "episodes.parquet": {
+        "sha256": "d3734d5a57fe1fd400615700609614ee78074b1fd2a6181fb54f5192775bbf4d",
+        "bytes": 447312
+      },
+      "replay.py": {
+        "sha256": "ed1778cfaa371bdfd51ac553d706184e37e186bdeab5b96fc0363041ca8ee068",
+        "bytes": 4327
+      },
+      "results.json": {
+        "sha256": "da074af2fdc7e54754a0f6b78d3d1363ee659e4801c62a01df2e64d0e847af4a",
+        "bytes": 573
+      },
+      "score.py": {
+        "sha256": "562a7f1a5674cd48c9c576d835068c79049b8fc63e27f4acba9c9406f1d04c90",
+        "bytes": 4911
+      },
+      "turns.parquet": {
+        "sha256": "451b14e403f367163ba44e710f7850275da4f20cc8643823088df5dedfc1e8eb",
+        "bytes": 124238
       }
     }
   }

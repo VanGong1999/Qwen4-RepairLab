@@ -11,7 +11,9 @@
 
 [![同样 96 道题，CalcTrace 的整份 JSON 正确数从 10 增至 49，最终整数正确数从 84 降至 49。](assets/comparison_zh.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
-**[主干末层 LoRA](studies/backbone/README.md)** 已训练 40,960 个 K/V 参数，表格 JSON 可解析数从 58/64 增至 64/64，整题正确均为 4/64。另回放了 [775 条教师审核](https://huggingface.co/datasets/gong0907/StructTrace-Review-Ledger)，并用 [608 次旧数学记录](studies/gsm8k/README.md) 检查输出预算的影响。[查看最新数据用途](studies/coverage/README.md#current-use-after-the-last-block-study--末层训练后的最新用途)。
+**[工具任务回放](studies/episodes/README.md)** 在 989 个文件和数据库任务中，426 个达到参考状态，其中 411 个正常结束。获取 280 条原生工具动作候选，或查看 [16,914 个题号的用途与训练重叠](studies/coverage/usage-notes.md)。
+
+**[主干末层 LoRA](studies/backbone/README.md)** 已训练 40,960 个 K/V 参数，表格 JSON 可解析数从 58/64 增至 64/64，整题正确均为 4/64。另回放了 [775 条教师审核](https://huggingface.co/datasets/gong0907/StructTrace-Review-Ledger)，并用 [608 次旧数学记录](studies/gsm8k/README.md) 检查输出预算的影响。[查看最新数据用途](studies/coverage/usage-notes.md)。
 
 **[补充训练与完整序列 DPO](studies/continuation/README.md)** 已训练 101 条表格 SFT 和 35 对完整回答偏好，提供两组 LoRA、171 份 BF16 状态及 32 道新数学题的对照。
 
@@ -76,6 +78,7 @@ python3 repairlab.py score examples/answer.jsonl --rows
 | 项目 | 内容 | 下载 |
 |---|---|---|
 | **RepairLab** | 96 题 × 8 次生成 · 103 条观察 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab) · [魔搭](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab) |
+| **[Agent Replay](studies/episodes/README.md)** | 989 tasks · 280 action targets | [HF](https://huggingface.co/datasets/gong0907/Qwen4-Agent-Replay) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Agent-Replay) |
 | **[LastBlock LoRA](studies/backbone/README.md)** | 40,960 attention parameters | [HF](https://huggingface.co/gong0907/Qwen4-35B-A3B-LastBlock-LoRA) · [ModelScope](https://modelscope.cn/models/gongfan990/Qwen4-35B-A3B-LastBlock-LoRA) |
 | **[LastBlock States](studies/backbone/README.md)** | 101 train + 64 validation sequences | [HF](https://huggingface.co/datasets/gong0907/StructTrace-LastBlock-States) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-LastBlock-States) |
 | **[Review Ledger](studies/backbone/README.md)** | 775 review statuses · 385 replayed judgments | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Review-Ledger) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Review-Ledger) |
@@ -84,7 +87,7 @@ python3 repairlab.py score examples/answer.jsonl --rows
 | **[TableChoice](studies/tablechoice/README.md)** | 6,398 对偏好 | [HF](https://huggingface.co/datasets/gong0907/StructTrace-TableChoice) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-TableChoice) |
 | **[Table Reserve](studies/coverage/README.md)** | 101 条尚未训练的补充正例 | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Table-Reserve) · [ModelScope](https://modelscope.cn/datasets/gongfan990/StructTrace-Table-Reserve) |
 | **[Tool Contracts](studies/contracts/README.md)** | 6,601 次调用 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-Tool-Contracts) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Tool-Contracts) |
-| **[Data Map](studies/coverage/README.md)** | 16,306 条用途记录 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab-Data-Map) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab-Data-Map) |
+| **[Data Map](studies/coverage/README.md)** | 16,914 条用途记录 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-RepairLab-Data-Map) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-RepairLab-Data-Map) |
 | **[Schema Audit](studies/schema/README.md)** | 4,222 条指令 · 1,472 条结构评测 | [HF](https://huggingface.co/datasets/gong0907/Qwen4-Schema-Audit) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Schema-Audit) |
 | **StructTrace Repair** | 5,879 条表格训练样本、偏好对和文件动作 | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Repair) · [魔搭](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Repair) |
 | **Response Atlas** | 16,306 条回答，含失败和截断 | [HF](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas) · [魔搭](https://modelscope.cn/datasets/gongfan990/StructTrace-Qwen4-Response-Atlas) |

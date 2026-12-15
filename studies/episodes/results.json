@@ -1,0 +1,24 @@
+{
+  "episodes": 989,
+  "turns": 4593,
+  "rescored": 988,
+  "executed_calls": 9236,
+  "failed_calls": 38,
+  "end_reasons": {
+    "model_decision_limit": 13,
+    "text_stop": 928,
+    "schema_parser_rejected": 6,
+    "tool_execution_exception": 12,
+    "tool_call_limit": 28,
+    "length": 2
+  },
+  "state_matches": 426,
+  "completed_matches": 411,
+  "previously_trained_turns": 998,
+  "previously_trained_episodes": 303,
+  "other_turns_in_trained_episodes": 303,
+  "candidate_episodes": 65,
+  "candidate_turns": 280,
+  "candidate_calls": 529,
+  "supervised_tokens": 25628
+}

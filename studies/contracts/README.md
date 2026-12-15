@@ -3,6 +3,8 @@
 
 [Hugging Face](https://huggingface.co/datasets/gong0907/Qwen4-Tool-Contracts) · [ModelScope](https://modelscope.cn/datasets/gongfan990/Qwen4-Tool-Contracts) · [Response Atlas](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Response-Atlas) · [Training States](https://huggingface.co/datasets/gong0907/StructTrace-Qwen4-Training-States)
 
+**[Follow the calls to their final state · 继续查看完整任务结果](../episodes/README.md)**
+
 **Does the model invent tool arguments?** One response added `metadata` to two calls to `read_file`. That tool accepted only `path`. The two calls were in the same turn. Counting both as separate failed tasks would double the result.
 
 **模型会给工具加上不存在的参数吗？** 在可解析的 2,661 条回答中，发现一条回答两次给只接受 `path` 的读取工具添加了 `metadata`。这是一条有问题的回答，涉及两次调用。另有 927 条没有函数块，其中可能包括正常的最终答复。

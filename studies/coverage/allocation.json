@@ -1,0 +1,1334 @@
+[
+  {
+    "record_id": "00dcbaee79cd4451a5fb0157551b902d",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "cef9b361e86a78a11322ca69b0cb1625f4766fe1d67d8b52b17acf72b2124af5"
+  },
+  {
+    "record_id": "01d9525a5cbf4b96bafa0f764e90cba7",
+    "method": "python_reference",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "f0d36d9805b60031897d888f3b9821d10148fcc98bbd4ec08abf2df52aed60fd"
+  },
+  {
+    "record_id": "061942bb6e874f179c1b4b3e35d0b618",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "7e42b16a08876635737325a83d09d7ffad6fb26cc6c0a6d7eda5f0c7390d71a0"
+  },
+  {
+    "record_id": "08c615d9a92e411b9274eedb514bf632",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "repeated_prompt",
+    "validation_family": false,
+    "reference_sha256": "e00dc6d60a6e64045d00d5efebcb86b09ca62cff995bbeca287bd4e71d6f4767"
+  },
+  {
+    "record_id": "096f61183c514a63830a8efd7296b02e",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "repeated_prompt",
+    "validation_family": false,
+    "reference_sha256": "604ab6a3bdeb4f1a8f609be1d5e90595b1f775f659a17449acce641ccf70ab7a"
+  },
+  {
+    "record_id": "09bb5b2761d9459da857079ef603bb0b",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "23c4abcd78f6603b4b8443434c6801569569fe74425ace77d0c286085e561468"
+  },
+  {
+    "record_id": "0ada3b32270b490a8db8a8943518c42a",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "f3ab2b95bff5ef3b38d6c94340eb0b27f2b2e2071cc2c78b2ed07038d387890b"
+  },
+  {
+    "record_id": "0c23883666b446dd97f090afe7bca8ea",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "0ce84c4506ed377e8e12d69e362247fc924b240764d06a04aad4e8ead5e935e3"
+  },
+  {
+    "record_id": "193b73cf90624251ab894773b917c81e",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "2e49b22987c71183e9019e7ed734b5aa51a59228e8a9482214b232320dcbd5b6"
+  },
+  {
+    "record_id": "194cc2f00dfb4a84abaae68371d6649e",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "c3a7b3c4b2a3e464bcdaf21ccddbaac42d7d4b277dda55c44790f1c4dbbf5b23"
+  },
+  {
+    "record_id": "209fac0bb32c42efb9e51829b9907b66",
+    "method": "dialogue_second",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "e2c87a25b3b2bc63b8f48b9c08ac58bda4dda21aeeba9955896eb16513ff0e8a"
+  },
+  {
+    "record_id": "2b7b7ba7719043a6aae5f6a0ab79021c",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "75c8a2ae0338119a7710f5643a49a999a41517e5dca61a0c423eb0d12b40a1d9"
+  },
+  {
+    "record_id": "344aaaa317fe40c3ac166d91340a18fa",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "bc952392078e5dd17aa6136a3a670704854e3fa0e5804e024d607460d4dc6adc"
+  },
+  {
+    "record_id": "34a98d8719c74b978ab48000b1d23434",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "b277cb0465330955c79efb09c69afa0aabf73220962b6228840f04d9b20c7433"
+  },
+  {
+    "record_id": "354d3be0046c4e02b3048d8e9dad4393",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "82c192fecb6b6b4519c82d6814db405c959ba45fdadb76526c1324b8b72171ad"
+  },
+  {
+    "record_id": "37327a03cf55457db912a3025824e68a",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "1850bcf9668114ea33b055b0eeeed7c58555f1dd66c7f1a5ab6f3fdc508459c5"
+  },
+  {
+    "record_id": "3bdcb56808144a5086a05d960559d01c",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "afd965f809933d4ccc71ab189dc322a77a7d62ee5d8bf08283886152707786aa"
+  },
+  {
+    "record_id": "3fccfea264dc4f29ab36a214243b06f5",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "5f41decff6ee3715cd57d30693988ffdcfac684fae0ae1ec08c47bac45a45a33"
+  },
+  {
+    "record_id": "419c75cdf6cb4ab49eb5d12d6e3541db",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "949309e4528c7135ef3de3e27effce5e8d91299d0d0ca02772364f6769e7dc0d"
+  },
+  {
+    "record_id": "435594bbbc1846f6995fd19124153bbf",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "1c436c2982aa8e4b9b4b4770e9ec26a76283f415f0f7fe6cf11af8b86bda9e4d"
+  },
+  {
+    "record_id": "43e566e8825f44ad974a5bfc99f8ab9b",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "1c436c2982aa8e4b9b4b4770e9ec26a76283f415f0f7fe6cf11af8b86bda9e4d"
+  },
+  {
+    "record_id": "47e15b19a25b41b5a011b49d4b76868f",
+    "method": "dialogue_first",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "5e3cd0f58d1de9aa7bd9ef88d52e45bd81e3173752410a9381ac6e8320de0848"
+  },
+  {
+    "record_id": "49fe32769b5740bc824f5301e31a398d",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "fcb154f1aedd215a90cef0634e39eac5240ccd80b29d4fc5e97ce5e6b4f2e245"
+  },
+  {
+    "record_id": "526d4ffa22eb4435ab41a85c7ffd0c85",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "b2df0a617e9f6a88eae1e258a43c498c314c295d1d7ec39c28b415354607cb55"
+  },
+  {
+    "record_id": "5ac022d8211d4da08b6a06074d1d279e",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "b349ea7c94b67c6441c2044964a48a6206d4a94e6ba94cafb2aae03f5bb05303"
+  },
+  {
+    "record_id": "5b2374c4631b4428a481848f543ed442",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "3840d643093ec4466d1086514ac228658a98158ee371217ae2c66c822087e996"
+  },
+  {
+    "record_id": "5d120f60c54d4a2bbc6ac4da93e0c50c",
+    "method": "dialogue_second",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "5e3cd0f58d1de9aa7bd9ef88d52e45bd81e3173752410a9381ac6e8320de0848"
+  },
+  {
+    "record_id": "5df4986b8d2f430982a6e9588725b5d3",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "13bb426e9d767dba92ba2f1860185f21545386fc723b116a865affce73ce935a"
+  },
+  {
+    "record_id": "6036c280149648e094392f83d1feb376",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "0d65075370c787ff79bd01152bb76693db5cb1687cd8ea39998d8c496981fee6"
+  },
+  {
+    "record_id": "6099b478f695496ab014a253f2769590",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "85954ada5483ff3c88d336e4da9b14bf006451e6057ceb4f7aeb4b6a844d5e43"
+  },
+  {
+    "record_id": "61b1c52e9959472d93270d377c2dc5a8",
+    "method": "dialogue_second",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "028381703c4fff1f011d682757c6750c8858f470ca47804456cc7c74bcb235f5"
+  },
+  {
+    "record_id": "61f4dfee7a6d4df1a15acb71bba166e7",
+    "method": "dialogue_second",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "c41ba7f5521a123203a25453e2abbb5e23a3cc5c2477b66afe994b33269621da"
+  },
+  {
+    "record_id": "62396a17ce0641b482ceebe83eaaf2b1",
+    "method": "dialogue_second",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "94e2b5e8a825ee437a40d67abd79d98426db6e355fa2743b2e03031cd5e365db"
+  },
+  {
+    "record_id": "62abe690ed914bbcbba56e69ebb5d8bd",
+    "method": "dialogue_first",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "2d058ae6d3c7308f2f12a3eb0d5a9202250e4ff2dcb81dcc49cf45183a4518a1"
+  },
+  {
+    "record_id": "62ba756b4d294e4695884d13f8838840",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "5dbc21570d0e03ade3c9039827710ab66b58b27cbf9067c90a24297e9d426d23"
+  },
+  {
+    "record_id": "641bb29e7f804dad94669081ef021d76",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "redacted",
+    "validation_family": false,
+    "reference_sha256": null
+  },
+  {
+    "record_id": "64f387c837b84b8d81679ae6fd364191",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "23c4abcd78f6603b4b8443434c6801569569fe74425ace77d0c286085e561468"
+  },
+  {
+    "record_id": "67db8bf09d4046ca82dafc9f55ad2811",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "13bb426e9d767dba92ba2f1860185f21545386fc723b116a865affce73ce935a"
+  },
+  {
+    "record_id": "7471348c3eff4e88bc7177c97ad03e0b",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "1850bcf9668114ea33b055b0eeeed7c58555f1dd66c7f1a5ab6f3fdc508459c5"
+  },
+  {
+    "record_id": "776ff08c36f94c1fb1e3fab3e300b01e",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "c01e513a411ef2ddb7723f4008aaa26f5151dde28dc767dfcbf70c118a138f88"
+  },
+  {
+    "record_id": "7a0700e349da4eb2ba9f079cd2275a5a",
+    "method": "dialogue_first",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "318f63ed0e47ad21f53dadc847c87b624bba517a977a6b92b77bc0abe0fe0c79"
+  },
+  {
+    "record_id": "7b10495ba92b4b19afe27741ecae79e0",
+    "method": "dialogue_first",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "d8776be33fac3bb806ebd901de58037e12bb68eb11e5f1dad91066c6d4867e12"
+  },
+  {
+    "record_id": "7bb87549a4ec4e75850af9002d1d5ebc",
+    "method": "dialogue_first",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "0c61b4a207416e6f4d59f2eeca326857733f673c77b54eacaca02328179f0195"
+  },
+  {
+    "record_id": "80bb17d946ba4f3db2c271c2ce83b803",
+    "method": "python_reference",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "1c9a40d0929dfb5b74d3e1e9cbe51968ea3a6657e58426203dfaa100082af62a"
+  },
+  {
+    "record_id": "811b994e9a2042ea8243be8056bc01de",
+    "method": "python_reference",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "f0d36d9805b60031897d888f3b9821d10148fcc98bbd4ec08abf2df52aed60fd"
+  },
+  {
+    "record_id": "83422f02b68547daa330b8f029d0d2b4",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "7e42b16a08876635737325a83d09d7ffad6fb26cc6c0a6d7eda5f0c7390d71a0"
+  },
+  {
+    "record_id": "863176fb6a1b4406bcb73f0223de8331",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "76a6be836ef2b1705bd0ad60f516a2929b24a4d8e11f8a7485550eba2a9aeecb"
+  },
+  {
+    "record_id": "86ae0a0d68ee43d5a1257c01b9aa98c1",
+    "method": "dialogue_first",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "c41ba7f5521a123203a25453e2abbb5e23a3cc5c2477b66afe994b33269621da"
+  },
+  {
+    "record_id": "8831663e96fb4aa98117ce291cd57b80",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "5dbc21570d0e03ade3c9039827710ab66b58b27cbf9067c90a24297e9d426d23"
+  },
+  {
+    "record_id": "8b6b8ed5e0844bc1b1e462667846830f",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "1a2be56067e8d856bfc68c911e2164d3d7645a41644e56d19e910a6e04470117"
+  },
+  {
+    "record_id": "94c80fe5f53944a2bd6aa6db8c658d00",
+    "method": "dialogue_second",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "975647ae375cda32858431dc5e92c3267fd49b3ee8ed05845ca5e87377333c9f"
+  },
+  {
+    "record_id": "958ec6d2e32a43c8b663ef2a06671861",
+    "method": "dialogue_second",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "1bb036f159b80e9396a7ea9ec8def49fcc55fd43cb8a5613cd39b05d71938a41"
+  },
+  {
+    "record_id": "9831cf02c3fd4b6bb97231c3048755fb",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "6da8dc16b6843499e57c8ceec2f334aef73694bed5a0f0da8a25db8d1cbf33ce"
+  },
+  {
+    "record_id": "9901ee278815444faaf502befc04783e",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "13bb426e9d767dba92ba2f1860185f21545386fc723b116a865affce73ce935a"
+  },
+  {
+    "record_id": "996255b207f34dc3934a854486caf04f",
+    "method": "dialogue_first",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "693c4dd13a689ce32ddbe5c1028bcc48425bd3a5aa0ef0b707b1d9e2efce653e"
+  },
+  {
+    "record_id": "9d7625cae98b43f88a1f5fbf832f4ee3",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "e467a0b2b518fc1f0a2db853e9c7c3e9066da9146fe92e09cdcbb31e314d46fa"
+  },
+  {
+    "record_id": "9fda47ea690d44a8a53b4da1c66d654d",
+    "method": "dialogue_second",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "0c61b4a207416e6f4d59f2eeca326857733f673c77b54eacaca02328179f0195"
+  },
+  {
+    "record_id": "a08fef549f8a49e59721bbd228b1fbd0",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "8cc95c63a7df6b70ccaac3101fbbb8aa60b4d31e9923fb21c1312e324e5401c7"
+  },
+  {
+    "record_id": "a74bfc6a84624de6b8a4d9db6ec796cd",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "redacted",
+    "validation_family": false,
+    "reference_sha256": null
+  },
+  {
+    "record_id": "a81b8793733047cca2be55317dd2b868",
+    "method": "dialogue_second",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "74848bb407dfc9f94622c3b95ecc6e9bc7183a785b164fc8355cf9fcae9fea22"
+  },
+  {
+    "record_id": "b118e4604b3845fb810af6fb20409cd1",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "b6998f7940d8691eae0e306353250e2f6b394097ed27ed753deb9390d464533c"
+  },
+  {
+    "record_id": "b269e78c54c14762b7046c397fb35bd4",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "85954ada5483ff3c88d336e4da9b14bf006451e6057ceb4f7aeb4b6a844d5e43"
+  },
+  {
+    "record_id": "b3557892d359467f8beab6994de3a10d",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "6297ab8d361547168349ccd3ecccfaff8aea25db96f3ea599443bf42006cc6a8"
+  },
+  {
+    "record_id": "b81f0860ad424cb1b01beabcfd994e23",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "redacted",
+    "validation_family": false,
+    "reference_sha256": null
+  },
+  {
+    "record_id": "bc8654f4259943aa9e43b173f2cd9fc6",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "18115031d46b1cfe012037be525990bcb8259522885a5db66211ae9a4f0ea11e"
+  },
+  {
+    "record_id": "bcbd13e76939430ca1c8fffdb205d93c",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "480b00b5e999a47f089077c1ea8353f219b7e810f3516c1b413a2dacfe0809e5"
+  },
+  {
+    "record_id": "bd27002ff88140aa9a28e510c6287238",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "524bbc4e71dca8bcc59fe789a045985dfdfa77ab5bdb22bc081a1e0e581927ee"
+  },
+  {
+    "record_id": "beb33574f88e470790544f2b6d3eb15d",
+    "method": "dialogue_second",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "2056f214bd8e047356b4ab325001418cc0206a535f5f01df94823c440964e7ad"
+  },
+  {
+    "record_id": "cd6d7ab63beb4752a67c3569ee232629",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "3840d643093ec4466d1086514ac228658a98158ee371217ae2c66c822087e996"
+  },
+  {
+    "record_id": "ceedd117d6df41ab84965da338a82771",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "0ce84c4506ed377e8e12d69e362247fc924b240764d06a04aad4e8ead5e935e3"
+  },
+  {
+    "record_id": "db1d511ead454886afdd5178f4aa19dd",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "85954ada5483ff3c88d336e4da9b14bf006451e6057ceb4f7aeb4b6a844d5e43"
+  },
+  {
+    "record_id": "dbb1abf82161405f8cf7b69aba5aaf29",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "75c8a2ae0338119a7710f5643a49a999a41517e5dca61a0c423eb0d12b40a1d9"
+  },
+  {
+    "record_id": "e065501d4e604eac87f28c37d8c4c920",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "e78872c78dcc78cabc8baacd6fe7eb6eec61b2455ac81afb0d6733e90fedbabc"
+  },
+  {
+    "record_id": "e19a82957eb045e6a58c6017a8397610",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "13bb426e9d767dba92ba2f1860185f21545386fc723b116a865affce73ce935a"
+  },
+  {
+    "record_id": "e83f3c96117344c7a299cb9dd47d7ea3",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "bbce7b56e2d044aa5d0e37cc385eafd13fc530d5d5be5d3c0cae5df9af53c8b4"
+  },
+  {
+    "record_id": "e9755401ba3c4bad8d24920147f47e38",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "repeated_prompt",
+    "validation_family": false,
+    "reference_sha256": "604ab6a3bdeb4f1a8f609be1d5e90595b1f775f659a17449acce641ccf70ab7a"
+  },
+  {
+    "record_id": "e9e78e9e26e447fd9e78aed8f850d0fa",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "1b378107708de20410b1eb14ce13cd150d82cb6bf9308c831b749818100a4a66"
+  },
+  {
+    "record_id": "eb49f0cad2cf4d5d9473bf19bb99aa47",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "4f451f1f25ca65d443b9e65305352cb15d124ac30c6673cb57e095be421ccc84"
+  },
+  {
+    "record_id": "eec0f849430e4d8d88e2a9f162e340f5",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "e31b1b30fc7266bda7c512efcdd6eb1eefcec67324a25a28e9c91f3e686f4cd2"
+  },
+  {
+    "record_id": "eeec5faec9774a0989f8f24249e36e44",
+    "method": "dialogue_first",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "544cc16c71b7e782b8a890fa869ef3702c457c73e7496731878b70c817b1806b"
+  },
+  {
+    "record_id": "ef0f88a8734c40dcbd29b94b25182532",
+    "method": "dialogue_first",
+    "status": "strict_equal",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "bafd8448904eb6092b0c8289f2554732315f3dd4260029c9f2120ef8c14167e2"
+  },
+  {
+    "record_id": "f1ed1788e5b94b11a39d474a32b90250",
+    "method": "thinking_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "7e42b16a08876635737325a83d09d7ffad6fb26cc6c0a6d7eda5f0c7390d71a0"
+  },
+  {
+    "record_id": "f2771dd04f5147189bb6476644576023",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "13bb426e9d767dba92ba2f1860185f21545386fc723b116a865affce73ce935a"
+  },
+  {
+    "record_id": "f6b268006c274b3e83dbc2b83d4452d4",
+    "method": "table_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "13bb426e9d767dba92ba2f1860185f21545386fc723b116a865affce73ce935a"
+  },
+  {
+    "record_id": "f725537ae37c4530aaf0560ccb05e2f5",
+    "method": "python_replay",
+    "status": "strict_equal",
+    "original_label": "pass",
+    "role": "exact_answer",
+    "validation_family": false,
+    "reference_sha256": "c74e5f203640ce64d9c6f3bbad35919c11209b48f07b983114c2f81f07cf6fa0"
+  },
+  {
+    "record_id": "04c832991a09412b8184c9f27c1203d3",
+    "method": "python_replay",
+    "status": "invalid_json",
+    "original_label": "fail",
+    "role": "redacted",
+    "validation_family": false,
+    "reference_sha256": null
+  },
+  {
+    "record_id": "063d3b67f4944b85b913a30daaabaaf9",
+    "method": "dialogue_second",
+    "status": "invalid_json",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "cacfc1b802b2577be2f0043e330982bb9e289123bda9fa4d9e0055106f99bc3b"
+  },
+  {
+    "record_id": "087a0383c3e143489cf5611aeb8853af",
+    "method": "python_reference",
+    "status": "length",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "d77b6714b181ab0878f5d168495d0fc2d0fb66ea19188c9446fb7af799758a28"
+  },
+  {
+    "record_id": "1392a38f042d41fa840e4d64a5cf905c",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "268a789bbf332ef0cc48466d2741180a8b40ecd105d3b52b55f6ca40fbe6acf5"
+  },
+  {
+    "record_id": "18d14a5c2b1940fdba356d47645aa54e",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "0ce08a3ff34478aa834eed603fdc50f9cad0a3ce4ebd74bc954ee9559a55df46"
+  },
+  {
+    "record_id": "1991d8175a2e4ebca8bbde8d78ed8453",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "5c300350de557c0252e8ad09524ca5885b7c9aa593d840e2ad14cc64f2114657"
+  },
+  {
+    "record_id": "1c6857e8e66a49ba8bece6859eab3c14",
+    "method": "python_reference",
+    "status": "length",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "2d6d6b1fa49ff887487e9b48d3b0fcb9e8210d864ca6300165bfa7bd007ed4c2"
+  },
+  {
+    "record_id": "26b46b96660c47ce8734d033a0606cee",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "67ef2963f730ef8784ba12f8878f989f655eb973d3273216d3736d8cd4d72678"
+  },
+  {
+    "record_id": "2752093b19064d35b0f1f530a8ef00db",
+    "method": "long_reference",
+    "status": "length",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "71b87f973027e4f5f3b6345add75779f7fac68a837c9bee0caa312e030e92f32"
+  },
+  {
+    "record_id": "2d291756b8af46b193c0f4f01a7469f1",
+    "method": "python_reference",
+    "status": "length",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "cb7881b12eb0866304f05c510153db8e75e88a844ef81265b2a9c7499890f5dc"
+  },
+  {
+    "record_id": "2d7bd51959f94432b18c4b62b30d8035",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "8a074bb17b6f201337431348d274fe5d8067b0cb74c3ecd14dcccb238e8c552e"
+  },
+  {
+    "record_id": "3071f630649f435d83bfffd7627e75a0",
+    "method": "python_replay",
+    "status": "fenced_equal",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "9e0a16ea98f14d67e9f3d2472b60c2945165002d4795c13e5d48363e22ef1e63"
+  },
+  {
+    "record_id": "3320f73188e1428591eb38a2fbbb00c4",
+    "method": "python_reference",
+    "status": "length",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "1801b736b7620b26a11d69c9cf90a5cf2d4f9ee7ed64472e7c3966d79cf5a62f"
+  },
+  {
+    "record_id": "385513d92d2a40ab8b6dac9b5048b7ef",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "60f07e0f9d0d1f4561708edeabd930f1700c35d5abd82da66b420ca987031bf3"
+  },
+  {
+    "record_id": "3f61ffe0fe2b4634970258b70ec657f7",
+    "method": "python_reference",
+    "status": "length",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "1c9a40d0929dfb5b74d3e1e9cbe51968ea3a6657e58426203dfaa100082af62a"
+  },
+  {
+    "record_id": "3fd01f05f0284c3e8d7c278855d5c5e2",
+    "method": "thinking_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "effort_control",
+    "validation_family": false,
+    "reference_sha256": "0d65075370c787ff79bd01152bb76693db5cb1687cd8ea39998d8c496981fee6"
+  },
+  {
+    "record_id": "4da9559105e24c93b74ac0680924527b",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "51a6176b36417355796b8a050e74d19cfaff9953c9509be7e3353d5752acf4fb"
+  },
+  {
+    "record_id": "4dd75e8587f74e218645564abf38b119",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "c844bf36d467113adfb6ef265c6144d62b72e3c9e2c6b3023724bdc8802bd2cc"
+  },
+  {
+    "record_id": "515b298c86d44f6e92f4fd60d57dcb39",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "050c524a6930acbf4cb4264e8cb9220542e9543cfbfe709e67e5934ab94e0af8"
+  },
+  {
+    "record_id": "539c574881564e398191b60ae0344f5b",
+    "method": "python_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "870011cd4ebe7a5d924be990c263ed77708b97904eb3abd8f35e702ce52f5655"
+  },
+  {
+    "record_id": "5514468045b44a0196706f480623026d",
+    "method": "python_reference",
+    "status": "value_mismatch",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "56eacad22bbb68af4f4b94276f09203231584efdeda183ba9d87cb85ac2f2302"
+  },
+  {
+    "record_id": "562685403a244578b112b96d41dbc61d",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "c9416f8d18109601691a8adf022e371730d1e03fb601a64d7eb8014c7a562c8f"
+  },
+  {
+    "record_id": "5bde02a008cd4a2da47b6428bcc938fc",
+    "method": "long_reference",
+    "status": "fenced_equal",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "e742e4f71f175d8e6ffd00ce83b676248816d14fa5f29c843ba64e34491c9ff6"
+  },
+  {
+    "record_id": "5f9c34eb4ebb429a9b4efe2b928373bf",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "e233dc06c2a1556cef061c5cd2b38a7f571314cfbff39a96ae2eee9f012ed7b2"
+  },
+  {
+    "record_id": "651a954928b44fefaa143bacae18838f",
+    "method": "dialogue_first",
+    "status": "invalid_json",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "975647ae375cda32858431dc5e92c3267fd49b3ee8ed05845ca5e87377333c9f"
+  },
+  {
+    "record_id": "6757f23dedc2412c835d2a37431ff985",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "5297b29038e0713db3eded7e78414103d00c7e2e6f05319321fa7d6d9f2568be"
+  },
+  {
+    "record_id": "693382dbee294de8a40092f13592009d",
+    "method": "long_reference",
+    "status": "length",
+    "original_label": "pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "c5a96965f77c0d99299606ba92e598e81f2478d431f2a5fce9f07e9243b883dd"
+  },
+  {
+    "record_id": "6d42c0589e93474c94dc58964e1ce42a",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "ccf77acb175496fab7c72c4329893c6cfdd3fa912b53eb878ab1eeb1f0e26a84"
+  },
+  {
+    "record_id": "6efee9033a7a435fab5b44e80db48ae7",
+    "method": "dialogue_second",
+    "status": "invalid_json",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "496155aedb4f35ffaea4dc0c4a7b1e78c53566d26aaa692b9b08dcbe1985545a"
+  },
+  {
+    "record_id": "7a40f4a9a57641f684fc464bff254cb3",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "9b9d25f5a466b7e96f739f9412dfd53150568e6d55383d9b330296ba01dec143"
+  },
+  {
+    "record_id": "7b50f886d3a0480a99ae7f274913b784",
+    "method": "python_reference",
+    "status": "invalid_json",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "d77b6714b181ab0878f5d168495d0fc2d0fb66ea19188c9446fb7af799758a28"
+  },
+  {
+    "record_id": "7fb43e1ffa424400b5da8e5c89c1145f",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "26fe9ef128190d6f90cd673d82340604dbcbbddf73e0adf68badb93a899227ac"
+  },
+  {
+    "record_id": "861ed852b250412c977ea677963bfc99",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "10d1938fb52d1424d79c1dd8e39f93478801d15ccd3bdcf8a10be86f7f90c60a"
+  },
+  {
+    "record_id": "87d98f07149e4b2882bc0b1f26a0e421",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "10d1938fb52d1424d79c1dd8e39f93478801d15ccd3bdcf8a10be86f7f90c60a"
+  },
+  {
+    "record_id": "8c7f7c818c024acba32c22ad1fde7c72",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "5982d9f3ee5f8b3b0a21a2488876fff34dad3327e17f97552f0cc21076f1f4d3"
+  },
+  {
+    "record_id": "90ae16e8e76841c4bfc5edbe37a3a070",
+    "method": "python_reference",
+    "status": "invalid_json",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "2d6d6b1fa49ff887487e9b48d3b0fcb9e8210d864ca6300165bfa7bd007ed4c2"
+  },
+  {
+    "record_id": "9dc460a556014995b2b7c0eedcb4c9d8",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "03b24e89140b51884bdf2522dfc74c711699cf43dfaa3bf93ec23470fe773520"
+  },
+  {
+    "record_id": "9ee59467e5a64a019ee3b2e001b78fa3",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "214360176c70f62a3ba49175c0a363bab1b811941717aa30ba423e8fc46d72df"
+  },
+  {
+    "record_id": "a1d7ab5517504d0e8e3338c3b1c23791",
+    "method": "python_replay",
+    "status": "fenced_mismatch",
+    "original_label": "fail",
+    "role": "redacted",
+    "validation_family": false,
+    "reference_sha256": null
+  },
+  {
+    "record_id": "a61f385c98c84354bcd01c2d2bc20733",
+    "method": "python_reference",
+    "status": "length",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "7c02619eeb25778ac219db7dce17e0690e8254d548d30a194bf6b2d7c5c92fc3"
+  },
+  {
+    "record_id": "a66271035b36497d8cb3705af4fff0a1",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "3bfd63078315cfc4644102fb1609758af5f7ba10464169bfff12748f18790c26"
+  },
+  {
+    "record_id": "a9b5cc1d43e8453b8b1838f9ac60f4be",
+    "method": "python_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "e6c16fbb6447b3d62f7ccedf804cf7ca081211ecac22032890e8bbfffb66ef06"
+  },
+  {
+    "record_id": "b00c644132664835af3bd9173cf6c4d6",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "c5a96965f77c0d99299606ba92e598e81f2478d431f2a5fce9f07e9243b883dd"
+  },
+  {
+    "record_id": "b11790e82cdc4e9eb90a27b054f18f00",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "4148076665e9fc69997956df663c9e593886472eeded9807e324a5fa9949d3a2"
+  },
+  {
+    "record_id": "b45174474f7844d58fabbafcc485576b",
+    "method": "long_reference",
+    "status": "fenced_equal",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "eddfad66a2ac9f9dcef694c152044266555bf2b94b781901834aba4657a09e23"
+  },
+  {
+    "record_id": "b59e1185f81e4c698a6206038b65ae5f",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "7b8e32b4f60f1cfe0bf8c57eaf3053d1dc83df3f1dff11eba192e67b50ca6700"
+  },
+  {
+    "record_id": "bdd19cee47b343cc847a5748e4618af9",
+    "method": "python_replay",
+    "status": "fenced_mismatch",
+    "original_label": "fail",
+    "role": "redacted",
+    "validation_family": false,
+    "reference_sha256": null
+  },
+  {
+    "record_id": "be801efdce6644de9580b4170828a942",
+    "method": "python_reference",
+    "status": "length",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "d7c93c5a49eabd442a3f6ce2d4384dbd08446fc06d8bb25644680bc0d2108c76"
+  },
+  {
+    "record_id": "c3857f8010b34063a3efd12db30b36d3",
+    "method": "long_reference",
+    "status": "fenced_mismatch",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "7210506033ac291dbd0f10cb2cbec86179234f527f11b7056befba7f44a29c90"
+  },
+  {
+    "record_id": "c680acd13cf0434688d5d31b0cbe2190",
+    "method": "dialogue_first",
+    "status": "value_mismatch",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "e2c87a25b3b2bc63b8f48b9c08ac58bda4dda21aeeba9955896eb16513ff0e8a"
+  },
+  {
+    "record_id": "c8524ad87b7a4e59a3809c3b5acb2e2a",
+    "method": "long_reference",
+    "status": "fenced_equal",
+    "original_label": "teacher_pending",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "c7fc154d1c585a159f50d16adad90d0ef7b8c11db329c79583ebc2ba11f571ce"
+  },
+  {
+    "record_id": "cf639e4bb9a24594bf326ee52eecb628",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "027655bb4e560e62095e75f504db13c6bc6fc009ee576249a1ca0c375c5a0ecd"
+  },
+  {
+    "record_id": "d147f27867184558b139c99c6c874c60",
+    "method": "python_replay",
+    "status": "fenced_mismatch",
+    "original_label": "fail",
+    "role": "redacted",
+    "validation_family": false,
+    "reference_sha256": null
+  },
+  {
+    "record_id": "d175b9057a244508b4a64bae33dabcdf",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "c8dd85d090f5321d3dd28951828b63984f5a2dc3a0cc8464ecf7caeb5a073fa2"
+  },
+  {
+    "record_id": "d5510ad57d1a42509d4e8f8263e21934",
+    "method": "python_replay",
+    "status": "invalid_json",
+    "original_label": "fail",
+    "role": "redacted",
+    "validation_family": false,
+    "reference_sha256": null
+  },
+  {
+    "record_id": "d9ab555b88574011a9986fc40a1541fc",
+    "method": "python_reference",
+    "status": "length",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "342d90b0efeabaddce57d4118d29ccb730a01acfbfdd00db2f4528a782378d22"
+  },
+  {
+    "record_id": "da6397a210c64ad7ab09df3de3647472",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "823fc2639f730955692f586be41b4b259a5b094839d8962896fbcc1e1bdb63ae"
+  },
+  {
+    "record_id": "de7826db243441db867f7a7f5c1e0620",
+    "method": "table_replay",
+    "status": "length",
+    "original_label": "fail",
+    "role": "validation_family",
+    "validation_family": true,
+    "reference_sha256": "cef9b361e86a78a11322ca69b0cb1625f4766fe1d67d8b52b17acf72b2124af5"
+  },
+  {
+    "record_id": "e30c14f0395845628a4a748d10ccc7fa",
+    "method": "python_replay",
+    "status": "fenced_mismatch",
+    "original_label": "fail",
+    "role": "redacted",
+    "validation_family": false,
+    "reference_sha256": null
+  },
+  {
+    "record_id": "e61c57a8fd0a4fb28c68e6766250485c",
+    "method": "dialogue_first",
+    "status": "invalid_json",
+    "original_label": "pending",
+    "role": "dialogue_regression",
+    "validation_family": false,
+    "reference_sha256": "496155aedb4f35ffaea4dc0c4a7b1e78c53566d26aaa692b9b08dcbe1985545a"
+  },
+  {
+    "record_id": "f1aa88eaad524c9d902373e8a7309044",
+    "method": "python_replay",
+    "status": "fenced_equal",
+    "original_label": "fail",
+    "role": "repair_regression",
+    "validation_family": false,
+    "reference_sha256": "51e7ad8c2afffb4e9174ad3a62f3f80f06d208298d5a9b5de4249bba73416ac4"
+  },
+  {
+    "record_id": "f1af630ff68645a0a0e0920f6e41e0eb",
+    "method": "python_reference",
+    "status": "length",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "be18d29b62d1e176e0e65a01c7118cd5d102eb6ab7ad30f966dfe2aac05d893c"
+  },
+  {
+    "record_id": "fd5a37b2210542f8893c5a06e11c7248",
+    "method": "python_reference",
+    "status": "length",
+    "original_label": "fail",
+    "role": "reference_only",
+    "validation_family": false,
+    "reference_sha256": "83335522e16d38fac4b9e521b7748d349e09934f76ae1d5a6ab029edfac5c0ff"
+  }
+]
