@@ -9,6 +9,8 @@
 
 拿到一份合法 JSON，怎样确认里面的数字也对？这个独立研究项目把 Qwen4-35B-A3B 的**原始生成、程序参考答案、评分器和训练记录**放在一起。下载后可以用普通电脑回放 768 次真实生成，无需 GPU、API 密钥、第三方 Python 包或模型权重。
 
+我在 [**X @huahua11022**](https://x.com/huahua11022) 分享 Qwen 微调实验、Agent 评测和模型出错案例，欢迎关注。
+
 [![同样 96 道题，CalcTrace 的整份 JSON 正确数从 10 增至 49，最终整数正确数从 84 降至 49。](assets/comparison_zh.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
 **[AgentMix · 80 道同题对照](studies/agentmix/README.md)** 严格匹配从 62 题增至 69 题。7 个新增命中都来自 Python，其中 4 个原本就算对了，只多了一层代码围栏。56 个工具调用输出逐 token 相同。
