@@ -9,7 +9,7 @@
 
 An independent, bilingual lab for testing **structured output, reasoning and tool use** in Qwen4-35B-A3B. Inspect a failure, replay the scores on a laptop, then bring your own predictions. The original paired replay contains 768 saved generations. The replay needs **no GPU, API key, pip install or model download**.
 
-Follow [**@huahua11022 on X**](https://x.com/huahua11022) for VanGong’s notes on Qwen fine-tuning, agent evaluation, and reproducible failure cases.
+Follow [**@huahua11022 on X**](https://x.com/huahua11022) for AI news, hands-on guides to AI agents and infrastructure, model evaluations, and fine-tuning experiments.
 
 [![CalcTrace got more complete JSON objects right and fewer final integers right on the same 96 problems.](assets/comparison.svg)](https://huggingface.co/spaces/gong0907/Qwen4-RepairLab)
 
